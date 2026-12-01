@@ -19,7 +19,7 @@ public class PlayerController : MonoBehaviour
         _dash.Dash(_input.MoveDirection, _input.DashPressed);
     }
 
-    private void FixedUpdate()
+    public void Move()
     {
         _movement.UpdateMovement(_input.MoveDirection);
     }
