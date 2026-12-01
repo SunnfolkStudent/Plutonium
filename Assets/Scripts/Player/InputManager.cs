@@ -31,6 +31,14 @@ public class InputManager : MonoBehaviour
     
     private void OnDisable() { _inputSystem.Disable(); }
     
+    public void OnMove(InputValue input)
+    {
+        Vector2 direction;
+        direction = input.Get<Vector2>();
+        
+        //_movement.UpdateMovement(_input.MoveDirection);
+    }
+    
     #region 8 DIR MOVEMENT
 
     private bool[] _DIR8 = { false, false, false, false, false, false, false, false };

@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
@@ -19,7 +20,7 @@ public class PlayerController : MonoBehaviour
         _dash.Dash(_input.MoveDirection, _input.DashPressed);
     }
 
-    public void Move()
+    public void OnMove()
     {
         if(_dash.canMove)
         {
