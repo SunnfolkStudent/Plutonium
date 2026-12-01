@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
@@ -13,9 +14,13 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
     }
 
+    private void Update()
+    {
+        _dash.Dash(_input.MoveDirection, _input.DashPressed);
+    }
+
     private void FixedUpdate()
     {
         _movement.UpdateMovement(_input.MoveDirection);
-        _dash.Dash(_input.MoveDirection, _input.DashPressed);
     }
 }

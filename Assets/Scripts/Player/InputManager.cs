@@ -12,6 +12,7 @@ public class InputManager : MonoBehaviour
     public Vector2 LookDirection { get; private set; }
     public bool InteractPressed { get; private set; }
     public bool DashPressed { get; private set; }
+    private Vector2 _moveInput;
 
     private void Start() => LookDirection = Vector2.right;
 
@@ -60,7 +61,17 @@ public class InputManager : MonoBehaviour
                 directions.Remove(_moveDirection[i]);
             }
         }
-        return directions.Count > 0 ? directions.Last() : Vector2.zero;
+
+        if (_inputSystem.Player.Move.IsPressed())
+        {
+            
+            _moveInput = Gamepad.current.leftStick.ReadValue();
+            return _moveInput;
+        }
+        else
+        {
+            return directions.Count > 0 ? directions.Last() : Vector2.zero;
+        }
     }
 
     #endregion
