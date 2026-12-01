@@ -21,6 +21,9 @@ public class PlayerController : MonoBehaviour
 
     public void Move()
     {
-        _movement.UpdateMovement(_input.MoveDirection);
+        if(_dash.canMove)
+        {
+            _movement.UpdateMovement(_input.MoveDirection);
+        }
     }
 }
