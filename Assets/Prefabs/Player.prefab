@@ -11,15 +11,16 @@ GameObject:
   - component: {fileID: 980977740978195063}
   - component: {fileID: 8939286351729986947}
   - component: {fileID: 8121345088177745287}
+  - component: {fileID: 5559336276472008}
   - component: {fileID: 4537738173886000026}
   - component: {fileID: 6646471594975196182}
   - component: {fileID: 2716302606351178035}
   - component: {fileID: 439995256276808011}
   - component: {fileID: 958347694324867773}
   - component: {fileID: 3228208767188694859}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -132,8 +133,44 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Radius: 0.5
+  m_Offset: {x: -0.003242731, y: 0}
+  m_Radius: 0.5291827
+--- !u!58 &5559336276472008
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.0010808706, y: 0}
+  m_Radius: 0.49891937
 --- !u!50 &4537738173886000026
 Rigidbody2D:
   serializedVersion: 5
@@ -160,7 +197,7 @@ Rigidbody2D:
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 0
-  m_Constraints: 0
+  m_Constraints: 4
 --- !u!114 &6646471594975196182
 MonoBehaviour:
   m_ObjectHideFlags: 0
