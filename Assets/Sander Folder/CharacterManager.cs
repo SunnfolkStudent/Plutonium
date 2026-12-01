@@ -45,6 +45,8 @@ public class CharacterManager : MonoBehaviour
         {
             selectedOption = characterDB.characterCount - 1;
         }
+        
+        UpdateCharacter(selectedOption); 
     }
   
     private void UpdateCharacter(int selectedOption)
