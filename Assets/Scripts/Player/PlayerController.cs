@@ -1,16 +1,26 @@
+using System;
 using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private PlayerMovement _movement;
+    private PlayerDash _dash;
+    private InputManager _input;
+
+    private void Start()
     {
-        
+        _movement = GetComponent<PlayerMovement>();
+        _dash = GetComponent<PlayerDash>();
+        _input = GetComponent<InputManager>();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        
+        _dash.Dash(_input.MoveDirection, _input.DashPressed);
+    }
+
+    private void FixedUpdate()
+    {
+        _movement.UpdateMovement(_input.MoveDirection);
     }
 }
