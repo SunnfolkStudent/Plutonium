@@ -33,7 +33,7 @@ public class InputManager : MonoBehaviour
     #region 8 DIR MOVEMENT
 
     private bool[] _DIR8 = { false, false, false, false, false, false, false, false };
-    private readonly Vector2[] _moveDirection = { new Vector2(-1, 0), new Vector2(1, 0), new Vector2(0, 1), new Vector2(0, -1), new Vector2(-.7f, .7f), new Vector2(.7f, .7f), new Vector2(-.7f, -.7f), new Vector2(.7f, -7f)};
+    private readonly Vector2[] _moveDirection = { new Vector2(-1, 0), new Vector2(1, 0), new Vector2(0, 1), new Vector2(0, -1), new Vector2(-.7f, .7f), new Vector2(.7f, .7f), new Vector2(-.7f, -.7f), new Vector2(.7f, -.7f)};
 
     [SerializeField] private List<Vector2> directions;
 
