@@ -1,13 +1,18 @@
+using System;
 using UnityEngine;
 
 public class PlayerDash : MonoBehaviour
 { 
     [SerializeField] private float dashSpeed = 5f;
-    public void Dash(Vector2 dashDirection, bool isDashing, Rigidbody2D rigidBody)
+    private Rigidbody2D _rigidbody;
+
+    private void Start() => _rigidbody = GetComponent<Rigidbody2D>();
+
+    public void Dash(Vector2 dashDirection, bool isDashing)
     {
         if (isDashing)
         {
-            rigidBody.linearVelocity = dashSpeed * dashDirection; //will it work???? 
+            _rigidbody.linearVelocity = dashSpeed * dashDirection; //will it work???? 
 
         }
     }
