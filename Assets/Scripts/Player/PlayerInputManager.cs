@@ -1,5 +1,3 @@
-using System;
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
@@ -10,9 +8,10 @@ public class PlayerInputManager : MonoBehaviour
     [SerializeField] private Transform[] spawnPoints;
 
     private PlayerInputManager _input;
-    public int maxPlayers;
-    
+    public int maxplayers;
+    private bool gamepadJoined = false;
     public SerializedDictionary<Gamepad, PlayerInput> playerInputs;
+    public GameObject[] playerPrefabs;
 
     private void Awake()
     {
@@ -21,14 +20,13 @@ public class PlayerInputManager : MonoBehaviour
 
     private void Update()
     {
-        if (playerInputs.Count >= maxPlayers) return;
+        if (playerInputs.Count >= maxplayers) return;
         
         foreach (var gamePad in Gamepad.all)
         {
             if (!playerInputs.ContainsKey(gamePad) && gamePad.buttonSouth.wasPressedThisFrame)
             {
                 playerInputs.TryAdd(gamePad, PlayerInput.Instantiate(playerPrefab, pairWithDevice: gamePad));
-               
             }
         }
     }

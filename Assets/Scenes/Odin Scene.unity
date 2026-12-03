@@ -443,7 +443,13 @@ MonoBehaviour:
   - {fileID: 1853447691}
   - {fileID: 1485392781}
   maxplayers: 4
-  players: []
+  playerInputs:
+    m_Values: []
+  playerPrefabs:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
 --- !u!1 &1485392780
 GameObject:
   m_ObjectHideFlags: 0
