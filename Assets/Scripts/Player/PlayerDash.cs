@@ -17,18 +17,21 @@ public class PlayerDash : MonoBehaviour
 
     public void Dash(Vector2 dashDirection, bool isDashing)
     {
+        print("lvl1");
         if (isDashing && canDash)
         {
-            canDash = false;
+            print("lvl2");
             canMove = false;
             _dashes = true;
             _rigidbody.linearVelocity = Vector2.zero;
            StartCoroutine(DashCoroutine(dashDirection));
+           canDash = false;
         }
     }
 
     private IEnumerator DashCoroutine(Vector2 dashDirection)
     {
+        print("lvl2");
         _rigidbody.AddForce(dashDirection * dashSpeed, ForceMode2D.Impulse);
         
         yield return new WaitForSeconds(dashDuration);

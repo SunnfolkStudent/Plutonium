@@ -17,14 +17,15 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        _dash.Dash(_input.MoveDirection, _input.DashPressed);
+        _dash.Dash(_input.LookDirection, _input.DashPressed);
     }
 
-    public void OnMove()
+    private void FixedUpdate()
     {
         if(_dash.canMove)
         {
             _movement.UpdateMovement(_input.MoveDirection);
         }
     }
+
 }
