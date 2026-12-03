@@ -10,8 +10,7 @@ public class PlayerInputManager : MonoBehaviour
     [SerializeField] private Transform[] spawnPoints;
 
     private PlayerInputManager _input;
-    public int maxplayers;
-    private bool gamepadJoined = false;
+    public int maxPlayers;
     
     public SerializedDictionary<Gamepad, PlayerInput> playerInputs;
 
@@ -22,7 +21,7 @@ public class PlayerInputManager : MonoBehaviour
 
     private void Update()
     {
-        if (playerInputs.Count >= maxplayers) return;
+        if (playerInputs.Count >= maxPlayers) return;
         
         foreach (var gamePad in Gamepad.all)
         {
