@@ -226,6 +226,7 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
+  dash: {fileID: -2099379676528639254, guid: e4ae85391b81c60919360fec3fde7482, type: 3}
 --- !u!114 &439995256276808011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -327,22 +328,6 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: f1ba0d36-48eb-4cd5-b651-1c94a6531f70
     m_ActionName: 'Player/Dash[/Keyboard/space,/Gamepad/buttonSouth,/Gamepad1/buttonSouth,/Gamepad/rightTrigger,/Gamepad1/rightTrigger]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 0e9e859c-6113-4c54-8d6d-96535296175e
-    m_ActionName: 'Player/Up[/Keyboard/w,/Gamepad/dpad/up,/Gamepad1/dpad/up]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 00fbfa7d-7e82-4f1d-bb02-9a3a7da18518
-    m_ActionName: 'Player/Down[/Keyboard/s,/Gamepad/dpad/down,/Gamepad1/dpad/down]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: cd795d4a-8e1e-4014-b07a-a910d4df8f67
-    m_ActionName: 'Player/Left[/Keyboard/a,/Gamepad/dpad/left,/Gamepad1/dpad/left]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 6ab3b5f1-500f-434d-a6b1-36eb27ada5b7
-    m_ActionName: 'Player/Right[/Keyboard/d,/Gamepad/dpad/right,/Gamepad1/dpad/right]'
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: c95b2375-e6d9-4b88-9c4c-c5e76515df4b

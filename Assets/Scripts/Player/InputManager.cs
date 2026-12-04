@@ -21,29 +21,36 @@ public class InputManager : MonoBehaviour
 
     private void Update()
     {
+        InteractPressed = playerInput.actions["Interact"].WasPressedThisFrame();
+        MoveDirection = playerInput.actions["Move"].ReadValue<Vector2>();
+        DashPressed = playerInput.actions["Dash"].WasPressedThisFrame();
         if (MoveDirection != Vector2.zero)
         {
             LookDirection = MoveDirection;
         }
     }
 
-    private void OnEnable()
-    {
-        playerInput.onActionTriggered += OnDash;
-    }
-    
-    public void OnMove(InputAction.CallbackContext context)
-    {
-        MoveDirection = context.ReadValue<Vector2>();
-    }
-    
-    public void OnInteract(InputAction.CallbackContext context)
-    {
-        InteractPressed = context.ReadValueAsButton();
-    }
-    
-    public void OnDash(InputAction.CallbackContext context)
-    { 
-        DashPressed = context.action.triggered;
-    }
+    // private void Update()
+    // {
+    //     if (MoveDirection != Vector2.zero)
+    //     {
+    //         LookDirection = MoveDirection;
+    //     }
+    // }
+    //
+    //
+    // public void OnMove(InputAction.CallbackContext context)
+    // {
+    //     MoveDirection = context.ReadValue<Vector2>();
+    // }
+    //
+    // public void OnInteract(InputAction.CallbackContext context)
+    // {
+    //     InteractPressed = context.ReadValueAsButton();
+    // }
+    //
+    // public void OnDash(InputAction.CallbackContext context)
+    // { 
+    //     DashPressed = context.action.triggered;
+    // }
 }
