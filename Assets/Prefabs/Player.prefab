@@ -13,6 +13,8 @@ GameObject:
   - component: {fileID: 8121345088177745287}
   - component: {fileID: 5559336276472008}
   - component: {fileID: 4537738173886000026}
+  - component: {fileID: 1707145253612370630}
+  - component: {fileID: 1401624575591815034}
   - component: {fileID: 6646471594975196182}
   - component: {fileID: 2716302606351178035}
   - component: {fileID: 439995256276808011}
@@ -198,6 +200,33 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &1707145253612370630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b58c193038488f4aad4030eb1a14051, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDamage
+--- !u!114 &1401624575591815034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ec759911bd35444dbe41d65715ff00d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupManager
+  visibleInventory:
+    m_Keys: []
+    m_Values: 
 --- !u!114 &6646471594975196182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -327,22 +356,6 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: f1ba0d36-48eb-4cd5-b651-1c94a6531f70
     m_ActionName: 'Player/Dash[/Keyboard/space,/Gamepad/buttonSouth,/Gamepad1/buttonSouth,/Gamepad/rightTrigger,/Gamepad1/rightTrigger]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 0e9e859c-6113-4c54-8d6d-96535296175e
-    m_ActionName: 'Player/Up[/Keyboard/w,/Gamepad/dpad/up,/Gamepad1/dpad/up]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 00fbfa7d-7e82-4f1d-bb02-9a3a7da18518
-    m_ActionName: 'Player/Down[/Keyboard/s,/Gamepad/dpad/down,/Gamepad1/dpad/down]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: cd795d4a-8e1e-4014-b07a-a910d4df8f67
-    m_ActionName: 'Player/Left[/Keyboard/a,/Gamepad/dpad/left,/Gamepad1/dpad/left]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 6ab3b5f1-500f-434d-a6b1-36eb27ada5b7
-    m_ActionName: 'Player/Right[/Keyboard/d,/Gamepad/dpad/right,/Gamepad1/dpad/right]'
   - m_PersistentCalls:
       m_Calls: []
     m_ActionId: c95b2375-e6d9-4b88-9c4c-c5e76515df4b

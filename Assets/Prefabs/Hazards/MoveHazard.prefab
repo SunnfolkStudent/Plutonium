@@ -12,10 +12,10 @@ GameObject:
   - component: {fileID: 3212391183418661768}
   - component: {fileID: 7094313637646428573}
   - component: {fileID: 46283773527698719}
-  - component: {fileID: 7209151256282443898}
+  - component: {fileID: -6420609753720035330}
   - component: {fileID: -3809788008511226180}
   m_Layer: 0
-  m_Name: HazardPrefab
+  m_Name: MoveHazard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -158,7 +158,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &7209151256282443898
+--- !u!114 &-6420609753720035330
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

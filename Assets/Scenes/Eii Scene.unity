@@ -119,62 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1 &546604796 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-  m_PrefabInstance: {fileID: 767229528}
-  m_PrefabAsset: {fileID: 0}
---- !u!58 &546604806
-CircleCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 546604796}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 1
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: -0.0010808706, y: 0}
-  m_Radius: 0.49891937
---- !u!114 &546604817
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 546604796}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2ec759911bd35444dbe41d65715ff00d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupManager
-  visibleInventory:
-    m_Keys: []
-    m_Values: 
 --- !u!1 &620557286
 GameObject:
   m_ObjectHideFlags: 0
@@ -188,6 +132,7 @@ GameObject:
   - component: {fileID: 620557287}
   - component: {fileID: 620557292}
   - component: {fileID: 620557291}
+  - component: {fileID: 620557293}
   m_Layer: 0
   m_Name: Dynamic Sprite
   m_TagString: Player
@@ -290,7 +235,7 @@ Transform:
   m_GameObject: {fileID: 620557286}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.35, y: 1.08, z: 0}
+  m_LocalPosition: {x: 3.42, y: -2.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -368,6 +313,21 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.5
+--- !u!114 &620557293
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 620557286}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d6914508ed01de4687e200acf693d81, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerDash
+  dashSpeed: 15
+  dashDuration: 0.3
+  canMove: 1
 --- !u!1001 &767229528
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -416,64 +376,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 1759745524985429278, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: _moveSpeed
-      value: 5
-      objectReference: {fileID: 0}
     - target: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_Layer
-      value: 6
-      objectReference: {fileID: 0}
-    - target: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_TagString
-      value: Player
-      objectReference: {fileID: 0}
-    - target: {fileID: 4537738173886000026, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_Constraints
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 5348696111407532420, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5348696111407532420, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5348696111407532420, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 11500000, guid: 7d11430b41dcee199a16a4c4481e2370, type: 3}
-    - target: {fileID: 5348696111407532420, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_ActionEvents.Array.data[2].m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8121345088177745287, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_Radius
-      value: 0.5291827
-      objectReference: {fileID: 0}
-    - target: {fileID: 8121345088177745287, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.003242731
-      objectReference: {fileID: 0}
-    - target: {fileID: 8482602790755661969, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      propertyPath: dashSpeed
-      value: 15
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      insertIndex: 3
-      addedObject: {fileID: 546604806}
-    - targetCorrespondingSourceObject: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
-      insertIndex: 6
-      addedObject: {fileID: 546604817}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
 --- !u!1 &1381884861
 GameObject:
@@ -645,8 +555,7 @@ MonoBehaviour:
   hazards:
   - {fileID: 2010733075995097449, guid: fcdafce60632df1488d7c3ef43332b4b, type: 3}
   - {fileID: 2010733075995097449, guid: 134b69b5d3f154a4eb7af8024d538160, type: 3}
-  - {fileID: 2010733075995097449, guid: 134b69b5d3f154a4eb7af8024d538160, type: 3}
-  - {fileID: 2010733075995097449, guid: fcdafce60632df1488d7c3ef43332b4b, type: 3}
+  - {fileID: 2010733075995097449, guid: c2165b2670a966844802759a510f6b3b, type: 3}
 --- !u!4 &1628921785
 Transform:
   m_ObjectHideFlags: 0

@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour
 {
-    [SerializeField] private float _moveSpeed;
+    public float _moveSpeed;
     
     private Transform _transform;
     private Rigidbody2D _rigidbody;

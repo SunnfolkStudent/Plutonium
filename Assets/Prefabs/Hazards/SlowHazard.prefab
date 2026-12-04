@@ -12,11 +12,10 @@ GameObject:
   - component: {fileID: 3212391183418661768}
   - component: {fileID: 7094313637646428573}
   - component: {fileID: 46283773527698719}
-  - component: {fileID: 6851180789504777621}
   - component: {fileID: -6420609753720035330}
   - component: {fileID: -3809788008511226180}
   m_Layer: 0
-  m_Name: PrefabHazard
+  m_Name: SlowHazard
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -159,20 +158,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!114 &6851180789504777621
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2010733075995097449}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e35852dafa68b3149a8326c4fae06b8d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemPickup
-  aD: {fileID: 11400000, guid: 2215e8b9e9e06f04f8699f4d7bd8539f, type: 2}
-  type: 2
 --- !u!114 &-6420609753720035330
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185,8 +170,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97171225f7a78fa45b4415acf5f1f8cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HazardPrefabManager
-  hazardState: 2
-  hazardState2: 2
+  hazardState: 1
+  hazardState2: 1
 --- !u!114 &-3809788008511226180
 MonoBehaviour:
   m_ObjectHideFlags: 0

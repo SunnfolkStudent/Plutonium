@@ -12,3 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95c5f9a5bc763c042a436c2e99df67a4, type: 3}
   m_Name: prefabDictionary
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.DictionaryAsset
+  pickupTypes: 02000000
+  items:
+  - {fileID: 2010733075995097449, guid: 134b69b5d3f154a4eb7af8024d538160, type: 3}
