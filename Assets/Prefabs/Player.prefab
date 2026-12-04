@@ -255,6 +255,7 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
+  dash: {fileID: -2099379676528639254, guid: e4ae85391b81c60919360fec3fde7482, type: 3}
 --- !u!114 &439995256276808011
 MonoBehaviour:
   m_ObjectHideFlags: 0
