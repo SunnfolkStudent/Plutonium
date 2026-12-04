@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -7,8 +8,16 @@ public class InputManager : MonoBehaviour
     public Vector2 LookDirection;// { get; private set; }
     public bool InteractPressed;//{ get; private set; }
     public bool DashPressed;// { get; private set; }
-
+    
+  
     private void Start() => LookDirection = Vector2.right;
+    
+    private PlayerInput playerInput;
+
+    private void Awake()
+    {
+        playerInput = GetComponent<PlayerInput>();
+    }
 
     private void Update()
     {
@@ -16,6 +25,11 @@ public class InputManager : MonoBehaviour
         {
             LookDirection = MoveDirection;
         }
+    }
+
+    private void OnEnable()
+    {
+        playerInput.onActionTriggered += OnDash;
     }
     
     public void OnMove(InputAction.CallbackContext context)
@@ -25,11 +39,11 @@ public class InputManager : MonoBehaviour
     
     public void OnInteract(InputAction.CallbackContext context)
     {
-        InteractPressed = context.action.WasPressedThisFrame();
+        InteractPressed = context.ReadValueAsButton();
     }
     
     public void OnDash(InputAction.CallbackContext context)
-    {
-        DashPressed = context.action.WasPressedThisFrame();
+    { 
+        DashPressed = context.action.triggered;
     }
 }

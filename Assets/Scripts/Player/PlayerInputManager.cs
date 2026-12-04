@@ -9,10 +9,8 @@ public class PlayerInputManager : MonoBehaviour
 
     private PlayerInputManager _input;
     public int maxplayers;
-    private bool gamepadJoined = false;
     public SerializedDictionary<Gamepad, PlayerInput> playerInputs;
-    public GameObject[] playerPrefabs;
-
+    
     private void Awake()
     {
         _input = GetComponent<PlayerInputManager>();
