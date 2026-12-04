@@ -25,11 +25,11 @@ public class InputManager : MonoBehaviour
     
     public void OnInteract(InputAction.CallbackContext context)
     {
-        InteractPressed = context.action.triggered;
+        InteractPressed = context.action.WasPressedThisFrame();
     }
     
     public void OnDash(InputAction.CallbackContext context)
     {
-        DashPressed = context.action.triggered;
+        DashPressed = context.action.WasPressedThisFrame();
     }
 }
