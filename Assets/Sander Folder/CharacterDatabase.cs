@@ -10,7 +10,7 @@ public class CharacterDatabase : ScriptableObject
     public Character[] character;
 
 
-    public int characterCount
+    public int characterCount 
     {
         // Returns the amount of characters VVV
         get { return character.Length; }

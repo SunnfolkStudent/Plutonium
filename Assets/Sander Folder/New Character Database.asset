@@ -15,5 +15,17 @@ MonoBehaviour:
   character:
   - characterName: Red Frog
     characterSprite: {fileID: -315131916790602726, guid: 42b5e15c90e87e245bfd6334da925bce, type: 3}
+    characterAnimation: {fileID: 0}
+    characterAnimationClip: {fileID: 7400000, guid: e82ed4dfa1052e2499e963227bc45cae, type: 2}
   - characterName: Blue Frog
     characterSprite: {fileID: -8563064787234046304, guid: 692cc4be06a027a449537b5df546e539, type: 3}
+    characterAnimation: {fileID: 0}
+    characterAnimationClip: {fileID: 0}
+  - characterName: 'Green Frog '
+    characterSprite: {fileID: -4709527121999092499, guid: 96b38f42a29af0249b263478c15e5950, type: 3}
+    characterAnimation: {fileID: 0}
+    characterAnimationClip: {fileID: 0}
+  - characterName: 'Yellow Frog '
+    characterSprite: {fileID: 1784571354155203175, guid: 3d7feb37bd7a774478168dbb182485d4, type: 3}
+    characterAnimation: {fileID: 0}
+    characterAnimationClip: {fileID: 0}
