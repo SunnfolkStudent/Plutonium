@@ -5,6 +5,7 @@ public class HazardManager : MonoBehaviour
 {
     public static HazardManager Instance {get; private set;}
     public List<GameObject> hazards= new List<GameObject>();
+    public List<GameObject> sceneHazards = new List<GameObject>();
 
     private void Awake()
     {

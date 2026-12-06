@@ -26,10 +26,4 @@ public class HazardSpawner : MonoBehaviour
             _spawned = true;
         }
     }
-
-    private void DisplayHazards(int i)
-    {
-        hazardSlots[i].gameObject.SetActive(true);
-       // hazardSlots[i].transform.GetChild(0).GetComponent<Image>().sprite = HazardManager.Instance.hazards[i].sprite;
-    }
 }
