@@ -1,37 +1,71 @@
+using System;
 using UnityEngine;
 using System.Collections;
+using Unity.VisualScripting;
 
 public class PlayerDash : MonoBehaviour
 {
     [SerializeField] private float dashSpeed = 15f;
     private Rigidbody2D _rigidbody;
+    private InputManager _inputManager;
+    private CircleCollider2D _collider2D;
     [SerializeField] private float dashDuration = 0.3f;
     private float _dashDelay = 1f;
     private bool canDash = true;
     public bool canMove = true;
+    private bool Dashing;
 
-    private void Start() => _rigidbody = GetComponent<Rigidbody2D>();
+
+    private void Start()
+    {
+        _rigidbody = GetComponent<Rigidbody2D>();
+        _inputManager = GetComponent<InputManager>();
+        _collider2D = GetComponent<CircleCollider2D>();
+    }
 
     public void Dash(Vector2 dashDirection, bool isDashing)
     {
         if (isDashing && canDash)
         {
-            canDash = false;
             canMove = false;
+            Dashing = true;
+            _collider2D.radius = 0.1f;
             _rigidbody.linearVelocity = Vector2.zero;
            StartCoroutine(DashCoroutine(dashDirection));
+           canDash = false;
         }
     }
 
     private IEnumerator DashCoroutine(Vector2 dashDirection)
-    {
+    { 
         _rigidbody.AddForce(dashDirection * dashSpeed, ForceMode2D.Impulse);
-        
         yield return new WaitForSeconds(dashDuration);
         
         _rigidbody.linearVelocity = Vector2.zero;
         canMove = true;
+        Dashing = false;
+        _collider2D.radius = 0.5291827f;
         yield return new WaitForSeconds(_dashDelay);
         canDash = true;
+    }
+
+    private void OnTriggerEnter2D(Collider2D other)
+    {
+        PlayerDash otherPlayerDash = other.GetComponent<PlayerDash>();
+        Rigidbody2D otherRigidbody = other.GetComponent<Rigidbody2D>();
+        InputManager otherInput = other.GetComponent<InputManager>();
+        if (otherPlayerDash.Dashing == true && Dashing)
+        { 
+            _rigidbody.linearVelocity = Vector2.zero;
+            _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f,  ForceMode2D.Impulse);
+            otherRigidbody.linearVelocity = Vector2.zero;
+            otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
+        }
+        else if (other.gameObject.CompareTag("Player") && Dashing)
+        {
+            other.GetComponent<CircleCollider2D>().enabled = false;
+            Destroy(other.gameObject);
+            Debug.Log(other.name);
+        }
     }
 }

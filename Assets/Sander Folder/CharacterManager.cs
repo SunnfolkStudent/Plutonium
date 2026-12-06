@@ -1,33 +1,54 @@
+/*
 using UnityEngine;
 using TMPro;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 
-public class CharacterManager : MonoBehaviour
+public class CharacterManager : MonoBehaviour 
 {
     // Reference Character Database, and makes it into a variable - VVV
-    public CharacterDatabase characterDB;
+    public CharacterDatabase characterDB; 
 
 
-    public TMP_Text nameText;
-    public SpriteRenderer artworkSprite;
+    public TMP_Text nameText; 
+    public SpriteRenderer artworkSprite; 
 
 
-    private int selectedOption = 0;
+    private int selectedOption = 0; 
   
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         UpdateCharacter(selectedOption);
     }
 
+    #region TEST AREA
 
+    // TEST AREA VVV 
+
+    void Update()
+    
+    {
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+            NextCharacter(); 
+        }
+        else if (Keyboard.current.qKey.wasPressedThisFrame)
+        { 
+            BackOption(); 
+        }
+        
+        
+    }
+    
+    #endregion TEST AREA 
+    
     public void NextCharacter()
     {
         selectedOption++;
       
-        // "characterDB.characterCount" uses the variable reference to the CharacterDatabase
-        // script, and refers to the "characterCount" variable within that script.
+        // "characterDB.characterCount" uses the variable reference to the CharacterDatabase 
+        // script, and refers to the "characterCount" variable within that script. 
         if (selectedOption >= characterDB.characterCount)
         {
             selectedOption = 0;
@@ -45,6 +66,8 @@ public class CharacterManager : MonoBehaviour
         {
             selectedOption = characterDB.characterCount - 1;
         }
+        
+        UpdateCharacter(selectedOption); 
     }
   
     private void UpdateCharacter(int selectedOption)
@@ -53,4 +76,6 @@ public class CharacterManager : MonoBehaviour
         artworkSprite.sprite = character.characterSprite;
         nameText.text = character.characterName;
     }
+
 } 
+*/
