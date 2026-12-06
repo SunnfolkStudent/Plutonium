@@ -847,22 +847,6 @@ MonoBehaviour:
     m_ActionName: 'Player/Dash[/Keyboard/space]'
   - m_PersistentCalls:
       m_Calls: []
-    m_ActionId: 0e9e859c-6113-4c54-8d6d-96535296175e
-    m_ActionName: 'Player/Up[/Keyboard/w]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 00fbfa7d-7e82-4f1d-bb02-9a3a7da18518
-    m_ActionName: 'Player/Down[/Keyboard/s]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: cd795d4a-8e1e-4014-b07a-a910d4df8f67
-    m_ActionName: 'Player/Left[/Keyboard/a]'
-  - m_PersistentCalls:
-      m_Calls: []
-    m_ActionId: 6ab3b5f1-500f-434d-a6b1-36eb27ada5b7
-    m_ActionName: 'Player/Right[/Keyboard/d]'
-  - m_PersistentCalls:
-      m_Calls: []
     m_ActionId: c95b2375-e6d9-4b88-9c4c-c5e76515df4b
     m_ActionName: 'UI/Navigate[/Keyboard/w,/Keyboard/upArrow,/Keyboard/s,/Keyboard/downArrow,/Keyboard/a,/Keyboard/leftArrow,/Keyboard/d,/Keyboard/rightArrow]'
   - m_PersistentCalls:
