@@ -273,7 +273,7 @@ GameObject:
   - component: {fileID: 960833570}
   - component: {fileID: 960833571}
   m_Layer: 0
-  m_Name: ExplosionTest
+  m_Name: ParryTest
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -309,11 +309,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: 148841177
-      Data2: 1268064129
-      Data3: -406925918
-      Data4: -1547409936
-    Path: event:/sfx/frog_explosion
+      Data1: 139863059
+      Data2: 1075141958
+      Data3: -848196732
+      Data4: -670484318
+    Path: event:/sfx/character/frog_parry
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
