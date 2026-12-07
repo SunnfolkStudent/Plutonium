@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.20630117, g: 0.47304395, b: 0.7169812, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -171,8 +171,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97171225f7a78fa45b4415acf5f1f8cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HazardPrefabManager
-  hazardState: 1
-  hazardState2: 1
+  hazardState: 2
+  hazardState2: 2
 --- !u!114 &-3809788008511226180
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -197,4 +197,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e35852dafa68b3149a8326c4fae06b8d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
+  hazardState: 2
+  hazardState2: 2
   type: 0

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 namespace Inventory
@@ -7,6 +8,8 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
     private bool _isThrown;
+    public HazardState hazardState;
+    public HazardState hazardState2;
     
     public PickupType type;
     private Rigidbody2D _rb;
@@ -17,6 +20,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     {
         _rb = GetComponent<Rigidbody2D>();
         _collider = GetComponent<Collider2D>();
+        _collider.enabled = false;
     }
     
     //pickup

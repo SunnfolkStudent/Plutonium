@@ -37,6 +37,9 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Damage:
                 _hazardObject.tag = "DamageHazard";
                 break;
+            case HazardState.Stun:
+                _hazardObject.tag = "StunHazard";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
@@ -50,6 +53,9 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Damage:
                 _hazardObject.tag = "DamageHazard";
                 break;
+            case HazardState.Stun:
+                _hazardObject.tag = "StunHazard";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
@@ -58,7 +64,10 @@ public class HazardPrefabManager : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        Destroy(_hazardObject);
+        if(gameObject.CompareTag("StunHazard"))
+        {
+            Destroy(_hazardObject);
+        }
     }
 }
 
@@ -66,5 +75,6 @@ public enum HazardState
 {
     Move,
     Slow,
+    Stun,
     Damage
 }

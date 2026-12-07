@@ -31,6 +31,9 @@ public class HazardController : MonoBehaviour
                 case HazardState.Slow:
                     _slowness = 1f;
                     break;
+                case HazardState.Stun:
+                    _slowness = 1f;
+                    break;
                 case HazardState.Damage:
                     _damage = 2f;
                     break;
@@ -43,6 +46,9 @@ public class HazardController : MonoBehaviour
                     _rigidbody = GetComponent<Rigidbody2D>();
                     break;
                 case HazardState.Slow:
+                    _slowness = 1f;
+                    break;
+                case HazardState.Stun:
                     _slowness = 1f;
                     break;
                 case HazardState.Damage:

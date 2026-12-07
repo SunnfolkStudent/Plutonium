@@ -10,6 +10,8 @@ public class PlayerController : MonoBehaviour
     private PlayerDamage _damage;
     private PlayerPickupManager _pickup;
 
+    private bool _slowed;
+
     private void Start()
     {
         _movement = GetComponent<PlayerMovement>();
@@ -37,10 +39,29 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard"))
+        if (other.gameObject.CompareTag("SlowHazard") && !_slowed)
         {
             _movement._moveSpeed *= 0.5f;
+            _slowed = true;
             
+        }
+
+        if (other.gameObject.CompareTag("StunHazard") && !_slowed)
+        {
+            _dash.canMove = false;
+            _pickup.canDash = false;
+            _slowed = true;
+            StartCoroutine(_damage.StunPlayer(_slowed));
+            Debug.Log(_slowed);
+        }
+    }
+
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("SlowHazard") && _slowed)
+        {
+            _movement._moveSpeed /= 0.5f;
+            _slowed = false;
         }
     }
 
