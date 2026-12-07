@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using System.Collections;
 using Unity.VisualScripting;
+using FMODUnity;
 
 public class PlayerDash : MonoBehaviour
 {
@@ -15,15 +16,22 @@ public class PlayerDash : MonoBehaviour
     public bool canMove = true;
     private bool Dashing;
 
+    private StudioEventEmitter emitter;
+
+    private PlayerEventReferences fmod;
 
     private void Start()
     {
         _rigidbody = GetComponent<Rigidbody2D>();
         _inputManager = GetComponent<InputManager>();
         _collider2D = GetComponent<CircleCollider2D>();
+
+        emitter = GetComponent<StudioEventEmitter>();
+
+        fmod = GetComponent<PlayerEventReferences>();
     }
 
-    public void Dash(Vector2 dashDirection, bool isDashing)
+    public void Dash(Vector2 dashDirection, bool isDashing, EventReference reference)
     {
         if (isDashing && canDash)
         {
@@ -31,8 +39,10 @@ public class PlayerDash : MonoBehaviour
             Dashing = true;
             _collider2D.radius = 0.1f;
             _rigidbody.linearVelocity = Vector2.zero;
-           StartCoroutine(DashCoroutine(dashDirection));
-           canDash = false;
+            StartCoroutine(DashCoroutine(dashDirection));
+            canDash = false;
+            // sfx dash
+            RuntimeManager.PlayOneShot(reference, transform.position);
         }
     }
 
@@ -60,12 +70,15 @@ public class PlayerDash : MonoBehaviour
             _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f,  ForceMode2D.Impulse);
             otherRigidbody.linearVelocity = Vector2.zero;
             otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
+            // sfx dash parry
+            RuntimeManager.PlayOneShot(fmod.DashParry, transform.position);
         }
         else if (other.gameObject.CompareTag("Player") && Dashing)
         {
             other.GetComponent<CircleCollider2D>().enabled = false;
             Destroy(other.gameObject);
             Debug.Log(other.name);
+            // sfx dash kill
         }
     }
 }

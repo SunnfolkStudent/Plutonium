@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using FMODUnity;
 
 public class PlayerController : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class PlayerController : MonoBehaviour
     private PlayerDash _dash;
     private InputManager _input;
     private PlayerDamage _damage;
+    private PlayerEventReferences fmod;
 
     private void Start()
     {
@@ -15,11 +17,17 @@ public class PlayerController : MonoBehaviour
         _dash = GetComponent<PlayerDash>();
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
+        fmod = GetComponent<PlayerEventReferences>();
+        // Initialize (load) all FMOD banks, should be put at initial game startup(?)
+        FMODUnity.RuntimeManager.LoadBank("Master", true);
     }
+
+    // playerType corresponds to which character is being used (frog, salamander, toad, or axolotl)
+    public int playerType = 0;
 
     private void Update()
     {
-        _dash.Dash(_input.LookDirection, _input.DashPressed);
+        _dash.Dash(_input.LookDirection, _input.DashPressed, fmod.Dashes[playerType]);
     }
 
     private void FixedUpdate()

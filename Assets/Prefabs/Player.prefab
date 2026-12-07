@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: 439995256276808011}
   - component: {fileID: 958347694324867773}
   - component: {fileID: 3228208767188694859}
+  - component: {fileID: 4122628464895139869}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -239,6 +240,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d11430b41dcee199a16a4c4481e2370, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  playerType: 0
 --- !u!114 &2716302606351178035
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -255,7 +257,6 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
-  dash: {fileID: -2099379676528639254, guid: e4ae85391b81c60919360fec3fde7482, type: 3}
 --- !u!114 &439995256276808011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -402,3 +403,36 @@ MonoBehaviour:
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &4122628464895139869
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11cb991424616ec4880b25d885333ff0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerFMOD
+  Dashes:
+  - Guid:
+      Data1: 1694211872
+      Data2: 1094790007
+      Data3: 745617337
+      Data4: -273346669
+    Path: event:/sfx/character/frog_dash
+  DashParry:
+    Guid:
+      Data1: 139863059
+      Data2: 1075141958
+      Data3: -848196732
+      Data4: -670484318
+    Path: event:/sfx/character/frog_parry
+  Throws:
+  - Guid:
+      Data1: -1631904786
+      Data2: 1291932776
+      Data3: 404659598
+      Data4: 760641140
+    Path: event:/sfx/character/frog_throw
