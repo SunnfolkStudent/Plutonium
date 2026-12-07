@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 46283773527698719}
   - component: {fileID: 7209151256282443898}
   - component: {fileID: -3809788008511226180}
-  - component: {fileID: -2903757378121344716}
+  - component: {fileID: -5713643265784318584}
   m_Layer: 0
   m_Name: DamageHazard
   m_TagString: Untagged
@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 0, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -126,7 +126,7 @@ CircleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 1
+  m_IsTrigger: 0
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
@@ -171,8 +171,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 97171225f7a78fa45b4415acf5f1f8cf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HazardPrefabManager
-  hazardState: 2
-  hazardState2: 2
+  hazardState: 3
+  hazardState2: 3
 --- !u!114 &-3809788008511226180
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -185,7 +185,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 540907d6155000f4ba904e1a88d6a49b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HazardController
---- !u!114 &-2903757378121344716
+--- !u!114 &-5713643265784318584
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -197,5 +197,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e35852dafa68b3149a8326c4fae06b8d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
-  aD: {fileID: 11400000, guid: 2215e8b9e9e06f04f8699f4d7bd8539f, type: 2}
-  type: 0
+  hazardState: 3
+  hazardState2: 3
+  type: 1

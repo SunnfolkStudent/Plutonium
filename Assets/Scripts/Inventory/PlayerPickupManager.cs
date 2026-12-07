@@ -1,56 +1,88 @@
 using System;
 using Inventory;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 
 public class PlayerPickupManager : MonoBehaviour
 {
-    public static SerializedDictionary<GameObject, int> pickupDictionary 
-        = new SerializedDictionary<GameObject, int>();
-
-    [SerializeField] public SerializedDictionary<GameObject, int> visibleInventory;
-
-    private bool isPickedUp = false;
+    private float _range = 1.5f;
+    private float _distance; //distance between player and object
+    private float _throwForce = 20f;
+    private Vector2 _direction;
+    private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
+    public bool canDash;
     
-    private void Update()
-    {
-        if (Time.frameCount % 30 == 0)
-        {
-            visibleInventory = pickupDictionary;
-        }
+    private GameObject _heldHazard;
+   [SerializeField] private Rigidbody2D _rb;
+   private Collider2D _playerCollider;
+   private Collider2D _hazardCollider;
+   
+   private InputManager _inputManager;
 
-        // if (Gamepad.current.buttonWest.wasPressedThisFrame)
-        // {
-        //     ThrowPickup();
-        // }
+    private void Start()
+    {
+        canDash = true;
+        _rb = GetComponent<Rigidbody2D>();
+        _playerCollider = _rb.GetComponent<Collider2D>();
+        _inputManager = GetComponent<InputManager>();
     }
 
-    private void OnTriggerStay2D(Collider2D other)
+    private void Update()
     {
-        if(Gamepad.current.buttonEast.wasPressedThisFrame && !isPickedUp)
+        _direction = _inputManager.LookDirection;
+        if (_heldHazard != null)
         {
-            Debug.Log("buttonPress");
-            if (other.TryGetComponent(out IPickupable pickupable))
+            Vector3 behindOffsett = _direction * _distancefromPlayer;
+            _heldHazard.transform.position = _rb.transform.position + behindOffsett;
+        }
+
+        if (Gamepad.current.buttonEast.wasPressedThisFrame)
+        {
+            if (_heldHazard == null)
             {
-                pickupable.OnPickup();
-                other.gameObject.SetActive(false);
-                Debug.Log("Picked up: " + pickupable);
-                isPickedUp = true;
+                TryPickupHazard();
+            }
+            else
+            {
+                ThrowHazard();
             }
         }
     }
-    // private void ThrowPickup()
-    // {
-    //     Debug.Log("ThrowPickup");
-    //     if (visibleInventory != null)
-    //     {
-    //         Debug.Log("item in Inventory");
-    //         if (visibleInventory.ContainsKey(TryGetComponent([gameObject], out IShootable shootable)))
-    //         {
-    //             Debug.Log("Yeet");
-    //             //shootable.OnShoot();
-    //         }
-    //     }
-    // }
+
+    private void TryPickupHazard()
+    {
+        for (int i = 0; i < HazardManager.Instance.sceneHazards.Count; i++)
+        {
+            GameObject hazard = HazardManager.Instance.sceneHazards[i];
+
+            if (!hazard.TryGetComponent(out IPickupable pickupable)) continue;
+            
+            _hazardCollider = HazardManager.Instance.sceneHazards[i].GetComponent<Collider2D>();
+            // _distance = Physics2D.Distance(_playerCollider, _hazardCollider);
+            _distance = Vector3.Distance(_rb.transform.position, hazard.transform.position); 
+            if (_distance < _range && hazard.TryGetComponent(out IPickupable pickups))
+            {
+                _heldHazard = hazard;
+                pickups.OnPickup();
+                canDash = false;
+
+                break;
+            }
+            
+        }
+    }
+
+    private void ThrowHazard()
+    {
+        if (_heldHazard.TryGetComponent(out IShootable shootable))
+        {
+            shootable.OnShoot(_throwForce * _direction);
+            canDash = true;
+        }
+
+        _heldHazard = null;
+
+    }
 }

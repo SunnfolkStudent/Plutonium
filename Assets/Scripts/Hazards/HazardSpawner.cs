@@ -18,18 +18,12 @@ public class HazardSpawner : MonoBehaviour
             for (int i = 0; i < HazardManager.Instance.hazards.Count; i++)
             {
                _hazardObject = HazardManager.Instance.hazards[i];
-                _spawnedObject = Instantiate(_hazardObject, transform.position, Quaternion.identity);
+                _spawnedObject = Instantiate(_hazardObject, HazardManager.Instance.spawnPointsHazards[i].transform.position, Quaternion.identity);
                 _currentSpawnedObject = _spawnedObject;
                
                 Debug.Log(HazardManager.Instance.hazards[i].name);
             }
             _spawned = true;
         }
-    }
-
-    private void DisplayHazards(int i)
-    {
-        hazardSlots[i].gameObject.SetActive(true);
-       // hazardSlots[i].transform.GetChild(0).GetComponent<Image>().sprite = HazardManager.Instance.hazards[i].sprite;
     }
 }

@@ -9,6 +9,8 @@ public class PlayerController : MonoBehaviour
     private PlayerDash _dash;
     private InputManager _input;
     private PlayerDamage _damage;
+    private PlayerPickupManager _pickup;
+    private bool _slowed;
     private PlayerEventReferences fmod;
 
     private void Start()
@@ -17,8 +19,9 @@ public class PlayerController : MonoBehaviour
         _dash = GetComponent<PlayerDash>();
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
+        _pickup = GetComponent<PlayerPickupManager>();
         fmod = GetComponent<PlayerEventReferences>();
-        // Initialize (load) all FMOD banks, should be put at initial game startup(?)
+        // Initialize (load) all FMOD banks, should be put at initial game startup(?) instead of on player load like here
         FMODUnity.RuntimeManager.LoadBank("Master", true);
     }
 
@@ -27,7 +30,11 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-        _dash.Dash(_input.LookDirection, _input.DashPressed, fmod.Dashes[playerType]);
+
+        if(_pickup.canDash)
+        {
+            _dash.Dash(_input.LookDirection, _input.DashPressed, fmod.Dashes[playerType]);
+        }
     }
 
     private void FixedUpdate()
@@ -40,10 +47,35 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard"))
+        if (other.gameObject.CompareTag("SlowHazard") && !_slowed)
         {
             _movement._moveSpeed *= 0.5f;
+            _dash.dashSpeed *= 0.5f;
+            _dash.dashDuration *= 0.5f;
+            //_dash.dashDuration *= 0.5f;
+            _slowed = true;
             
+        }
+
+        if (other.gameObject.CompareTag("StunHazard") && !_slowed)
+        {
+            _dash.canMove = false;
+            _pickup.canDash = false;
+            _slowed = true;
+            StartCoroutine(_damage.StunPlayer(_slowed));
+            Debug.Log(_slowed);
+            Destroy(other.gameObject);
+        }
+    }
+
+    public void OnTriggerExit2D(Collider2D other)
+    {
+        if (other.gameObject.CompareTag("SlowHazard") && _slowed)
+        {
+            _movement._moveSpeed /= 0.5f;
+            _dash.dashSpeed /= 0.5f;
+            _dash.dashDuration /= 0.5f;
+            _slowed = false;
         }
     }
 

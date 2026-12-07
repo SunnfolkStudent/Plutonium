@@ -6,11 +6,11 @@ using FMODUnity;
 
 public class PlayerDash : MonoBehaviour
 {
-    [SerializeField] private float dashSpeed = 15f;
+    public float dashSpeed = 15f;
     private Rigidbody2D _rigidbody;
     private InputManager _inputManager;
     private CircleCollider2D _collider2D;
-    [SerializeField] private float dashDuration = 0.3f;
+    public float dashDuration = 0.3f;
     private float _dashDelay = 1f;
     private bool canDash = true;
     public bool canMove = true;

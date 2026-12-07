@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Splines;
 
 public class HazardPrefabManager : MonoBehaviour
 {
@@ -11,6 +12,22 @@ public class HazardPrefabManager : MonoBehaviour
         _hazardObject = GetComponent<Rigidbody2D>().gameObject;
     }
 
+    private void OnEnable()
+    {
+        if (HazardManager.Instance != null && !HazardManager.Instance.sceneHazards.Contains(_hazardObject))
+        {
+            HazardManager.Instance.sceneHazards.Add(_hazardObject);
+        }
+    }
+
+    private void OnDisable()
+    {
+        if (HazardManager.Instance != null)
+        {
+            HazardManager.Instance.sceneHazards.Remove(_hazardObject);
+        }
+    }
+
     private void Start()
     {
         switch (hazardState)
@@ -20,6 +37,9 @@ public class HazardPrefabManager : MonoBehaviour
                 break;
             case HazardState.Damage:
                 _hazardObject.tag = "DamageHazard";
+                break;
+            case HazardState.Stun:
+                _hazardObject.tag = "StunHazard";
                 break;
             default:
                 _hazardObject.tag = "Untagged";
@@ -34,9 +54,20 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Damage:
                 _hazardObject.tag = "DamageHazard";
                 break;
+            case HazardState.Stun:
+                _hazardObject.tag = "StunHazard";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if(!collision.gameObject.CompareTag("Player"))
+        {
+            Destroy(_hazardObject);
         }
     }
 }
@@ -45,5 +76,6 @@ public enum HazardState
 {
     Move,
     Slow,
+    Stun,
     Damage
 }
