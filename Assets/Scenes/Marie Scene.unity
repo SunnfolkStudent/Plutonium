@@ -273,7 +273,7 @@ GameObject:
   - component: {fileID: 960833570}
   - component: {fileID: 960833571}
   m_Layer: 0
-  m_Name: ParryTest
+  m_Name: MusicHandler
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -309,11 +309,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: 139863059
-      Data2: 1075141958
-      Data3: -848196732
-      Data4: -670484318
-    Path: event:/sfx/character/frog_parry
+      Data1: 85371102
+      Data2: 1087962500
+      Data3: -1484575087
+      Data4: -1574735867
+    Path: event:/music/axolotl_reef
   Event: 
   EventPlayTrigger: 1
   EventStopTrigger: 0
