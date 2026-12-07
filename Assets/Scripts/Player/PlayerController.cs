@@ -25,7 +25,7 @@ public class PlayerController : MonoBehaviour
     {
         if(_pickup.canDash)
         {
-            _dash.Dash(_input.LookDirection, _input.DashPressed);
+            _dash.Dash(_input.LookDirection, _input.DashPressed); //adding ||_pickup.isDashing breaks it
         }
     }
 
@@ -34,6 +34,7 @@ public class PlayerController : MonoBehaviour
         if(_dash.canMove)
         {
             _movement.UpdateMovement(_input.MoveDirection);
+            _pickup.isDashing = false;
         }
     }
 

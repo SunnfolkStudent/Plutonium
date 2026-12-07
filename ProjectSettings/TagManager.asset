@@ -8,6 +8,9 @@ TagManager:
   - DamageHazard
   - StunHazard
   - Pickup
+  - Barell
+  - Firebar
+  - Pit
   layers:
   - Default
   - TransparentFX

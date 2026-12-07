@@ -9,11 +9,11 @@ public class PlayerPickupManager : MonoBehaviour
 {
     private float _range = 1.5f;
     private float _distance; //distance between player and object
-    public HazardState hazardState;
     private float _throwForce = 20f;
     private Vector2 _direction;
     private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
     public bool canDash;
+    public bool isDashing;
     
     private GameObject _heldHazard;
    [SerializeField] private Rigidbody2D _rb;
@@ -117,6 +117,7 @@ public class PlayerPickupManager : MonoBehaviour
             shootables.OnShoot(_throwForce * _direction);
             Debug.Log("playershoot");
             canDash = true;
+            isDashing = true;
         }
 
         _heldHazard = null;
