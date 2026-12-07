@@ -8,8 +8,6 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
     private bool _isThrown;
-    public HazardState hazardState;
-    public HazardState hazardState2;
     
     private Rigidbody2D _rb;
     private Collider2D _collider;
@@ -36,12 +34,22 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     //shoot
     public void OnShoot(Vector2 ThrowVelocity)
     {
-        _startPosition = transform.position;
-        _isThrown = true;
-        
-        _rb.bodyType = RigidbodyType2D.Dynamic;
-        _rb.linearVelocity = ThrowVelocity;
-        _collider.enabled = true;
+        if (_rb.gameObject.CompareTag("SlowHazard"))
+        {
+            _isThrown = true;
+            _rb.bodyType = RigidbodyType2D.Static;
+            _collider.enabled = true;
+            _collider.isTrigger = true;
+        }
+        else
+        {
+            _startPosition = transform.position;
+            _isThrown = true;
+
+            _rb.bodyType = RigidbodyType2D.Dynamic;
+            _rb.linearVelocity = ThrowVelocity;
+            _collider.enabled = true;
+        }
         
     }
 

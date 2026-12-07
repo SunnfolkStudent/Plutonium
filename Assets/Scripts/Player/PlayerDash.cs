@@ -14,7 +14,7 @@ public class PlayerDash : MonoBehaviour
     private float _dashDelay = 1f;
     private bool canDash = true;
     public bool canMove = true;
-    private bool Dashing;
+    public bool Dashing;
 
     private StudioEventEmitter emitter;
 
@@ -61,24 +61,27 @@ public class PlayerDash : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        PlayerDash otherPlayerDash = other.GetComponent<PlayerDash>();
-        Rigidbody2D otherRigidbody = other.GetComponent<Rigidbody2D>();
-        InputManager otherInput = other.GetComponent<InputManager>();
-        if (otherPlayerDash.Dashing == true && Dashing)
-        { 
-            _rigidbody.linearVelocity = Vector2.zero;
-            _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f,  ForceMode2D.Impulse);
-            otherRigidbody.linearVelocity = Vector2.zero;
-            otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
-            // sfx dash parry
-            RuntimeManager.PlayOneShot(fmod.DashParry, transform.position);
-        }
-        else if (other.gameObject.CompareTag("Player") && Dashing)
+        if(other.gameObject.CompareTag("Player"))
         {
-            other.GetComponent<CircleCollider2D>().enabled = false;
-            Destroy(other.gameObject);
-            Debug.Log(other.name);
-            // sfx dash kill
+            PlayerDash otherPlayerDash = other.GetComponent<PlayerDash>();
+            Rigidbody2D otherRigidbody = other.GetComponent<Rigidbody2D>();
+            InputManager otherInput = other.GetComponent<InputManager>();
+            if (otherPlayerDash.Dashing == true && Dashing)
+            {
+                _rigidbody.linearVelocity = Vector2.zero;
+                _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f, ForceMode2D.Impulse);
+                otherRigidbody.linearVelocity = Vector2.zero;
+                otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
+                // sfx dash parry
+                RuntimeManager.PlayOneShot(fmod.DashParry, transform.position);
+            }
+            else if (other.gameObject.CompareTag("Player") && Dashing)
+            {
+                other.GetComponent<CircleCollider2D>().enabled = false;
+                Destroy(other.gameObject);
+                Debug.Log(other.name);
+                // sfx dash kill
+            }
         }
     }
 }

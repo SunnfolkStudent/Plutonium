@@ -41,6 +41,9 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Stun:
                 _hazardObject.tag = "StunHazard";
                 break;
+            case HazardState.Move:
+                _hazardObject.tag = "Barell";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
@@ -57,6 +60,9 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Stun:
                 _hazardObject.tag = "StunHazard";
                 break;
+            case HazardState.Move:
+                _hazardObject.tag = "Barell";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
@@ -65,7 +71,7 @@ public class HazardPrefabManager : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(!collision.gameObject.CompareTag("Player"))
+        if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.CompareTag("Firebar"))
         {
             Destroy(_hazardObject);
         }
