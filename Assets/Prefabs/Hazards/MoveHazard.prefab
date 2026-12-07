@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 46283773527698719}
   - component: {fileID: -6420609753720035330}
   - component: {fileID: -3809788008511226180}
+  - component: {fileID: 6969226574937284617}
   m_Layer: 0
   m_Name: MoveHazard
   m_TagString: Untagged
@@ -184,3 +185,39 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 540907d6155000f4ba904e1a88d6a49b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HazardController
+  spline:
+    m_EditModeType: 1
+    m_Knots: []
+    m_MetaData: []
+    m_Closed: 0
+    m_IntData:
+      m_Data: []
+    m_FloatData:
+      m_Data: []
+    m_Float4Data:
+      m_Data: []
+    m_ObjectData:
+      m_Data: []
+--- !u!114 &6969226574937284617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010733075995097449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
+  m_Target: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_LoopMode: 1
+  m_Method: 0
+  m_Duration: 1
+  m_MaxSpeed: 10
+  m_EasingMode: 0
+  m_AlignmentMode: 1
+  m_ObjectForwardAxis: 2
+  m_ObjectUpAxis: 1
+  m_StartOffset: 0

@@ -42,6 +42,9 @@ public class PlayerController : MonoBehaviour
         if (other.gameObject.CompareTag("SlowHazard") && !_slowed)
         {
             _movement._moveSpeed *= 0.5f;
+            _dash.dashSpeed *= 0.5f;
+            _dash.dashDuration *= 0.5f;
+            //_dash.dashDuration *= 0.5f;
             _slowed = true;
             
         }
@@ -61,6 +64,8 @@ public class PlayerController : MonoBehaviour
         if (other.gameObject.CompareTag("SlowHazard") && _slowed)
         {
             _movement._moveSpeed /= 0.5f;
+            _dash.dashSpeed /= 0.5f;
+            _dash.dashDuration /= 0.5f;
             _slowed = false;
         }
     }
