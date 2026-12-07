@@ -11,7 +11,6 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     public HazardState hazardState;
     public HazardState hazardState2;
     
-    public PickupType type;
     private Rigidbody2D _rb;
     private Collider2D _collider;
     
