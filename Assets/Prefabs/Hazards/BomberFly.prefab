@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: -3809788008511226180}
   - component: {fileID: 5769265311971733651}
   m_Layer: 0
-  m_Name: SlowHazard
+  m_Name: BomberFly
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

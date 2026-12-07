@@ -41,6 +41,9 @@ public class HazardPrefabManager : MonoBehaviour
             case HazardState.Stun:
                 _hazardObject.tag = "StunHazard";
                 break;
+            case HazardState.Move:
+                _hazardObject.tag = "Barell";
+                break;
             default:
                 _hazardObject.tag = "Untagged";
                 break;
@@ -56,6 +59,9 @@ public class HazardPrefabManager : MonoBehaviour
                 break;
             case HazardState.Stun:
                 _hazardObject.tag = "StunHazard";
+                break;
+            case HazardState.Move:
+                _hazardObject.tag = "Barell";
                 break;
             default:
                 _hazardObject.tag = "Untagged";

@@ -8,8 +8,6 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
     private bool _isThrown;
-    public HazardState hazardState;
-    public HazardState hazardState2;
     
     private Rigidbody2D _rb;
     private Collider2D _collider;

@@ -44,7 +44,6 @@ public class PlayerController : MonoBehaviour
             _movement._moveSpeed *= 0.5f;
             _dash.dashSpeed *= 0.5f;
             _dash.dashDuration *= 0.5f;
-            //_dash.dashDuration *= 0.5f;
             _slowed = true;
             
         }
