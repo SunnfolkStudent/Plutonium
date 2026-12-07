@@ -19,6 +19,7 @@ public class PlayerDamage : MonoBehaviour
         if (other.gameObject.CompareTag("DamageHazard"))
         {
             Destroy(gameObject);
+            Destroy(other.gameObject, 0.5f);
             
         }
     }

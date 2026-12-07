@@ -1,13 +1,14 @@
 using System;
 using Inventory;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
 
 public class PlayerPickupManager : MonoBehaviour
 {
-    private float _range = 2f;
-    private ColliderDistance2D _distance; //distance between player and object
+    private float _range = 1.5f;
+    private float _distance; //distance between player and object
     private float _throwForce = 20f;
     private Vector2 _direction;
     private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
@@ -59,9 +60,9 @@ public class PlayerPickupManager : MonoBehaviour
             if (!hazard.TryGetComponent(out IPickupable pickupable)) continue;
             
             _hazardCollider = HazardManager.Instance.sceneHazards[i].GetComponent<Collider2D>();
-            _distance = Physics2D.Distance(_playerCollider, _hazardCollider);
-
-            if (_distance.distance < _range && hazard.TryGetComponent(out IPickupable pickups))
+            // _distance = Physics2D.Distance(_playerCollider, _hazardCollider);
+            _distance = Vector3.Distance(_rb.transform.position, hazard.transform.position); 
+            if (_distance < _range && hazard.TryGetComponent(out IPickupable pickups))
             {
                 _heldHazard = hazard;
                 pickups.OnPickup();

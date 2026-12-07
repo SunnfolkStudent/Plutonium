@@ -65,7 +65,7 @@ public class HazardPrefabManager : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if(gameObject.CompareTag("StunHazard"))
+        if(!collision.gameObject.CompareTag("Player"))
         {
             Destroy(_hazardObject);
         }

@@ -56,6 +56,7 @@ public class PlayerController : MonoBehaviour
             _slowed = true;
             StartCoroutine(_damage.StunPlayer(_slowed));
             Debug.Log(_slowed);
+            Destroy(other.gameObject);
         }
     }
 
