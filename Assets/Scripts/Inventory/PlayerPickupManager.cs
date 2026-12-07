@@ -11,6 +11,7 @@ public class PlayerPickupManager : MonoBehaviour
     private float _throwForce = 20f;
     private Vector2 _direction;
     private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
+    public bool canDash;
     
     private GameObject _heldHazard;
    [SerializeField] private Rigidbody2D _rb;
@@ -21,6 +22,7 @@ public class PlayerPickupManager : MonoBehaviour
 
     private void Start()
     {
+        canDash = true;
         _rb = GetComponent<Rigidbody2D>();
         _playerCollider = _rb.GetComponent<Collider2D>();
         _inputManager = GetComponent<InputManager>();
@@ -63,6 +65,7 @@ public class PlayerPickupManager : MonoBehaviour
             {
                 _heldHazard = hazard;
                 pickups.OnPickup();
+                canDash = false;
 
                 break;
             }
@@ -75,6 +78,7 @@ public class PlayerPickupManager : MonoBehaviour
         if (_heldHazard.TryGetComponent(out IShootable shootable))
         {
             shootable.OnShoot(_throwForce * _direction);
+            canDash = true;
         }
 
         _heldHazard = null;

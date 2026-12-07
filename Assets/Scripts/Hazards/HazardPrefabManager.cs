@@ -56,13 +56,10 @@ public class HazardPrefabManager : MonoBehaviour
         }
     }
 
-    // private void OnCollisionEnter2D(Collision2D collision)
-    // {
-    //     if (collision.gameObject.CompareTag("Player"))
-    //     {
-    //         Destroy(_hazardObject);
-    //     }
-    // }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        Destroy(_hazardObject);
+    }
 }
 
 public enum HazardState

@@ -8,6 +8,7 @@ public class PlayerController : MonoBehaviour
     private PlayerDash _dash;
     private InputManager _input;
     private PlayerDamage _damage;
+    private PlayerPickupManager _pickup;
 
     private void Start()
     {
@@ -15,11 +16,15 @@ public class PlayerController : MonoBehaviour
         _dash = GetComponent<PlayerDash>();
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
+        _pickup = GetComponent<PlayerPickupManager>();
     }
 
     private void Update()
     {
-        _dash.Dash(_input.LookDirection, _input.DashPressed);
+        if(_pickup.canDash)
+        {
+            _dash.Dash(_input.LookDirection, _input.DashPressed);
+        }
     }
 
     private void FixedUpdate()
