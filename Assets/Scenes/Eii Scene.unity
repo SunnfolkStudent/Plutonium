@@ -1091,6 +1091,7 @@ MonoBehaviour:
   hazards:
   - {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
   - {fileID: 2010733075995097449, guid: 58c1251518236ed4d93118c948875bea, type: 3}
+  - {fileID: 2010733075995097449, guid: 134b69b5d3f154a4eb7af8024d538160, type: 3}
   sceneHazards: []
   spawnPointsHazards:
   - {fileID: 1354233210}

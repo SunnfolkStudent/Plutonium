@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 7094313637646428573}
   - component: {fileID: 46283773527698719}
   - component: {fileID: 7209151256282443898}
-  - component: {fileID: -3809788008511226180}
   - component: {fileID: -5713643265784318584}
   m_Layer: 0
   m_Name: Barrell
@@ -173,31 +172,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HazardPrefabManager
   hazardState: 0
   hazardState2: 0
---- !u!114 &-3809788008511226180
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2010733075995097449}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 540907d6155000f4ba904e1a88d6a49b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::HazardController
-  spline:
-    m_EditModeType: 1
-    m_Knots: []
-    m_MetaData: []
-    m_Closed: 0
-    m_IntData:
-      m_Data: []
-    m_FloatData:
-      m_Data: []
-    m_Float4Data:
-      m_Data: []
-    m_ObjectData:
-      m_Data: []
 --- !u!114 &-5713643265784318584
 MonoBehaviour:
   m_ObjectHideFlags: 0
