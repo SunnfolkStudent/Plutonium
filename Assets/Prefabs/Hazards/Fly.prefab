@@ -84,7 +84,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Color: {r: 0.20630117, g: 0.47304395, b: 0.7169812, a: 1}
@@ -185,6 +185,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e35852dafa68b3149a8326c4fae06b8d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
+  _isThrown: 0
+  _isPickedUp: 0
 --- !u!114 &-8649562724165809909
 MonoBehaviour:
   m_ObjectHideFlags: 0
