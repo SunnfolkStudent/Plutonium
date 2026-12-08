@@ -22,7 +22,7 @@ public class ArrowShot : MonoBehaviour
     {
         for (int i = 0; i < spawnPoint.Length; i++)
         {
-            Instantiate(arrow, spawnPoint[i].position, spawnPoint[i].rotation);
+            Instantiate(arrow, spawnPoint[i].position,  spawnPoint[i].rotation);
         }
         _shotTimer = Time.deltaTime + timeBetweenShots;
     }
