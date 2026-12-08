@@ -12,11 +12,14 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private Transform _transform;
     private Rigidbody2D _rigidbody;
 
+    private PlayerDash _dash;
+
     private void Start()
     {
         _transform = GetComponent<Transform>();
         _rigidbody = GetComponent<Rigidbody2D>();
         _collider = GetComponent<Collider2D>();
+        _dash = GetComponent<PlayerDash>();
     }
 
     public void UpdateMovement(Vector2 moveDirection)
@@ -44,6 +47,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
         _rigidbody.linearVelocity = throwForce;
         _collider.enabled = true;
+        _dash.Dashing  = true;
     }
     private void FixedUpdate()
     {
@@ -66,6 +70,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private void StopHazard()
     {
         isThrown = false;
+        _dash.Dashing = false;
         _rigidbody.linearVelocity = Vector2.zero;
     }
 }
