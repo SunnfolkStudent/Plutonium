@@ -7,7 +7,8 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
 {
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
-    private bool _isThrown;
+    public bool _isThrown;
+    public bool _isPickedUp;
     
     private Rigidbody2D _rb;
     private Collider2D _collider;
@@ -29,6 +30,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         _rb.bodyType = RigidbodyType2D.Kinematic;
         
         _collider.enabled = false;
+        _isPickedUp = true;
     }
 
     //shoot
@@ -40,6 +42,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
             _rb.bodyType = RigidbodyType2D.Static;
             _collider.enabled = true;
             _collider.isTrigger = true;
+            _isPickedUp = false;
         }
         else
         {
@@ -49,6 +52,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
             _rb.bodyType = RigidbodyType2D.Dynamic;
             _rb.linearVelocity = ThrowVelocity;
             _collider.enabled = true;
+            _isPickedUp = false;
         }
         
     }
