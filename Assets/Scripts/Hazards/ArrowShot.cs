@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class ArrowShot : MonoBehaviour
 {
-    [SerializeField] private Transform spawnPoint;
+    [SerializeField] private Transform[] spawnPoint;
     [SerializeField] private float timeBetweenShots = 2f;
     private float _shotTimer;
     [SerializeField] private GameObject arrow;
@@ -20,7 +20,10 @@ public class ArrowShot : MonoBehaviour
 
     private void Shoot()
     {
-        Instantiate(arrow, spawnPoint.position, spawnPoint.rotation);
+        for (int i = 0; i < spawnPoint.Length; i++)
+        {
+            Instantiate(arrow, spawnPoint[i].position, spawnPoint[i].rotation);
+        }
         _shotTimer = Time.deltaTime + timeBetweenShots;
     }
     

@@ -8,7 +8,8 @@ public class ArrowController : MonoBehaviour
     private void Start()
     {
         _rigidbody = GetComponent<Rigidbody2D>();
-        _rigidbody.linearVelocity = transform.right * shotSpeed;
+        _rigidbody.linearVelocity = -transform.right * shotSpeed;
+        Debug.Log(_rigidbody.linearVelocity);
     }
     private void OnCollisionEnter2D(Collision2D collision)
     {
