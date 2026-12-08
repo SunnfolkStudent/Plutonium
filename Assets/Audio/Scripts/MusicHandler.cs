@@ -1,18 +1,13 @@
 using UnityEngine;
 using FMODUnity;
 using FMOD.Studio;
+using System;
 
 public class MusicHandler : MonoBehaviour
 {
-    private EventInstance currentSongInstance = default;
-    private EventReference currentSongReference = default;
+    static private EventInstance currentSongInstance = default;
+    private EventInstance otherSongInstance = default;
     public EventReference songReference = default;
-
-    // void Awake()
-    // {
-    //     // Let MusicHandler persist through scene transitions
-    //     DontDestroyOnLoad(gameObject);
-    // }
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -23,31 +18,20 @@ public class MusicHandler : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     // Starts playing a song which will persist until it is stopped,
     // or until a new song is started with this same method.
-    // Can (and should) be called from other scripts.
+    // Can (and should?) be called from other scripts.
     public void PlaySongFMOD(EventReference newSongReference)
     {
-        // Don't do anything if new song is the current song
-        if (newSongReference.Guid == currentSongReference.Guid)
-        {
-            return;
-        }
-
-        // Update the EventReference to correspond to the new song
-        currentSongReference = newSongReference;
-
         // Stop current song if one is playing
         if (currentSongInstance.isValid())
         {
+            Debug.Log("Another song is already playing, stopping that song");
             currentSongInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
         }
+
+        // Update the EventReference to correspond to the new song
+        // currentSongReference = newSongReference;
 
         // Play new song
         currentSongInstance = RuntimeManager.CreateInstance(newSongReference);
