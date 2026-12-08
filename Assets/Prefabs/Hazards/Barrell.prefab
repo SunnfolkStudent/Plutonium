@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 46283773527698719}
   - component: {fileID: 7209151256282443898}
   - component: {fileID: -5713643265784318584}
+  - component: {fileID: -8342931789639473949}
   m_Layer: 0
   m_Name: Barrell
   m_TagString: Barell
@@ -29,8 +30,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2010733075995097449}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -1.44, y: 1.92, z: 0}
+  m_LocalRotation: {x: -0.5004746, y: 0.49952498, z: -0.49952492, w: 0.50047463}
+  m_LocalPosition: {x: -7.5971413, y: -0.03507495, z: 0}
   m_LocalScale: {x: 0.15, y: 0.15, z: 0.15}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -186,3 +187,26 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
   _isPickedUp: 0
+--- !u!114 &-8342931789639473949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2010733075995097449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
+  m_Target: {fileID: 439251729854789748, guid: 0d05e0b305c2c4040ace53e3f604338f, type: 3}
+  m_PlayOnAwake: 1
+  m_LoopMode: 1
+  m_Method: 1
+  m_Duration: 5.619234
+  m_MaxSpeed: 10
+  m_EasingMode: 0
+  m_AlignmentMode: 0
+  m_ObjectForwardAxis: 2
+  m_ObjectUpAxis: 1
+  m_StartOffset: 0

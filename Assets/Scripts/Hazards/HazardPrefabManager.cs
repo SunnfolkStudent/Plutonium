@@ -73,7 +73,10 @@ public class HazardPrefabManager : MonoBehaviour
     {
         if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.CompareTag("Firebar"))
         {
-            Destroy(_hazardObject);
+            if(!gameObject.CompareTag("Barell"))
+            {
+                Destroy(_hazardObject);
+            }
         }
     }
 }
