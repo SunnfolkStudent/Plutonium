@@ -1,4 +1,5 @@
 using System;
+using Inventory;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -9,15 +10,12 @@ public class FlyMovement : MonoBehaviour
    private Vector2 _movement;
    private float _timeLeftTimer;
    [SerializeField] float _timeLeft = 2f;
-   
-   private Vector3 _startPosition;
-   private float _posX;
-   private float _posY;
+   private ItemPickup _itemPickup;
 
    private void Start()
    {
       _rigidBody = GetComponent<Rigidbody2D>();
-      _startPosition = transform.position;
+      _itemPickup = GetComponent<ItemPickup>();
    }
 
    private void Update()
@@ -32,6 +30,9 @@ public class FlyMovement : MonoBehaviour
 
    private void FixedUpdate()
    {
-       _rigidBody.linearVelocity = _movement * speed;
+       if (!_itemPickup._isPickedUp && !_itemPickup._isThrown)
+       {
+           _rigidBody.linearVelocity = _movement * speed;
+       }
    }
 }
