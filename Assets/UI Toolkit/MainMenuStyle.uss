@@ -1,0 +1,16 @@
+:root {
+}
+
+.header {
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: upper-left;
+    -unity-font-definition: url("project://database/Assets/Fonts/Lexend-VariableFont_wght.ttf?fileID=12800000&guid=b857fbb3822bb3542b1c82ff8bc793fe&type=3#Lexend-VariableFont_wght");
+    -unity-font-style: bold;
+}
+
+Button {
+    rotate: -3deg;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-out;
+}

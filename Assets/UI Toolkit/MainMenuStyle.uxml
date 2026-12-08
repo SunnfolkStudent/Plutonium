@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UI%20Toolkit/MainMenuStyle.uss?fileID=7433441132597879392&amp;guid=82f48f9e898b01e4cba39a81dbc66815&amp;type=3#MainMenuStyle"/>
+    <ui:VisualElement style="flex-grow: 1;">
+        <ui:Label text="Label" parse-escape-sequences="true" selectable="false" focusable="false" class="header" style="transition-duration: 4s; transition-timing-function: ease-out; rotate: -3deg;"/>
+    </ui:VisualElement>
+    <ui:Button text="Button" name="Button" selectable="true" style="top: -577px;"/>
+</ui:UXML>
