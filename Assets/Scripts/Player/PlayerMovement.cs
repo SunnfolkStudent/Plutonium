@@ -12,6 +12,9 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private Transform _transform;
     private Rigidbody2D _rigidbody;
 
+    private float _timeAfterThrown = 1f;
+    private float _timeAfterThrownTimer;
+
     private PlayerDash _dash;
 
     private void Start()
@@ -33,6 +36,14 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         }
     }
 
+    private void Update()
+    {
+        if (isThrown)
+        {
+            _timeAfterThrownTimer -= Time.deltaTime;
+        }
+    }
+
     public void OnPickup()
     {
         isThrown = false;
@@ -46,8 +57,12 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
         _rigidbody.linearVelocity = throwForce;
-        _collider.enabled = true;
-        _dash.Dashing  = true;
+        _dash.Dashing = true;
+        if(_timeAfterThrownTimer <= 0f)
+        {
+            _collider.enabled = true;
+            _timeAfterThrownTimer = Time.time + _timeAfterThrown;
+        }
     }
     private void FixedUpdate()
     {
