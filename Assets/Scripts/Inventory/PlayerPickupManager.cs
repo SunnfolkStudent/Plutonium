@@ -11,7 +11,8 @@ public class PlayerPickupManager : MonoBehaviour
     private float _distance; //distance between player and object
     private float _throwForce = 65f;
     private Vector2 _direction;
-    private float _distancefromPlayer = 0.5f; //cant be too short or it collides with player on shoot
+    private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
+    private float _distanceFromBarrel = 0.5f;
     private float _rotation;
     public bool canDash;
     public bool isDashing;
@@ -42,7 +43,7 @@ public class PlayerPickupManager : MonoBehaviour
                     _rb.transform.position.x - _heldHazard.transform.position.x) * Mathf.Rad2Deg;
                 //somehow player only get shot if behindoffsetplayer is _direction * _distancefromPlayer
                 // and _distancefromPlayer > 1
-                Vector3 behindOffsettPlayer = _direction * _distancefromPlayer;
+                Vector3 behindOffsettPlayer = _direction * _distanceFromBarrel;
                 _rb.transform.position = _heldHazard.transform.position + behindOffsettPlayer;
                 _heldHazard.transform.localRotation = Quaternion.Euler(0f, 0f, _rotation - 90f);
                 //player in barrel

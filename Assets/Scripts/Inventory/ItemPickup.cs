@@ -8,7 +8,12 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
     public bool _isThrown;
+    private bool _stopped;
     public bool _isPickedUp;
+    
+    // [SerializeField] private float _timeAfterThrownTimer;
+    // private float _timeAfterThrown = 0.008f;
+    private bool _justSpawned;
     
     private Rigidbody2D _rb;
     private Collider2D _collider;
@@ -19,11 +24,27 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         _rb = GetComponent<Rigidbody2D>();
         _collider = GetComponent<Collider2D>();
         _collider.enabled = false;
+        _justSpawned = true;
+    }
+
+    private void Update()
+    {
+        // if (_isThrown || _stopped)
+        // {
+        //     _timeAfterThrownTimer -= Time.deltaTime;
+        // }
+        //
+        // if(_timeAfterThrownTimer <= 0f && !_justSpawned)
+        // {
+        //     _collider.enabled = true;
+        //     Debug.Log("DIe");
+        // }
     }
     
     //pickup
     public void OnPickup()
     {
+        _justSpawned = false;
         _isThrown = false;
         _rb.linearVelocity = Vector2.zero;
         _rb.angularVelocity = 0;
@@ -31,6 +52,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         
         _collider.enabled = false;
         _isPickedUp = true;
+        // _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
 
     //shoot
@@ -40,8 +62,8 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         {
             _isThrown = true;
             _rb.bodyType = RigidbodyType2D.Static;
-            _collider.enabled = true;
             _collider.isTrigger = true;
+            _collider.enabled = true;
             _isPickedUp = false;
         }
         else

@@ -14,9 +14,10 @@ GameObject:
   - component: {fileID: 8125099156464833774}
   - component: {fileID: 6880203623280046087}
   - component: {fileID: 5117717800010995656}
-  m_Layer: 0
+  - component: {fileID: 4470542663106567776}
+  m_Layer: 7
   m_Name: Spins
-  m_TagString: Untagged
+  m_TagString: Firebar
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -196,6 +197,31 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FirebarSpin
   anchorPoint: {fileID: 1594945966801946012}
   rotationSpeed: 100
+--- !u!235 &4470542663106567776
+WheelJoint2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 435390990368093049}
+  m_Enabled: 1
+  serializedVersion: 4
+  m_EnableCollision: 1
+  m_ConnectedRigidBody: {fileID: 46283773527698719}
+  m_BreakForce: Infinity
+  m_BreakTorque: Infinity
+  m_BreakAction: 3
+  m_AutoConfigureConnectedAnchor: 1
+  m_Anchor: {x: 0, y: 0}
+  m_ConnectedAnchor: {x: 0, y: 0}
+  m_Suspension:
+    m_DampingRatio: 0.7
+    m_Frequency: 2
+    m_Angle: 90
+  m_UseMotor: 0
+  m_Motor:
+    m_MotorSpeed: 0
+    m_MaximumMotorForce: 10000
 --- !u!1 &2010733075995097449
 GameObject:
   m_ObjectHideFlags: 0
@@ -208,7 +234,7 @@ GameObject:
   - component: {fileID: 3212391183418661768}
   - component: {fileID: 7094313637646428573}
   - component: {fileID: 46283773527698719}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Firebar
   m_TagString: Firebar
   m_Icon: {fileID: 0}

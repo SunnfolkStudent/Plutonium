@@ -15,9 +15,9 @@ GameObject:
   - component: {fileID: 7209151256282443898}
   - component: {fileID: -5713643265784318584}
   - component: {fileID: 6316690425882260265}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Firefly
-  m_TagString: Untagged
+  m_TagString: DamageHazard
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -187,6 +187,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
   _isPickedUp: 0
+  _timeAfterThrownTimer: 0
 --- !u!114 &6316690425882260265
 MonoBehaviour:
   m_ObjectHideFlags: 0

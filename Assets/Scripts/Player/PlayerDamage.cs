@@ -24,7 +24,7 @@ public class PlayerDamage : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("DamageHazard") && !_movement.isThrown)
+        if (other.gameObject.CompareTag("DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Firebar") && !_movement.isThrown)
         {
             Destroy(gameObject);
             if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))

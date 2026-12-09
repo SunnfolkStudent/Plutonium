@@ -1,4 +1,3 @@
-using System.Net;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
@@ -61,7 +60,6 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         for(int i = 0; i < _collider.Length; i++)
         {
             _collider[i].enabled = false;
-            Debug.Log("Safe");
         }
         _rigidbody.linearVelocity = Vector2.zero;
         _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
@@ -95,7 +93,6 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
 
     private void StopHazard()
     {
-        Debug.Log("Stop");
         _rigidbody.linearVelocity = Vector2.zero;
         _dash.Dashing = false;
         isThrown = false;

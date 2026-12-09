@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3769093602584972818}
   - component: {fileID: 439251729854789748}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: barrelPath
   m_TagString: Untagged
   m_Icon: {fileID: 0}
