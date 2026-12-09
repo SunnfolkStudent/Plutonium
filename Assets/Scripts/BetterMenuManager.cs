@@ -7,7 +7,8 @@ using UnityEngine.UI;
 public class BetterMenuManager : MonoBehaviour
 {
     private float timer = 0f; 
-    public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f;
+    public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
+    
     public EventSystem eventSystem; 
     
     // If the Timer is less than... *the* variable... create a number that counts up every frame 
