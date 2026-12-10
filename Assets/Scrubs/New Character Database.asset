@@ -17,14 +17,14 @@ MonoBehaviour:
     characterSprite1: {fileID: -3825863588969617541, guid: c0dc671075157c44491b7f513b5bcf38, type: 3}
     characterSprite2: {fileID: -4820942842697744759, guid: 9dbad5d96d61e4d45b911a3d9113006a, type: 3}
     characterSprite3: {fileID: 0}
-  - characterName: 'Salamander '
-    characterSprite1: {fileID: 0}
-    characterSprite2: {fileID: 0}
-    characterSprite3: {fileID: 0}
   - characterName: 'Maps '
     characterSprite1: {fileID: -4118689495681347844, guid: 09223fd58c478da4984292d05b82874a, type: 3}
     characterSprite2: {fileID: -672569068813456947, guid: e39e72aa232805d479e0fb48da48db6d, type: 3}
     characterSprite3: {fileID: -1154344993935458473, guid: 37a2544513fd1174cada945d34b11df6, type: 3}
+  - characterName: 'Salamander '
+    characterSprite1: {fileID: 0}
+    characterSprite2: {fileID: 0}
+    characterSprite3: {fileID: 0}
   - characterName: 'Frog '
     characterSprite1: {fileID: 0}
     characterSprite2: {fileID: 0}
