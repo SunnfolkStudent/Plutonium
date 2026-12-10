@@ -1,22 +1,10 @@
 fileFormatVersion: 2
-guid: bd8db28d35393f744b8d1bf9f7821ac3
+guid: c535aefc0cc6a584e8e2a125c2358edb
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2211790463876795742
-    second: CoralReefsBorder_0
-  - first:
-      213: 1006150460045395298
-    second: CoralReefsBorder_1
-  - first:
-      213: 1470973850042172310
-    second: CoralReefsBorder_2
-  - first:
-      213: 5615642663684581144
-    second: CoralReefsBorder_3
-  - first:
-      213: 12262331200517564
-    second: CoralReefsBorder_4
+      213: -8602268649520037754
+    second: Coral_Reef_Background_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -125,101 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: CoralReefsBorder_0
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 2004
-        width: 106
-        height: 122
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e5d09f455bbd1be10800000000000000
-      internalID: 2211790463876795742
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: CoralReefsBorder_1
-      rect:
-        serializedVersion: 2
-        x: 56
-        y: 2111
-        width: 59
-        height: 49
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2650a99338096fd00800000000000000
-      internalID: 1006150460045395298
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: CoralReefsBorder_2
-      rect:
-        serializedVersion: 2
-        x: 140
-        y: 956
-        width: 3700
-        height: 1204
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 69307ad4ce2f96410800000000000000
-      internalID: 1470973850042172310
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: CoralReefsBorder_3
-      rect:
-        serializedVersion: 2
-        x: 0
-        y: 1654
-        width: 223
-        height: 338
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 817a27aef35ceed40800000000000000
-      internalID: 5615642663684581144
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: CoralReefsBorder_4
+      name: Coral_Reef_Background_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
         width: 3840
-        height: 1681
+        height: 2160
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -228,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cb5335776809b2000800000000000000
-      internalID: 12262331200517564
+      spriteID: 68001e27d3a9e9880800000000000000
+      internalID: -8602268649520037754
       vertices: []
       indices: 
       edges: []
@@ -248,11 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      CoralReefsBorder_0: 2211790463876795742
-      CoralReefsBorder_1: 1006150460045395298
-      CoralReefsBorder_2: 1470973850042172310
-      CoralReefsBorder_3: 5615642663684581144
-      CoralReefsBorder_4: 12262331200517564
+      Coral_Reef_Background_0: -8602268649520037754
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

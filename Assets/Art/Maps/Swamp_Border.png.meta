@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3ef5e267fd0512946b54b3dfdcc8c21c
+guid: 7b0cf34eb0a22e34199e81a5d86a95d3
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8257997644695463458
-    second: SwampBorder_0
+      213: 7456705317946239182
+    second: Swamp_Border_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SwampBorder_0
+      name: Swamp_Border_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: ed91ae715e2b56d80800000000000000
-      internalID: -8257997644695463458
+      spriteID: ec8a3f6baf98b7760800000000000000
+      internalID: 7456705317946239182
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SwampBorder_0: -8257997644695463458
+      Swamp_Border_0: 7456705317946239182
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
