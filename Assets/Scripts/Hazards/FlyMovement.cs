@@ -11,10 +11,14 @@ public class FlyMovement : MonoBehaviour
    private float _timeLeftTimer;
    [SerializeField] float _timeLeft = 2f;
    private ItemPickup _itemPickup;
+   
+   private Animator _animator;
 
    private void Start()
    {
       _rigidBody = GetComponent<Rigidbody2D>();
+      _itemPickup = GetComponent<ItemPickup>();
+      _animator = GetComponent<Animator>();
       _itemPickup = GetComponent<ItemPickup>();
    }
 
@@ -33,6 +37,18 @@ public class FlyMovement : MonoBehaviour
        if (!_itemPickup._isPickedUp && !_itemPickup._isThrown)
        {
            _rigidBody.linearVelocity = _movement * speed;
+       }
+   }
+   
+
+   private void OnCollisionEnter2D(Collision2D collision)
+   {
+       if (collision.gameObject.layer != LayerMask.NameToLayer("Hazard"))
+       {
+           if (_itemPickup._isThrown)
+           {
+               _animator.Play("Boom");
+           }
        }
    }
 }

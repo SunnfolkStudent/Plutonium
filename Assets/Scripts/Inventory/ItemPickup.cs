@@ -10,6 +10,10 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     public bool _isThrown;
     private bool _stopped;
     public bool _isPickedUp;
+    private float _distance;
+
+    // private float wallRange = 1f;
+    // public GameObject wall;
     
     // [SerializeField] private float _timeAfterThrownTimer;
     // private float _timeAfterThrown = 0.008f;
@@ -23,32 +27,24 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     {
         _rb = GetComponent<Rigidbody2D>();
         _collider = GetComponent<Collider2D>();
-        _collider.enabled = false;
-        //_justSpawned = true;
+        //_collider.enabled = false;
     }
 
-    private void Update()
-    {
-        // if (_isThrown || _stopped)
-        // {
-        //     _timeAfterThrownTimer -= Time.deltaTime;
-        // }
-        //
-        // if(_timeAfterThrownTimer <= 0f && !_justSpawned)
-        // {
-        //     _collider.enabled = true;
-        //     Debug.Log("DIe");
-        // }
-    }
+    // private void Update()
+    // {
+    //     _distance = Vector3.Distance(_rb.transform.position, wall.transform.position);
+    //     if (_distance < wallRange)
+    //     {
+    //         print ("turn around");
+    //     }
+    // }
+    
     
     //pickup
     public void OnPickup()
     {
-        Debug.Log("OnPickup");
         if(!_isPickedUp)
         {
-            Debug.Log("Is PickedUp");
-           // _justSpawned = false;
             _isThrown = false;
             _rb.linearVelocity = Vector2.zero;
             _rb.angularVelocity = 0;
@@ -57,7 +53,6 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
             _collider.enabled = false;
             _isPickedUp = true;
         }
-        // _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
 
     //shoot
@@ -112,6 +107,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         _isThrown = false;
         _rb.linearVelocity = Vector2.zero;
         _rb.angularVelocity = 0;
+        Destroy(gameObject, 0.5f);
     }
 }
 }

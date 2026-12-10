@@ -69,16 +69,16 @@ public class HazardPrefabManager : MonoBehaviour
         // }
     // }
 
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.layer.Equals(LayerMask.NameToLayer("Hazard")))
-        {
-            if(!gameObject.CompareTag("Hazard/Barell") && !gameObject.CompareTag("Hazard/Firebar"))
-            {
-                Destroy(_hazardObject);
-            }
-        }
-    }
+    // private void OnCollisionEnter2D(Collision2D collision)
+    // {
+    //     if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.layer.Equals(LayerMask.NameToLayer("Hazard")))
+    //     {
+    //         if(!gameObject.CompareTag("Hazard/Barell") && !gameObject.CompareTag("Hazard/Firebar") && !gameObject.CompareTag("Hazard/SlowHazard"))
+    //         {
+    //             Destroy(_hazardObject);
+    //         }
+    //     }
+    //}
 }
 
 public enum HazardState

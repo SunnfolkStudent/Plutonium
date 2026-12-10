@@ -5,7 +5,7 @@ public class PlayerPickupManager : MonoBehaviour
 {
     private float _range = 1.5f;
     private float _distance; //distance between player and object
-    private float _throwForce = 65f;
+    private float _throwForce = 35f; 
     private Vector2 _direction;
     private float _distancefromPlayer = 1.5f; //cant be too short or it collides with player on shoot
     private float _distanceFromBarrel = 0.5f;
@@ -14,6 +14,7 @@ public class PlayerPickupManager : MonoBehaviour
     public bool isDashing;
     
     [SerializeField] private bool _isPickedUp;
+    public bool _isThrown;
     
     private GameObject _heldHazard;
    [SerializeField] private Rigidbody2D _rb;
@@ -29,6 +30,7 @@ public class PlayerPickupManager : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         _playerCollider = _rb.GetComponent<Collider2D>();
         _inputManager = GetComponent<InputManager>();
+        _isThrown = false;
     }
 
     private void Update()
@@ -57,11 +59,6 @@ public class PlayerPickupManager : MonoBehaviour
             }
             
         }
-        // else
-        // {
-        //     _itemPickup = null;
-        // }
-
         if (_inputManager.InteractPressed)
         {
             if (_heldHazard == null && !_isPickedUp)
@@ -79,6 +76,7 @@ public class PlayerPickupManager : MonoBehaviour
     private void TryPickupHazard()
     {
         _isPickedUp = true;
+        _isThrown = false;
         for (int i = 0; i < HazardManager.Instance.sceneHazards.Count; i++)
         {
             if (HazardManager.Instance.sceneHazards[i].gameObject.CompareTag("Hazard/Barell"))
@@ -104,7 +102,6 @@ public class PlayerPickupManager : MonoBehaviour
                         Debug.Log("heldhazard barrel");
                         _heldHazard = barell;
                     }
-                    //_itemPickup = _heldHazard.GetComponent<ItemPickup>();
                     
                     pickup.OnPickup();
                     canDash = false;
@@ -128,10 +125,6 @@ public class PlayerPickupManager : MonoBehaviour
                     {
                         _heldHazard = hazard;
                     }
-                    // _itemPickup = _heldHazard.GetComponent<ItemPickup>(); 
-                    // if (!_itemPickup._isPickedUp)
-                    // { doesnt do shit
-                    // }
 
                     pickups.OnPickup();
                     canDash = false;
@@ -161,6 +154,7 @@ public class PlayerPickupManager : MonoBehaviour
         }
 
         _isPickedUp = false;
+        _isThrown = true;
 
         _heldHazard = null;
     }

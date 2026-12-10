@@ -7,11 +7,14 @@ public class PlayerDamage : MonoBehaviour
     private float _stunDelay = 1.5f;
     private PlayerDash _dash;
     private PlayerMovement _movement;
+    
+    private PlayerPickupManager _pickup;
 
     private void Start()
     {
        _dash = GetComponent<PlayerDash>();
        _movement = GetComponent<PlayerMovement>();
+       _pickup = GetComponent<PlayerPickupManager>();
     }
     public IEnumerator StunPlayer(bool slowed)
     {
@@ -26,10 +29,21 @@ public class PlayerDamage : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
-            Destroy(gameObject);
-            if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+            if(!other.TryGetComponent(out IPickupable pickup))
             {
-                Destroy(other.gameObject, 0.5f);
+                Destroy(gameObject);
+                if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+                {
+                    Destroy(other.gameObject, 0.5f);
+                }
+            }
+            else
+            {
+                if (_pickup._isThrown)
+                {
+                    Destroy(gameObject);
+                    Destroy(other.gameObject, 0.5f);
+                }
             }
             
         }
