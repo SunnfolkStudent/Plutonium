@@ -69,6 +69,8 @@ public class PlayerPickupManager : MonoBehaviour
         }
         if (_inputManager.InteractPressed)
         {
+            Debug.Log("interact");
+            Debug.Log(_isPickedUp);
             if (_heldHazard == null && !_isPickedUp)
             {
                 Debug.Log("pickup");

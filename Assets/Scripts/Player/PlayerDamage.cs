@@ -11,7 +11,7 @@ public class PlayerDamage : MonoBehaviour
     public bool isDead;
     
     private PlayerPickupManager _pickup;
-    public ItemPickup itemPickup;
+    private ItemPickup _itemPickup;
 
     private void Start()
     {
@@ -64,8 +64,9 @@ public class PlayerDamage : MonoBehaviour
         // in itemPickup the isDead will not work (because multiple players, multiple playerdamage instances)
         if (collision.gameObject.CompareTag("Hazard/DamageHazard"))
         {
+            _itemPickup = collision.gameObject.GetComponent<ItemPickup>();
             Debug.Log(_pickup._isThrown);
-            if (_pickup._itemPickup._isThrown)
+            if (_itemPickup._isThrown)
             {
                 //_pickup._itemPickup._isThrown, makes this work, though unity complains (nullReference Exception on other player)
                 // and it's very much NOT clean code :sob:
