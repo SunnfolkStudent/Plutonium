@@ -28,6 +28,7 @@ public class PlayerController : MonoBehaviour
             _pickup.enabled = false;
             _movement.enabled = false;
             _damage.enabled = false;
+            _dash.gameObject.transform.localScale = new Vector3(0.2f, 0.2f, 0.2f);
             _dash.gameObject.GetComponent<PlayerController>().enabled = false;
         }
     }

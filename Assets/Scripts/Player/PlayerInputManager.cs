@@ -37,7 +37,8 @@ public class PlayerInputManager : MonoBehaviour
             {
                 if (currentScene.name == "odin test scene thingy")
                 { 
-                    playerInputs.TryAdd(gamePad, PlayerInput.Instantiate(playerPrefab, new Vector3(xSpawn, ySpawn, 0), Quaternion.identity,  pairWithDevice: gamePad));
+                    playerInputs.TryAdd(gamePad, PlayerInput.Instantiate(playerPrefab, pairWithDevice: gamePad));
+                    playerInputs[gamePad].transform.position = new Vector3(xSpawn, ySpawn, 0);
                     xSpawn += 3f;
                 }
                 else
