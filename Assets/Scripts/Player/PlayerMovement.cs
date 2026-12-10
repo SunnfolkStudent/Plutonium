@@ -7,10 +7,14 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private float _maxDistance = 10f;
     private Vector2 _startPosition;
     public bool isThrown;
+    private bool _stopped;
     
-    private Collider2D _collider;
+    private Collider2D[] _collider;
     private Transform _transform;
     private Rigidbody2D _rigidbody;
+
+    private float _timeAfterThrown = 2f;
+    [SerializeField] float _timeAfterThrownTimer;
 
     private PlayerDash _dash;
 
@@ -18,8 +22,9 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     {
         _transform = GetComponent<Transform>();
         _rigidbody = GetComponent<Rigidbody2D>();
-        _collider = GetComponent<Collider2D>();
+        _collider = GetComponents<Collider2D>();
         _dash = GetComponent<PlayerDash>();
+        _timeAfterThrownTimer = Time.time + _timeAfterThrown;
     }
 
     public void UpdateMovement(Vector2 moveDirection)
@@ -33,10 +38,30 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         }
     }
 
+    private void Update()
+    {
+        if (isThrown || _stopped)
+        {
+            _timeAfterThrownTimer -= Time.deltaTime;
+        }
+        
+        if(_timeAfterThrownTimer <= 0f)
+        {
+            for(int i = 0; i < _collider.Length; i++)
+            {
+                _collider[i].enabled = true;
+            }
+        }
+    }
+
     public void OnPickup()
     {
         isThrown = false;
-        _collider.enabled = false;
+        _stopped = false;
+        for(int i = 0; i < _collider.Length; i++)
+        {
+            _collider[i].enabled = false;
+        }
         _rigidbody.linearVelocity = Vector2.zero;
     }
     public void OnShoot(Vector2 throwForce)
@@ -46,8 +71,8 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
         _rigidbody.linearVelocity = throwForce;
-        _collider.enabled = true;
-        _dash.Dashing  = true;
+        _dash.Dashing = true;
+        _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
     private void FixedUpdate()
     {
@@ -69,8 +94,10 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
 
     private void StopHazard()
     {
-        isThrown = false;
-        _dash.Dashing = false;
+        Debug.Log("Stop");
         _rigidbody.linearVelocity = Vector2.zero;
+        _dash.Dashing = false;
+        isThrown = false;
+        _stopped = true;
     }
 }

@@ -6,10 +6,12 @@ public class PlayerDamage : MonoBehaviour
 {
     private float _stunDelay = 1.5f;
     private PlayerDash _dash;
+    private PlayerMovement _movement;
 
     private void Start()
     {
        _dash = GetComponent<PlayerDash>();
+       _movement = GetComponent<PlayerMovement>();
     }
     public IEnumerator StunPlayer(bool slowed)
     {
@@ -22,7 +24,7 @@ public class PlayerDamage : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("DamageHazard"))
+        if (other.gameObject.CompareTag("DamageHazard") && !_movement.isThrown)
         {
             Destroy(gameObject);
             if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
@@ -34,7 +36,8 @@ public class PlayerDamage : MonoBehaviour
 
         if (other.gameObject.CompareTag("Pit"))
         {
-            if (!_dash.Dashing) 
+            if (!_dash.Dashing && 
+                !_movement.isThrown) 
             {
                 Destroy(gameObject);
             }

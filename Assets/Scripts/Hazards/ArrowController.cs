@@ -17,6 +17,6 @@ public class ArrowController : MonoBehaviour
         {
             Destroy(collision.gameObject);
         }
-        Destroy(gameObject, 0.5f);
+        Destroy(gameObject);
     }
 }
