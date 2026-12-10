@@ -1,4 +1,5 @@
 using System;
+using Inventory;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
@@ -10,8 +11,10 @@ public class PlayerController : MonoBehaviour
     private InputManager _input;
     private PlayerDamage _damage;
     private PlayerPickupManager _pickup;
+    private ItemPickup _pickupItem;
 
     private bool _slowed;
+    
 
     private void Start()
     {
@@ -58,17 +61,21 @@ public class PlayerController : MonoBehaviour
             _dash.dashSpeed *= 0.5f;
             _dash.dashDuration *= 0.5f;
             _slowed = true;
-            
+
         }
 
         if (other.gameObject.CompareTag("Hazard/StunHazard") && !_slowed)
         {
-            _dash.canMove = false;
-            _pickup.canDash = false;
-            _slowed = true;
-            StartCoroutine(_damage.StunPlayer(_slowed));
-            Debug.Log(_slowed);
-            Destroy(other.gameObject);
+            _pickupItem =  other.gameObject.GetComponent<ItemPickup>();
+            if (_pickupItem._isThrown)
+            {
+                _dash.canMove = false;
+                _pickup.canDash = false;
+                _slowed = true;
+                StartCoroutine(_damage.StunPlayer(_slowed));
+                Debug.Log(_slowed);
+                Destroy(other.gameObject); 
+            }
         }
     }
 

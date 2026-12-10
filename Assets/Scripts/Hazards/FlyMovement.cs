@@ -53,6 +53,11 @@ public class FlyMovement : MonoBehaviour
        }
    }
 
+   public void BeBigger()
+   {
+       transform.localScale = new Vector3(1, 1, 1);
+   }
+
    private void Death()
    {
        Destroy(gameObject);

@@ -45,22 +45,37 @@ public class PlayerDamage : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
-            isDead = true;
-            Destroy(gameObject, 0.1f);
-
-            if (other.TryGetComponent<IPickupable>(out IPickupable pickupable))
-            {
-                Destroy(other.gameObject, 0.5f);
-            }
-            // if(!other.TryGetComponent(out IPickupable pickup))
+            // Debug.Log("explosion death");
+            // isDead = true;
+            // Destroy(gameObject, 0.1f);
+            // if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
             // {
-            //     isDead = true;
-            //     Destroy(gameObject, 0.1f);
-            //     if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
-            //     {
-            //         Destroy(other.gameObject, 0.5f);
-            //     }
-            //}
+            //     Destroy(other.gameObject, 0.5f);
+            // }
+            
+             if(!other.TryGetComponent(out IPickupable pickup))
+             {
+                 isDead = true;
+                 Destroy(gameObject, 0.1f);
+                 if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+                 {
+                     Destroy(other.gameObject, 0.5f);
+                 }
+            }
+             else
+             {
+                 Debug.Log("WOAw");
+                 _itemPickup = other.gameObject.GetComponent<ItemPickup>();
+                 Debug.Log("WOaw2");
+                 if (_itemPickup == null) return;
+                 Debug.Log("Woaw3");
+                 if (_itemPickup._stopped)
+                 {
+                     Debug.Log("explosiondeath");
+                     isDead = true;
+                     Destroy(gameObject, 0.1f);
+                 }
+             }
             
             
         }
@@ -83,7 +98,6 @@ public class PlayerDamage : MonoBehaviour
         if (collision.gameObject.CompareTag("Hazard/DamageHazard"))
         {
             _itemPickup = collision.gameObject.GetComponent<ItemPickup>();
-            Debug.Log(_pickup._isThrown);
             if (_itemPickup == null) return;
             if (_itemPickup._isThrown)
             {
