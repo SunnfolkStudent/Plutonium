@@ -15,6 +15,9 @@ public class CharacterManager : MonoBehaviour
     public SpriteRenderer artworkSprite1; 
     public SpriteRenderer artworkSprite2; 
     public SpriteRenderer artworkSprite3; 
+    public SpriteRenderer artworkSprite4; 
+    public SpriteRenderer artworkSprite5; 
+    public SpriteRenderer artworkSprite6; 
     
 
 
@@ -79,9 +82,9 @@ public class CharacterManager : MonoBehaviour
         artworkSprite1.sprite = character.characterSprite1; 
         artworkSprite2.sprite = character.characterSprite2; 
         artworkSprite3.sprite = character.characterSprite3; 
-        artworkSprite3.sprite = character.characterSprite4; 
-        artworkSprite3.sprite = character.characterSprite5; 
-        artworkSprite3.sprite = character.characterSprite6; 
+        artworkSprite4.sprite = character.characterSprite4; 
+        artworkSprite5.sprite = character.characterSprite5; 
+        artworkSprite6.sprite = character.characterSprite6; 
         
         nameText.text = character.characterName; 
     } 
