@@ -29,6 +29,11 @@ public class MusicHandler : MonoBehaviour
             PlaySongFMOD(allSongs);
         }
 
+        PlaySongByName(songName);
+    }
+
+    public void PlaySongByName(SongName songName)
+    {
         if (currentSongInstance.isValid())
         {
             Debug.Log("set param");
