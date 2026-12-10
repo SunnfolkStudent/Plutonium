@@ -59,10 +59,12 @@ public class PlayerDash : MonoBehaviour
             if (otherPlayerDash.Dashing == true && Dashing)
             {
                 _rigidbody.linearVelocity = Vector2.zero;
-                _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f, ForceMode2D.Impulse);
+                _rigidbody.AddForce(-_inputManager.LookDirection * 12f, ForceMode2D.Impulse);
                 otherRigidbody.linearVelocity = Vector2.zero;
-                otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
+                otherRigidbody.AddForce(-otherInput.LookDirection * 12f, ForceMode2D.Impulse);
             }
+            
+            
             else if (other.gameObject.CompareTag("Player") && Dashing)
             {
                 other.GetComponent<CircleCollider2D>().enabled = false;

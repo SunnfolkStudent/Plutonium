@@ -226,7 +226,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupManager
   canDash: 0
   isDashing: 0
+<<<<<<< Updated upstream
   _isPickedUp: 0
+=======
+>>>>>>> Stashed changes
   _rb: {fileID: 0}
 --- !u!114 &6646471594975196182
 MonoBehaviour:
@@ -268,8 +271,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d6914508ed01de4687e200acf693d81, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDash
-  dashSpeed: 15
-  dashDuration: 0.3
+  dashSpeed: 25
+  dashDuration: 0.18
   canMove: 1
   Dashing: 0
 --- !u!114 &958347694324867773
@@ -284,7 +287,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23481d68fd786494f8b87e9c3bccda96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
+<<<<<<< Updated upstream
   _moveSpeed: 5
+=======
+  _moveSpeed: 6
+>>>>>>> Stashed changes
   isThrown: 0
   _timeAfterThrownTimer: 0
 --- !u!114 &3228208767188694859
