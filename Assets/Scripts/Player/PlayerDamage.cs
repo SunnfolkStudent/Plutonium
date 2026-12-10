@@ -45,16 +45,22 @@ public class PlayerDamage : MonoBehaviour
     {
         if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
-            if(!other.TryGetComponent(out IPickupable pickup))
+            isDead = true;
+            Destroy(gameObject, 0.1f);
+
+            if (other.TryGetComponent<IPickupable>(out IPickupable pickupable))
             {
-                isDead = true;
-                Destroy(gameObject, 0.1f);
-                if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
-                {
-                    Destroy(other.gameObject, 0.5f);
-                    Debug.Log("Wrong one");
-                }
+                Destroy(other.gameObject, 0.5f);
             }
+            // if(!other.TryGetComponent(out IPickupable pickup))
+            // {
+            //     isDead = true;
+            //     Destroy(gameObject, 0.1f);
+            //     if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+            //     {
+            //         Destroy(other.gameObject, 0.5f);
+            //     }
+            //}
             
             
         }
