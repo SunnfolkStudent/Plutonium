@@ -8,8 +8,8 @@ public class Character
 {
    // In the inspector, these create variables that can be changed / set - 
    public string characterName; 
-   public Sprite characterSprite; 
-   public Animation characterAnimation; 
-   public AnimationClip characterAnimationClip; 
+   public Sprite characterSprite1; 
+   public Sprite characterSprite2; 
+   public Sprite characterSprite3; 
 }
 

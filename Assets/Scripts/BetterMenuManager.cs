@@ -9,8 +9,8 @@ public class BetterMenuManager : MonoBehaviour
 {
     
     
-    //private float timer = 0f;
-    //public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f;
+    // private float timer = 0f; 
+    // public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
 
     public EventSystem eventSystem;
 
@@ -53,7 +53,7 @@ public class BetterMenuManager : MonoBehaviour
 
     public void Extras() 
     {
-        
+        StartCoroutine(ExtrasPressed()); 
     }
 
     private IEnumerator SettingsPressed()
@@ -86,3 +86,4 @@ public class BetterMenuManager : MonoBehaviour
 //         timer = 0f;
 //     }   
 // }
+
