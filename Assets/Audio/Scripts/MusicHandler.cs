@@ -5,16 +5,35 @@ using System;
 
 public class MusicHandler : MonoBehaviour
 {
+    public enum SongName
+    {
+        None,
+        Swamp,
+        Axolotl
+    }
+
     static private EventInstance currentSongInstance = default;
-    private EventInstance otherSongInstance = default;
-    public EventReference songReference = default;
+    public SongName songName = SongName.None;
+    public bool initializeMusic = false;
+    private EventReference allSongs;
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if (!songReference.IsNull)
+        allSongs = RuntimeManager.PathToEventReference("event:/music/all_songs");
+
+        if (initializeMusic)
         {
-            PlaySongFMOD(songReference);
+            Debug.Log("init");
+            PlaySongFMOD(allSongs);
+        }
+
+        if (currentSongInstance.isValid())
+        {
+            Debug.Log("set param");
+            Debug.Log((float)songName);
+            currentSongInstance.setParameterByName("song", (float)songName);
         }
     }
 
@@ -27,14 +46,13 @@ public class MusicHandler : MonoBehaviour
         if (currentSongInstance.isValid())
         {
             Debug.Log("Another song is already playing, stopping that song");
-            currentSongInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+            currentSongInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
         }
 
-        // Update the EventReference to correspond to the new song
-        // currentSongReference = newSongReference;
-
         // Play new song
+        Debug.Log(currentSongInstance.isValid());
         currentSongInstance = RuntimeManager.CreateInstance(newSongReference);
         currentSongInstance.start();
+        Debug.Log(currentSongInstance.isValid());
     }
 }
