@@ -11,5 +11,8 @@ public class Character
    public Sprite characterSprite1; 
    public Sprite characterSprite2; 
    public Sprite characterSprite3; 
+   public Sprite characterSprite4; 
+   public Sprite characterSprite5; 
+   public Sprite characterSprite6; 
 }
 

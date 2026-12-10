@@ -11,8 +11,11 @@ public class CharacterManager : MonoBehaviour
     public CharacterDatabase characterDB; 
 
 
-    public TMP_Text nameText; 
-    public SpriteRenderer artworkSprite; 
+    public TMP_Text nameText;
+    public SpriteRenderer artworkSprite1; 
+    public SpriteRenderer artworkSprite2; 
+    public SpriteRenderer artworkSprite3; 
+    
 
 
     private int selectedOption = 0; 
@@ -73,9 +76,13 @@ public class CharacterManager : MonoBehaviour
     private void UpdateCharacter(int selectedOption) 
     { 
         Character character = characterDB.GetCharacter(selectedOption); 
-        artworkSprite.sprite = character.characterSprite1; 
-        artworkSprite.sprite = character.characterSprite2; 
-        artworkSprite.sprite = character.characterSprite3; 
+        artworkSprite1.sprite = character.characterSprite1; 
+        artworkSprite2.sprite = character.characterSprite2; 
+        artworkSprite3.sprite = character.characterSprite3; 
+        artworkSprite3.sprite = character.characterSprite4; 
+        artworkSprite3.sprite = character.characterSprite5; 
+        artworkSprite3.sprite = character.characterSprite6; 
+        
         nameText.text = character.characterName; 
     } 
 } 
