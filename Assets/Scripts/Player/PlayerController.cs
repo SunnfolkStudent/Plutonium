@@ -1,6 +1,7 @@
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -19,6 +20,16 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
         _pickup = GetComponent<PlayerPickupManager>();
+        
+        Scene currentScene = SceneManager.GetActiveScene();
+        if (currentScene.name == "odin test scene thingy")
+        {
+            _dash.enabled = false;
+            _pickup.enabled = false;
+            _movement.enabled = false;
+            _damage.enabled = false;
+            _dash.gameObject.GetComponent<PlayerController>().enabled = false;
+        }
     }
 
     private void Update()

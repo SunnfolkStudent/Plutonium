@@ -1,3 +1,4 @@
+using UnityEditor;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -21,7 +22,7 @@ public class AnimationScript : MonoBehaviour
        // If the Dash Button Bind is pressed-
        // if (_inputManager.DashPressed)
       
-       if (Keyboard.current.eKey.wasPressedThisFrame)
+       if (_inputManager.MenuLeft)
        {
            // Increase the current character array by 1 (add 1)
            _currentCharacterIndex++;
@@ -48,7 +49,7 @@ public class AnimationScript : MonoBehaviour
                }
            }
        }
-       else if (Keyboard.current.qKey.wasPressedThisFrame)
+       else if (_inputManager.MenuRight)
        {
            _currentCharacterIndex--;
           
