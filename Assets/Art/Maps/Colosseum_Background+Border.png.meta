@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 1e8ee799f68bd08489d279381e2996aa
+guid: 8a956decabfb9484c81654079fa1034a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6623216702012798253
-    second: LulusTerrariumBorder_0
+      213: 4460601937801283571
+    second: Colosseum_Background+Border_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: LulusTerrariumBorder_0
+      name: Colosseum_Background+Border_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 3dac716308b9514a0800000000000000
-      internalID: -6623216702012798253
+      spriteID: 3f7801344dd37ed30800000000000000
+      internalID: 4460601937801283571
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      LulusTerrariumBorder_0: -6623216702012798253
+      Colosseum_Background+Border_0: 4460601937801283571
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

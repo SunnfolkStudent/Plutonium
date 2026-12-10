@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 7c23700750b7774498a986bee2d7b7c0
+guid: 3913de5cce403dd4ebf23aa519901e7b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -2157359095826301583
-    second: SalamanderSandboxBorder_0
+      213: 8210485664988213188
+    second: Toad`s_Inferno_Border_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,7 +113,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: SalamanderSandboxBorder_0
+      name: Toad`s_Inferno_Border_0
       rect:
         serializedVersion: 2
         x: 0
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 17db05025558f02e0800000000000000
-      internalID: -2157359095826301583
+      spriteID: 4cf2f07163181f170800000000000000
+      internalID: 8210485664988213188
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      SalamanderSandboxBorder_0: -2157359095826301583
+      Toad`s_Inferno_Border_0: 8210485664988213188
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
