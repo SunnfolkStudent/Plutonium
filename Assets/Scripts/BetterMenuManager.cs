@@ -1,57 +1,88 @@
+using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement; 
-using UnityEngine.UI; 
+using UnityEngine.UI;
 
 public class BetterMenuManager : MonoBehaviour
 {
-    private float timer = 0f; 
-    public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
     
-    public EventSystem eventSystem; 
     
+    //private float timer = 0f;
+    //public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f;
+
+    public EventSystem eventSystem;
+
     // If the Timer is less than... *the* variable... create a number that counts up every frame 
     // and works the same no matter the framerate VVV 
-    void Update() 
-    { 
-        if (timer < secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster) 
-        { 
-            timer = timer + Time.deltaTime; 
-        } 
-        else 
-        { 
-            Debug.Log("2 Seconds Passed"); 
-            timer = 0f; 
-        } 
 
-        // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
-        // {
-        //     
-        // }
-    } 
-                                          //----------------------------// 
-                                         // --- Button Functions ----- // 
-                                        //----------------------------// 
-    public void StartGame() 
+    void Update()
     {
         
     }
     
-    public void QuitGame() 
-    {
-        Application.Quit(); 
-        
-        Debug.Log("Quit Pressed"); 
-    }
+    //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
+    //     // {
+    //     //     
+    //     // }
+ 
+                                           //----------------------------// 
+                                          // --- Button Functions ----- // 
+                                         //----------------------------// 
     
-    public void Settings() 
+    public void StartGame()
     {
-        
+
     }
-    
+
+    public void QuitGame()
+    {
+        Application.Quit();
+
+        Debug.Log("Quit Pressed");
+    }
+
+    public void Settings()
+    {
+        Debug.Log("Settings Pressed"); 
+        
+        // Starts the Enumerator code / 'SettingsPressed' function- 
+        StartCoroutine(SettingsPressed()); 
+    }
+
     public void Extras() 
     {
         
     }
+
+    private IEnumerator SettingsPressed()
+    {
+        yield return new WaitForSeconds(1f); 
+        
+        Debug.Log("Seconds Waited (Settings)");
+        
+        SceneManager.LoadScene("Settings"); 
+    }
+
+    private IEnumerator ExtrasPressed()
+    {
+        yield return new WaitForSeconds(1f); 
+        
+        Debug.Log("Seconds Waited (Extras)"); 
+        
+        SceneManager.LoadScene("Extras"); 
+    }
 }
+
+// {
+//     if (timer < secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster)
+//     {
+//         timer = timer + Time.deltaTime;
+//     }
+//     else
+//     {
+//         Debug.Log("2 Seconds Passed");
+//         timer = 0f;
+//     }   
+// }
