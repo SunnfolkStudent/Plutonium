@@ -1,4 +1,4 @@
-/*
+
 using UnityEngine;
 using TMPro;
 using UnityEngine.InputSystem;
@@ -45,7 +45,7 @@ public class CharacterManager : MonoBehaviour
     
     public void NextCharacter()
     {
-        selectedOption++;
+        selectedOption++; 
       
         // "characterDB.characterCount" uses the variable reference to the CharacterDatabase 
         // script, and refers to the "characterCount" variable within that script. 
@@ -62,20 +62,21 @@ public class CharacterManager : MonoBehaviour
     {
         selectedOption--;
       
-        if (selectedOption < 0)
-        {
-            selectedOption = characterDB.characterCount - 1;
-        }
+        if (selectedOption < 0) 
+        { 
+            selectedOption = characterDB.characterCount - 1; 
+        } 
         
         UpdateCharacter(selectedOption); 
-    }
+    } 
   
-    private void UpdateCharacter(int selectedOption)
-    {
-        Character character = characterDB.GetCharacter(selectedOption);
-        artworkSprite.sprite = character.characterSprite;
-        nameText.text = character.characterName;
-    }
-
+    private void UpdateCharacter(int selectedOption) 
+    { 
+        Character character = characterDB.GetCharacter(selectedOption); 
+        artworkSprite.sprite = character.characterSprite1; 
+        artworkSprite.sprite = character.characterSprite2; 
+        artworkSprite.sprite = character.characterSprite3; 
+        nameText.text = character.characterName; 
+    } 
 } 
-*/
+
