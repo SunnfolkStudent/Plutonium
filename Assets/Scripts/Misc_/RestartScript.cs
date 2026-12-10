@@ -10,7 +10,7 @@ public class RestartScript : MonoBehaviour
     {
         if (Gamepad.current.buttonNorth.wasPressedThisFrame)
         {
-            SceneManager.LoadScene("MVP Scene"); 
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name); 
         }
     }
 }

@@ -78,6 +78,7 @@ public class PlayerDamage : MonoBehaviour
         {
             _itemPickup = collision.gameObject.GetComponent<ItemPickup>();
             Debug.Log(_pickup._isThrown);
+            if (_itemPickup == null) return;
             if (_itemPickup._isThrown)
             {
                 //_pickup._itemPickup._isThrown, makes this work, though unity complains (nullReference Exception on other player)
