@@ -15,6 +15,8 @@ public class PlayerDash : MonoBehaviour
     public bool canMove = true;
     public bool Dashing;
 
+    private PlayerDamage _playerDamage;
+
 
     private void Start()
     {
@@ -68,7 +70,9 @@ public class PlayerDash : MonoBehaviour
             else if (other.gameObject.CompareTag("Player") && Dashing)
             {
                 other.GetComponent<CircleCollider2D>().enabled = false;
-                Destroy(other.gameObject);
+                _playerDamage = other.GetComponent<PlayerDamage>();
+                _playerDamage.isDead = true;
+                Destroy(other.gameObject, 0.1f);
                 Debug.Log(other.name);
             }
         }

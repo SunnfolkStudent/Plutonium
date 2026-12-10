@@ -35,6 +35,7 @@ public class PlayerPickupManager : MonoBehaviour
         _playerDamage = GetComponent<PlayerDamage>();
         
         _isThrown = false;
+        _heldHazard = null;
     }
 
     private void Update()
