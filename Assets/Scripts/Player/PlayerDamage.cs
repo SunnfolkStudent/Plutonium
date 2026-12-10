@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using System.Collections;
 using Inventory;
+using UnityEngine.InputSystem;
 
 public class PlayerDamage : MonoBehaviour
 {
@@ -12,6 +13,8 @@ public class PlayerDamage : MonoBehaviour
     
     private PlayerPickupManager _pickup;
     private ItemPickup _itemPickup;
+    
+    private Gamepad _gamepad;
 
     private void Start()
     {
@@ -20,6 +23,15 @@ public class PlayerDamage : MonoBehaviour
        _pickup = GetComponent<PlayerPickupManager>();
        isDead = false;
     }
+
+    private void Update()
+    {
+        if (isDead)
+        {
+            HapticsManager.Instance.StartHaptics();
+        }
+    }
+    
     public IEnumerator StunPlayer(bool slowed)
     {
         if (slowed)

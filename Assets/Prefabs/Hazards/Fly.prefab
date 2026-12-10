@@ -187,7 +187,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
+  _stopped: 0
   _isPickedUp: 0
+  playerDamage: {fileID: 0}
 --- !u!114 &-8649562724165809909
 MonoBehaviour:
   m_ObjectHideFlags: 0
