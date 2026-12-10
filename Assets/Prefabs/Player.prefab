@@ -20,6 +20,8 @@ GameObject:
   - component: {fileID: 439995256276808011}
   - component: {fileID: 958347694324867773}
   - component: {fileID: 3228208767188694859}
+  - component: {fileID: 7755419104387224027}
+  - component: {fileID: 1782161831139889842}
   m_Layer: 6
   m_Name: Player
   m_TagString: Player
@@ -258,6 +260,7 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
+  deactivatePressed: 0
 --- !u!114 &439995256276808011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -402,8 +405,48 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: e870abae-7e28-488d-b77f-6e36117603f7
+    m_ActionName: 'Player/Deactivate[/Gamepad/buttonEast,/Gamepad1/buttonEast]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!114 &7755419104387224027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80d0f7698bbde394d8fc24899e689763, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimationScript
+  animator: {fileID: 1782161831139889842}
+  _currentCharacterIndex: 0
+--- !u!95 &1782161831139889842
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3874184783126530065}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 7fc1ed0abc383ea4594c7708c8920e45, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
