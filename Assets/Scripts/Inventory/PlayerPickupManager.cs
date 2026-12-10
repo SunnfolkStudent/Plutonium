@@ -22,20 +22,28 @@ public class PlayerPickupManager : MonoBehaviour
    private Collider2D _hazardCollider;
    
    private InputManager _inputManager;
-   [SerializeField] private ItemPickup _itemPickup;
+   [SerializeField] public ItemPickup _itemPickup;
+   private PlayerDamage _playerDamage;
 
     private void Start()
     {
         canDash = true;
+        
         _rb = GetComponent<Rigidbody2D>();
         _playerCollider = _rb.GetComponent<Collider2D>();
         _inputManager = GetComponent<InputManager>();
+        _playerDamage = GetComponent<PlayerDamage>();
+        
         _isThrown = false;
     }
 
     private void Update()
     {
         _direction = _inputManager.LookDirection;
+        if (_playerDamage.isDead)
+        {
+            Destroy(_heldHazard, 0.1f);
+        }
         if (_heldHazard != null)
         {
             _itemPickup = _heldHazard.GetComponent<ItemPickup>();

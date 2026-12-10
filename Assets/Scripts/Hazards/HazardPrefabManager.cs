@@ -79,6 +79,7 @@ public class HazardPrefabManager : MonoBehaviour
     //         }
     //     }
     //}
+    
 }
 
 public enum HazardState

@@ -45,10 +45,16 @@ public class FlyMovement : MonoBehaviour
    {
        if (collision.gameObject.layer != LayerMask.NameToLayer("Hazard"))
        {
-           if (_itemPickup._isThrown)
+           if(_itemPickup._stopped || _itemPickup._isThrown)
            {
-               _animator.Play("Boom");
+               Debug.Log("Boom");
+               _animator.SetTrigger("boom");
            }
        }
+   }
+
+   private void Death()
+   {
+       Destroy(gameObject);
    }
 }

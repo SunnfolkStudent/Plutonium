@@ -187,7 +187,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
+  _stopped: 0
   _isPickedUp: 0
+  playerDamage: {fileID: 1707145253612370630, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
 --- !u!114 &6316690425882260265
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,7 +214,7 @@ Animator:
   m_GameObject: {fileID: 2010733075995097449}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: -4934875975582922602, guid: 894688535e36bfb4c9b284e3fa5cd507, type: 3}
+  m_Controller: {fileID: 9100000, guid: 87d435956a3c17548b2c7744ef0d4d74, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
