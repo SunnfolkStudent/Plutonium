@@ -9,7 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 7154749100592604906}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Arrow spawn (1)
   m_TagString: Untagged
   m_Icon: {fileID: 3443629218296621865, guid: 0000000000000000d000000000000000, type: 0}
@@ -40,7 +40,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2961896253396831820}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Arrow spawn (2)
   m_TagString: Untagged
   m_Icon: {fileID: 3443629218296621865, guid: 0000000000000000d000000000000000, type: 0}
@@ -75,7 +75,7 @@ GameObject:
   - component: {fileID: 8066531746415802883}
   - component: {fileID: 5669137565559289371}
   - component: {fileID: 1768250353782218532}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Arrow dispenser
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -448,7 +448,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5726483445254693844}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Arrow spawn
   m_TagString: Untagged
   m_Icon: {fileID: 3443629218296621865, guid: 0000000000000000d000000000000000, type: 0}

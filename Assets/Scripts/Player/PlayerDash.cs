@@ -19,6 +19,8 @@ public class PlayerDash : MonoBehaviour
     private StudioEventEmitter emitter;
 
     private PlayerEventReferences fmod;
+    private PlayerDamage _playerDamage;
+
 
     private void Start()
     {
@@ -69,16 +71,20 @@ public class PlayerDash : MonoBehaviour
             if (otherPlayerDash.Dashing == true && Dashing)
             {
                 _rigidbody.linearVelocity = Vector2.zero;
-                _rigidbody.AddForce(-_inputManager.LookDirection * 7.5f, ForceMode2D.Impulse);
+                _rigidbody.AddForce(-_inputManager.LookDirection * 12f, ForceMode2D.Impulse);
                 otherRigidbody.linearVelocity = Vector2.zero;
-                otherRigidbody.AddForce(-otherInput.LookDirection * 7.5f, ForceMode2D.Impulse);
+                otherRigidbody.AddForce(-otherInput.LookDirection * 12f, ForceMode2D.Impulse);
                 // sfx dash parry
                 RuntimeManager.PlayOneShot(fmod.DashParry, transform.position);
             }
+            
+            
             else if (other.gameObject.CompareTag("Player") && Dashing)
             {
                 other.GetComponent<CircleCollider2D>().enabled = false;
-                Destroy(other.gameObject);
+                _playerDamage = other.GetComponent<PlayerDamage>();
+                _playerDamage.isDead = true;
+                Destroy(other.gameObject, 0.1f);
                 Debug.Log(other.name);
                 // sfx dash kill
             }

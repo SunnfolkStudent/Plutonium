@@ -28,57 +28,58 @@ public class HazardPrefabManager : MonoBehaviour
         }
     }
 
-    private void Start()
-    {
-        switch (hazardState)
-        {
-            case HazardState.Slow:
-                _hazardObject.tag = "SlowHazard";
-                break;
-            case HazardState.Damage:
-                _hazardObject.tag = "DamageHazard";
-                break;
-            case HazardState.Stun:
-                _hazardObject.tag = "StunHazard";
-                break;
-            case HazardState.Move:
-                _hazardObject.tag = "Barell";
-                break;
-            default:
-                _hazardObject.tag = "Untagged";
-                break;
-        }
+    // private void Start()
+    // {
+    //     switch (hazardState)
+    //     {
+    //         case HazardState.Slow:
+    //             _hazardObject.tag = "SlowHazard";
+    //             break;
+    //         case HazardState.Damage:
+    //             _hazardObject.tag = "DamageHazard";
+    //             break;
+    //         case HazardState.Stun:
+        //         _hazardObject.tag = "StunHazard";
+        //         break;
+        //     case HazardState.Move:
+        //         _hazardObject.tag = "Barell";
+        //         break;
+        //     default:
+        //         _hazardObject.tag = "Untagged";
+        //         break;
+        // }
+        //
+        // switch (hazardState2)
+        // {
+        //     case HazardState.Slow:
+        //         _hazardObject.tag = "SlowHazard";
+        //         break;
+        //     case HazardState.Damage:
+        //         _hazardObject.tag = "DamageHazard";
+        //         break;
+        //     case HazardState.Stun:
+        //         _hazardObject.tag = "StunHazard";
+        //         break;
+        //     case HazardState.Move:
+        //         _hazardObject.tag = "Barell";
+        //         break;
+        //     default:
+        //         _hazardObject.tag = "Untagged";
+        //         break;
+        // }
+    // }
 
-        switch (hazardState2)
-        {
-            case HazardState.Slow:
-                _hazardObject.tag = "SlowHazard";
-                break;
-            case HazardState.Damage:
-                _hazardObject.tag = "DamageHazard";
-                break;
-            case HazardState.Stun:
-                _hazardObject.tag = "StunHazard";
-                break;
-            case HazardState.Move:
-                _hazardObject.tag = "Barell";
-                break;
-            default:
-                _hazardObject.tag = "Untagged";
-                break;
-        }
-    }
-
-    private void OnCollisionEnter2D(Collision2D collision)
-    {
-        if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.CompareTag("Firebar"))
-        {
-            if(!gameObject.CompareTag("Barell"))
-            {
-                Destroy(_hazardObject);
-            }
-        }
-    }
+    // private void OnCollisionEnter2D(Collision2D collision)
+    // {
+    //     if(!collision.gameObject.CompareTag("Player") && !collision.gameObject.layer.Equals(LayerMask.NameToLayer("Hazard")))
+    //     {
+    //         if(!gameObject.CompareTag("Hazard/Barell") && !gameObject.CompareTag("Hazard/Firebar") && !gameObject.CompareTag("Hazard/SlowHazard"))
+    //         {
+    //             Destroy(_hazardObject);
+    //         }
+    //     }
+    //}
+    
 }
 
 public enum HazardState

@@ -15,9 +15,9 @@ GameObject:
   - component: {fileID: 7209151256282443898}
   - component: {fileID: -5713643265784318584}
   - component: {fileID: -8342931789639473949}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Barrell
-  m_TagString: Barell
+  m_TagString: Hazard/Barell
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -30,9 +30,9 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2010733075995097449}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.5004746, y: 0.49952498, z: -0.49952492, w: 0.50047463}
+  m_LocalRotation: {x: 0, y: 0, z: -0.9731641, w: 0.23011228}
   m_LocalPosition: {x: -7.5971413, y: -0.03507495, z: 0}
-  m_LocalScale: {x: 0.15, y: 0.15, z: 0.15}
+  m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -203,8 +203,8 @@ MonoBehaviour:
   m_PlayOnAwake: 1
   m_LoopMode: 1
   m_Method: 1
-  m_Duration: 5.619234
-  m_MaxSpeed: 10
+  m_Duration: 11.238468
+  m_MaxSpeed: 5
   m_EasingMode: 0
   m_AlignmentMode: 0
   m_ObjectForwardAxis: 2

@@ -4,13 +4,12 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - SlowHazard
-  - DamageHazard
-  - StunHazard
-  - Pickup
-  - Barell
-  - Firebar
-  - Pit
+  - Hazard/SlowHazard
+  - Hazard/DamageHazard
+  - Hazard/StunHazard
+  - Hazard/Barell
+  - Hazard/Firebar
+  - Hazard/Pit
   layers:
   - Default
   - TransparentFX
@@ -19,8 +18,8 @@ TagManager:
   - Water
   - UI
   - Player
-  - 
-  - 
+  - Hazard
+  - Wall
   - 
   - 
   - 

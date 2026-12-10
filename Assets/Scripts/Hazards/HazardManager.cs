@@ -19,4 +19,18 @@ public class HazardManager : MonoBehaviour
         Instance = this;
         transform.SetParent(null);
     }
+
+    // void Start()
+    // {
+    //     // sceneHazards.Add(GameObject.FindGameObjectWithTag("Hazard"));
+    //     
+    //     GameObject[] allObjects = FindObjectsByType<GameObject>(FindObjectsSortMode.None);
+    //     foreach (GameObject obj in allObjects)
+    //     {
+    //         if (obj.tag.Contains("Hazard/"))
+    //         {
+    //             sceneHazards.Add(obj);
+    //         }
+    //     }
+    // }
 }

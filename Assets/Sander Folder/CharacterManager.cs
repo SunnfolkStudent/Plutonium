@@ -1,4 +1,4 @@
-/*
+
 using UnityEngine;
 using TMPro;
 using UnityEngine.InputSystem;
@@ -11,8 +11,11 @@ public class CharacterManager : MonoBehaviour
     public CharacterDatabase characterDB; 
 
 
-    public TMP_Text nameText; 
-    public SpriteRenderer artworkSprite; 
+    public TMP_Text nameText;
+    public SpriteRenderer artworkSprite1; 
+    public SpriteRenderer artworkSprite2; 
+    public SpriteRenderer artworkSprite3; 
+    
 
 
     private int selectedOption = 0; 
@@ -45,7 +48,7 @@ public class CharacterManager : MonoBehaviour
     
     public void NextCharacter()
     {
-        selectedOption++;
+        selectedOption++; 
       
         // "characterDB.characterCount" uses the variable reference to the CharacterDatabase 
         // script, and refers to the "characterCount" variable within that script. 
@@ -62,20 +65,25 @@ public class CharacterManager : MonoBehaviour
     {
         selectedOption--;
       
-        if (selectedOption < 0)
-        {
-            selectedOption = characterDB.characterCount - 1;
-        }
+        if (selectedOption < 0) 
+        { 
+            selectedOption = characterDB.characterCount - 1; 
+        } 
         
         UpdateCharacter(selectedOption); 
-    }
+    } 
   
-    private void UpdateCharacter(int selectedOption)
-    {
-        Character character = characterDB.GetCharacter(selectedOption);
-        artworkSprite.sprite = character.characterSprite;
-        nameText.text = character.characterName;
-    }
-
+    private void UpdateCharacter(int selectedOption) 
+    { 
+        Character character = characterDB.GetCharacter(selectedOption); 
+        artworkSprite1.sprite = character.characterSprite1; 
+        artworkSprite2.sprite = character.characterSprite2; 
+        artworkSprite3.sprite = character.characterSprite3; 
+        artworkSprite3.sprite = character.characterSprite4; 
+        artworkSprite3.sprite = character.characterSprite5; 
+        artworkSprite3.sprite = character.characterSprite6; 
+        
+        nameText.text = character.characterName; 
+    } 
 } 
-*/
+

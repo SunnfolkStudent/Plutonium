@@ -8,6 +8,9 @@ public class InputManager : MonoBehaviour
     public Vector2 LookDirection;// { get; private set; }
     public bool InteractPressed;//{ get; private set; }
     public bool DashPressed;// { get; private set; }
+    public bool MenuLeft;
+    public bool MenuRight;
+    public bool deactivatePressed;
     
   
     private void Start() => LookDirection = Vector2.right;
@@ -23,7 +26,10 @@ public class InputManager : MonoBehaviour
     {
         InteractPressed = playerInput.actions["Interact"].WasPressedThisFrame();
         MoveDirection = playerInput.actions["Move"].ReadValue<Vector2>();
+        MenuLeft = playerInput.actions["Left"].WasPressedThisFrame();
+        MenuRight = playerInput.actions["Right"].WasPressedThisFrame();
         DashPressed = playerInput.actions["Dash"].WasPressedThisFrame();
+        deactivatePressed = playerInput.actions["Deactivate"].WasPressedThisFrame();
         if (MoveDirection != Vector2.zero)
         {
             LookDirection = MoveDirection;

@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using FMODUnity;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -23,6 +24,17 @@ public class PlayerController : MonoBehaviour
         fmod = GetComponent<PlayerEventReferences>();
         // Initialize (load) all FMOD banks, should be put at initial game startup(?) instead of on player load like here
         FMODUnity.RuntimeManager.LoadBank("Master", true);
+        
+        Scene currentScene = SceneManager.GetActiveScene();
+        if (currentScene.name == "odin test scene thingy")
+        {
+            _dash.enabled = false;
+            _pickup.enabled = false;
+            _movement.enabled = false;
+            _damage.enabled = false;
+            _dash.gameObject.transform.localScale = new Vector3(0.2f, 0.2f, 0.2f);
+            _dash.gameObject.GetComponent<PlayerController>().enabled = false;
+        }
     }
 
     // playerType corresponds to which character is being used (frog, salamander, toad, or axolotl)
@@ -49,7 +61,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard") && !_slowed)
+        if (other.gameObject.CompareTag("Hazard/SlowHazard") && !_slowed)
         {
             _movement._moveSpeed *= 0.5f;
             _dash.dashSpeed *= 0.5f;
@@ -58,7 +70,7 @@ public class PlayerController : MonoBehaviour
             
         }
 
-        if (other.gameObject.CompareTag("StunHazard") && !_slowed)
+        if (other.gameObject.CompareTag("Hazard/StunHazard") && !_slowed)
         {
             _dash.canMove = false;
             _pickup.canDash = false;
@@ -71,7 +83,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerExit2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard") && _slowed)
+        if (other.gameObject.CompareTag("Hazard/SlowHazard") && _slowed)
         {
             _movement._moveSpeed /= 0.5f;
             _dash.dashSpeed /= 0.5f;

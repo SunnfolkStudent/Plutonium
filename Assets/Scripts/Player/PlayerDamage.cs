@@ -1,17 +1,24 @@
 using System;
 using UnityEngine;
 using System.Collections;
+using Inventory;
 
 public class PlayerDamage : MonoBehaviour
 {
     private float _stunDelay = 1.5f;
     private PlayerDash _dash;
     private PlayerMovement _movement;
+    public bool isDead;
+    
+    private PlayerPickupManager _pickup;
+    private ItemPickup _itemPickup;
 
     private void Start()
     {
        _dash = GetComponent<PlayerDash>();
        _movement = GetComponent<PlayerMovement>();
+       _pickup = GetComponent<PlayerPickupManager>();
+       isDead = false;
     }
     public IEnumerator StunPlayer(bool slowed)
     {
@@ -24,22 +31,49 @@ public class PlayerDamage : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("DamageHazard") && !_movement.isThrown)
+        if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
-            Destroy(gameObject);
-            if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+            if(!other.TryGetComponent(out IPickupable pickup))
             {
-                Destroy(other.gameObject, 0.5f);
+                isDead = true;
+                Destroy(gameObject, 0.1f);
+                if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
+                {
+                    Destroy(other.gameObject, 0.5f);
+                    Debug.Log("Wrong one");
+                }
             }
+            
             
         }
 
-        if (other.gameObject.CompareTag("Pit"))
+        if (other.gameObject.CompareTag("Hazard/Pit"))
         {
             if (!_dash.Dashing && 
                 !_movement.isThrown) 
             {
-                Destroy(gameObject);
+                isDead = true;
+                Destroy(gameObject, 0.1f);
+            }
+        }
+    }
+
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        //in here it doesn't kill player nor object (because of _pickup._isThrown is not read as true for other player) 
+        // in itemPickup the isDead will not work (because multiple players, multiple playerdamage instances)
+        if (collision.gameObject.CompareTag("Hazard/DamageHazard"))
+        {
+            _itemPickup = collision.gameObject.GetComponent<ItemPickup>();
+            Debug.Log(_pickup._isThrown);
+            if (_itemPickup._isThrown)
+            {
+                //_pickup._itemPickup._isThrown, makes this work, though unity complains (nullReference Exception on other player)
+                // and it's very much NOT clean code :sob:
+                Debug.Log("killed player and died");
+                isDead = true;
+                Destroy(gameObject, 0.1f);
+                Destroy(collision.gameObject, 0.5f);
             }
         }
     }

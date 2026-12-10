@@ -1,4 +1,3 @@
-using System.Net;
 using UnityEngine;
 
 public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
@@ -63,6 +62,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
             _collider[i].enabled = false;
         }
         _rigidbody.linearVelocity = Vector2.zero;
+        _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
     public void OnShoot(Vector2 throwForce)
     {
@@ -72,7 +72,6 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
         _rigidbody.linearVelocity = throwForce;
         _dash.Dashing = true;
-        _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
     private void FixedUpdate()
     {
@@ -94,7 +93,6 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
 
     private void StopHazard()
     {
-        Debug.Log("Stop");
         _rigidbody.linearVelocity = Vector2.zero;
         _dash.Dashing = false;
         isThrown = false;
