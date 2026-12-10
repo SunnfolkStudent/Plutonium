@@ -224,9 +224,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2ec759911bd35444dbe41d65715ff00d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupManager
-  visibleInventory:
-    m_Keys: []
-    m_Values: 
+  canDash: 0
+  isDashing: 0
+  _isPickedUp: 0
+  _rb: {fileID: 0}
 --- !u!114 &6646471594975196182
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -255,7 +256,6 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
-  dash: {fileID: -2099379676528639254, guid: e4ae85391b81c60919360fec3fde7482, type: 3}
 --- !u!114 &439995256276808011
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -271,6 +271,7 @@ MonoBehaviour:
   dashSpeed: 15
   dashDuration: 0.3
   canMove: 1
+  Dashing: 0
 --- !u!114 &958347694324867773
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -284,6 +285,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   _moveSpeed: 5
+  isThrown: 0
+  _timeAfterThrownTimer: 0
 --- !u!114 &3228208767188694859
 MonoBehaviour:
   m_ObjectHideFlags: 0

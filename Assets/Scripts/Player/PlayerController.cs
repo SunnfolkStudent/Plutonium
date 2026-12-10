@@ -40,7 +40,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard") && !_slowed)
+        if (other.gameObject.CompareTag("Hazard/SlowHazard") && !_slowed)
         {
             _movement._moveSpeed *= 0.5f;
             _dash.dashSpeed *= 0.5f;
@@ -49,7 +49,7 @@ public class PlayerController : MonoBehaviour
             
         }
 
-        if (other.gameObject.CompareTag("StunHazard") && !_slowed)
+        if (other.gameObject.CompareTag("Hazard/StunHazard") && !_slowed)
         {
             _dash.canMove = false;
             _pickup.canDash = false;
@@ -62,7 +62,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnTriggerExit2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("SlowHazard") && _slowed)
+        if (other.gameObject.CompareTag("Hazard/SlowHazard") && _slowed)
         {
             _movement._moveSpeed /= 0.5f;
             _dash.dashSpeed /= 0.5f;

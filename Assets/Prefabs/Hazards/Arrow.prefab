@@ -106,7 +106,7 @@ GameObject:
   - component: {fileID: 5448010549788616317}
   m_Layer: 7
   m_Name: Arrow
-  m_TagString: DamageHazard
+  m_TagString: Hazard/DamageHazard
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

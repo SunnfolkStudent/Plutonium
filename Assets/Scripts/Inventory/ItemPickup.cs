@@ -13,7 +13,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     
     // [SerializeField] private float _timeAfterThrownTimer;
     // private float _timeAfterThrown = 0.008f;
-    private bool _justSpawned;
+    //private bool _justSpawned;
     
     private Rigidbody2D _rb;
     private Collider2D _collider;
@@ -24,7 +24,7 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
         _rb = GetComponent<Rigidbody2D>();
         _collider = GetComponent<Collider2D>();
         _collider.enabled = false;
-        _justSpawned = true;
+        //_justSpawned = true;
     }
 
     private void Update()
@@ -44,37 +44,45 @@ public class ItemPickup : MonoBehaviour, IPickupable, IShootable
     //pickup
     public void OnPickup()
     {
-        _justSpawned = false;
-        _isThrown = false;
-        _rb.linearVelocity = Vector2.zero;
-        _rb.angularVelocity = 0;
-        _rb.bodyType = RigidbodyType2D.Kinematic;
-        
-        _collider.enabled = false;
-        _isPickedUp = true;
+        Debug.Log("OnPickup");
+        if(!_isPickedUp)
+        {
+            Debug.Log("Is PickedUp");
+           // _justSpawned = false;
+            _isThrown = false;
+            _rb.linearVelocity = Vector2.zero;
+            _rb.angularVelocity = 0;
+            _rb.bodyType = RigidbodyType2D.Kinematic;
+
+            _collider.enabled = false;
+            _isPickedUp = true;
+        }
         // _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
 
     //shoot
     public void OnShoot(Vector2 ThrowVelocity)
     {
-        if (_rb.gameObject.CompareTag("SlowHazard"))
+        if(_isPickedUp)
         {
-            _isThrown = true;
-            _rb.bodyType = RigidbodyType2D.Static;
-            _collider.isTrigger = true;
-            _collider.enabled = true;
-            _isPickedUp = false;
-        }
-        else
-        {
-            _startPosition = transform.position;
-            _isThrown = true;
+            if (_rb.gameObject.CompareTag("Hazard/SlowHazard"))
+            {
+                _isThrown = true;
+                _rb.bodyType = RigidbodyType2D.Static;
+                _collider.isTrigger = true;
+                _collider.enabled = true;
+                _isPickedUp = false;
+            }
+            else
+            {
+                _startPosition = transform.position;
+                _isThrown = true;
 
-            _rb.bodyType = RigidbodyType2D.Dynamic;
-            _rb.linearVelocity = ThrowVelocity;
-            _collider.enabled = true;
-            _isPickedUp = false;
+                _rb.bodyType = RigidbodyType2D.Dynamic;
+                _rb.linearVelocity = ThrowVelocity;
+                _collider.enabled = true;
+                _isPickedUp = false;
+            }
         }
         
     }

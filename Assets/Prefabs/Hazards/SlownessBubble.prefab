@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 6969226574937284617}
   m_Layer: 7
   m_Name: SlownessBubble
-  m_TagString: SlowHazard
+  m_TagString: Hazard/SlowHazard
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

@@ -16,7 +16,7 @@ GameObject:
   - component: {fileID: 5769265311971733651}
   m_Layer: 7
   m_Name: GlueTrap
-  m_TagString: SlowHazard
+  m_TagString: Hazard/SlowHazard
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -186,4 +186,3 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
   _isPickedUp: 0
-  _timeAfterThrownTimer: 0

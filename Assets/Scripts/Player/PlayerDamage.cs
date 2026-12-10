@@ -24,7 +24,7 @@ public class PlayerDamage : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.gameObject.CompareTag("DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Firebar") && !_movement.isThrown)
+        if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
             Destroy(gameObject);
             if(other.TryGetComponent<IPickupable>(out IPickupable pickupable))
@@ -34,7 +34,7 @@ public class PlayerDamage : MonoBehaviour
             
         }
 
-        if (other.gameObject.CompareTag("Pit"))
+        if (other.gameObject.CompareTag("Hazard/Pit"))
         {
             if (!_dash.Dashing && 
                 !_movement.isThrown) 

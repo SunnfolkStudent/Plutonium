@@ -17,7 +17,7 @@ GameObject:
   - component: {fileID: -8649562724165809909}
   m_Layer: 7
   m_Name: Fly
-  m_TagString: StunHazard
+  m_TagString: Hazard/StunHazard
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -187,7 +187,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
   _isPickedUp: 0
-  _timeAfterThrownTimer: 0
 --- !u!114 &-8649562724165809909
 MonoBehaviour:
   m_ObjectHideFlags: 0
