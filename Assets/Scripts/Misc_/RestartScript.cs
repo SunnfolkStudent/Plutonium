@@ -4,7 +4,7 @@ using UnityEngine.SceneManagement;
 
 public class RestartScript : MonoBehaviour
 {
-    private InputManager inputManager; 
+    //private InputManager inputManager; 
     
     void Update()
     {

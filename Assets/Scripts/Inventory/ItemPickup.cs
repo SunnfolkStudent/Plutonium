@@ -101,7 +101,7 @@ namespace Inventory
                     _rb.linearVelocity = Vector2.zero;
                     playerDamage = collision.gameObject.GetComponent<PlayerDamage>();
                     playerDamage.isDead = true;
-                    Destroy(collision.gameObject, 0.1f);
+                    //Destroy(collision.gameObject, 0.1f);
                     Destroy(gameObject, 0.5f);
                 }
                 else if (_isThrown)

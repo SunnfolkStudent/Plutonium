@@ -34,7 +34,7 @@ public class FlyMovement : MonoBehaviour
 
    private void FixedUpdate()
    {
-       if (!_itemPickup._isPickedUp && !_itemPickup._isThrown)
+       if (!_itemPickup._isPickedUp && !_itemPickup._isThrown && !_itemPickup._stopped)
        {
            _rigidBody.linearVelocity = _movement * speed;
        }
@@ -55,7 +55,7 @@ public class FlyMovement : MonoBehaviour
 
    public void BeBigger()
    {
-       transform.localScale = new Vector3(1, 1, 1);
+       transform.localScale = new Vector3(0.4f, 0.4f, 0.4f);
    }
 
    private void Death()

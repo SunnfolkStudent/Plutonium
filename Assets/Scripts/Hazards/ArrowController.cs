@@ -4,6 +4,7 @@ public class ArrowController : MonoBehaviour
 {
     private Rigidbody2D _rigidbody;
     [SerializeField] private float shotSpeed;
+    private PlayerDamage _playerDamage;
 
     private void Start()
     {
@@ -14,7 +15,9 @@ public class ArrowController : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {
-            Destroy(collision.gameObject);
+            _playerDamage = collision.gameObject.GetComponent<PlayerDamage>();
+            _playerDamage.isDead = true;
+            //Destroy(collision.gameObject);
         }
         Destroy(gameObject);
     }
