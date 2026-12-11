@@ -12,7 +12,6 @@ public class PlayerController : MonoBehaviour
     private PlayerDamage _damage;
     private PlayerPickupManager _pickup;
     private bool _slowed;
-    private PlayerEventReferences fmod;
 
     private void Start()
     {
@@ -21,9 +20,7 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
         _pickup = GetComponent<PlayerPickupManager>();
-        fmod = GetComponent<PlayerEventReferences>();
-        // Initialize (load) all FMOD banks, should be put at initial game startup(?) instead of on player load like here
-        FMODUnity.RuntimeManager.LoadBank("Master", true);
+
         
         Scene currentScene = SceneManager.GetActiveScene();
         if (currentScene.name == "odin test scene thingy")
@@ -45,8 +42,7 @@ public class PlayerController : MonoBehaviour
 
         if(_pickup.canDash)
         {
-
-            _dash.Dash(_input.LookDirection, _input.DashPressed, fmod.Dashes[playerType]); //adding ||_pickup.isDashing breaks it
+            _dash.Dash(_input.LookDirection, _input.DashPressed); //adding ||_pickup.isDashing breaks it
         }
     }
 

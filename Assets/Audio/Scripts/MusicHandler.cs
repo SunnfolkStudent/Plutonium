@@ -9,7 +9,8 @@ public class MusicHandler : MonoBehaviour
     {
         None,
         Swamp,
-        Axolotl
+        Axolotl,
+        Frog
     }
 
     static private EventInstance currentSongInstance = default;
@@ -25,7 +26,6 @@ public class MusicHandler : MonoBehaviour
 
         if (initializeMusic)
         {
-            Debug.Log("init");
             PlaySongFMOD(allSongs);
         }
 
@@ -36,8 +36,6 @@ public class MusicHandler : MonoBehaviour
     {
         if (currentSongInstance.isValid())
         {
-            Debug.Log("set param");
-            Debug.Log((float)songName);
             currentSongInstance.setParameterByName("song", (float)songName);
         }
     }
@@ -50,14 +48,17 @@ public class MusicHandler : MonoBehaviour
         // Stop current song if one is playing
         if (currentSongInstance.isValid())
         {
-            Debug.Log("Another song is already playing, stopping that song");
+            Debug.Log("A song is already playing, stopping that song");
             currentSongInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
         }
 
         // Play new song
-        Debug.Log(currentSongInstance.isValid());
         currentSongInstance = RuntimeManager.CreateInstance(newSongReference);
         currentSongInstance.start();
-        Debug.Log(currentSongInstance.isValid());
+    }
+
+    static public void PlaySFX(EventReference eventReference)
+    {
+        RuntimeManager.PlayOneShot(eventReference);
     }
 }

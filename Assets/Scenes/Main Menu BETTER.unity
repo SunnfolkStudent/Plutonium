@@ -405,6 +405,7 @@ GameObject:
   - component: {fileID: 713050959}
   - component: {fileID: 713050958}
   - component: {fileID: 713050957}
+  - component: {fileID: 713050961}
   - component: {fileID: 713050960}
   m_Layer: 5
   m_Name: 'Start '
@@ -550,6 +551,18 @@ MonoBehaviour:
   m_PivotReferenceSize: 0
   m_Pivot: 0
   m_WorldSpaceCollider: {fileID: 0}
+--- !u!114 &713050961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 713050955}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd26a6cff2ad70f488d8647d6cd9abc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1 &726418262
 GameObject:
   m_ObjectHideFlags: 0
@@ -699,6 +712,7 @@ GameObject:
   - component: {fileID: 861470233}
   - component: {fileID: 861470232}
   - component: {fileID: 861470231}
+  - component: {fileID: 861470234}
   m_Layer: 5
   m_Name: 'Quit '
   m_TagString: Untagged
@@ -820,6 +834,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 861470229}
   m_CullTransparentMesh: 1
+--- !u!114 &861470234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 861470229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd26a6cff2ad70f488d8647d6cd9abc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFXHandler
 --- !u!1 &1056231199
 GameObject:
   m_ObjectHideFlags: 0
@@ -969,6 +995,7 @@ GameObject:
   - component: {fileID: 1179185320}
   - component: {fileID: 1179185319}
   - component: {fileID: 1179185318}
+  - component: {fileID: 1179185321}
   m_Layer: 5
   m_Name: 'Settings '
   m_TagString: Untagged
@@ -1090,6 +1117,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1179185316}
   m_CullTransparentMesh: 1
+--- !u!114 &1179185321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1179185316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd26a6cff2ad70f488d8647d6cd9abc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFXHandler
 --- !u!1 &1376615331
 GameObject:
   m_ObjectHideFlags: 0
@@ -1516,6 +1555,7 @@ GameObject:
   - component: {fileID: 1947845252}
   - component: {fileID: 1947845251}
   - component: {fileID: 1947845250}
+  - component: {fileID: 1947845253}
   m_Layer: 5
   m_Name: 'Extras '
   m_TagString: Untagged
@@ -1637,6 +1677,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1947845248}
   m_CullTransparentMesh: 1
+--- !u!114 &1947845253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1947845248}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd26a6cff2ad70f488d8647d6cd9abc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonSFXHandler
 --- !u!1 &2095661688
 GameObject:
   m_ObjectHideFlags: 0
@@ -1702,6 +1754,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2098165662}
   - component: {fileID: 2098165661}
+  - component: {fileID: 2098165663}
+  - component: {fileID: 2098165664}
   m_Layer: 0
   m_Name: BETTER MENU MANAGER
   m_TagString: Untagged
@@ -1722,6 +1776,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   eventSystem: {fileID: 1483699667}
+  menuSFX:
+    Focus:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
+    Confirm:
+      Guid:
+        Data1: 0
+        Data2: 0
+        Data3: 0
+        Data4: 0
+      Path: 
 --- !u!4 &2098165662
 Transform:
   m_ObjectHideFlags: 0
@@ -1737,6 +1806,113 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2098165663
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098165660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adbb3efa35682c449af341f9ac1279ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicHandler
+  songName: 0
+  initializeMusic: 1
+--- !u!114 &2098165664
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098165660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11cb991424616ec4880b25d885333ff0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EventReferenceDatabase
+  menu:
+    Focus:
+      Guid:
+        Data1: 1966970593
+        Data2: 1193805470
+        Data3: 2093733028
+        Data4: -437319727
+      Path: event:/sfx/menu/menu_button_focus
+    Confirm:
+      Guid:
+        Data1: 2030246212
+        Data2: 1311333234
+        Data3: 36944048
+        Data4: -471495591
+      Path: event:/sfx/menu/menu_button_confirm
+  player:
+    Dash:
+      Guid:
+        Data1: 1694211872
+        Data2: 1094790007
+        Data3: 745617337
+        Data4: -273346669
+      Path: event:/sfx/character/frog_dash
+    DashParry:
+      Guid:
+        Data1: 139863059
+        Data2: 1075141958
+        Data3: -848196732
+        Data4: -670484318
+      Path: event:/sfx/character/frog_parry
+    Pickup:
+      Guid:
+        Data1: 1913103807
+        Data2: 1280072851
+        Data3: 453689984
+        Data4: -1135722373
+      Path: event:/sfx/character/item_pickup
+    PitFall:
+      Guid:
+        Data1: 1742584520
+        Data2: 1260917360
+        Data3: 824131244
+        Data4: -1994675580
+      Path: event:/sfx/character/frog_pit_fall
+    Throw:
+      Guid:
+        Data1: -1631904786
+        Data2: 1291932776
+        Data3: 404659598
+        Data4: 760641140
+      Path: event:/sfx/character/frog_throw
+    Kill:
+      Guid:
+        Data1: 81429239
+        Data2: 1171564316
+        Data3: -53512259
+        Data4: 1007305492
+      Path: event:/sfx/character/frog_kill
+    LastKill:
+      Guid:
+        Data1: -1462827183
+        Data2: 1337422595
+        Data3: 1088854915
+        Data4: -34867211
+      Path: event:/sfx/character/frog_last_kill
+  hazard:
+    BubbleEnter:
+      Guid:
+        Data1: -1449748101
+        Data2: 1273750252
+        Data3: -464429408
+        Data4: 1519887115
+      Path: event:/sfx/hazards/bubble_enter
+  jingle:
+    AxolotlWin:
+      Guid:
+        Data1: -1795468759
+        Data2: 1268391489
+        Data3: -818473344
+        Data4: 1571084416
+      Path: event:/sfx/character/victory_jingle/axolotl_win
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

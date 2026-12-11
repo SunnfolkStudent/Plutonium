@@ -18,8 +18,9 @@ public class PlayerDash : MonoBehaviour
 
     private StudioEventEmitter emitter;
 
-    private PlayerEventReferences fmod;
     private PlayerDamage _playerDamage;
+
+    private EventReferenceDatabase.Player playerSFX = EventReferenceDatabase.Instance.player;
 
 
     private void Start()
@@ -29,11 +30,9 @@ public class PlayerDash : MonoBehaviour
         _collider2D = GetComponent<CircleCollider2D>();
 
         emitter = GetComponent<StudioEventEmitter>();
-
-        fmod = GetComponent<PlayerEventReferences>();
     }
 
-    public void Dash(Vector2 dashDirection, bool isDashing, EventReference reference)
+    public void Dash(Vector2 dashDirection, bool isDashing)
     {
         if (isDashing && canDash)
         {
@@ -44,7 +43,7 @@ public class PlayerDash : MonoBehaviour
             StartCoroutine(DashCoroutine(dashDirection));
             canDash = false;
             // sfx dash
-            RuntimeManager.PlayOneShot(reference, transform.position);
+            MusicHandler.PlaySFX(playerSFX.Dash);
         }
     }
 
@@ -75,7 +74,7 @@ public class PlayerDash : MonoBehaviour
                 otherRigidbody.linearVelocity = Vector2.zero;
                 otherRigidbody.AddForce(-otherInput.LookDirection * 12f, ForceMode2D.Impulse);
                 // sfx dash parry
-                RuntimeManager.PlayOneShot(fmod.DashParry, transform.position);
+                MusicHandler.PlaySFX(playerSFX.DashParry);
             }
             
             
@@ -87,6 +86,7 @@ public class PlayerDash : MonoBehaviour
                 Destroy(other.gameObject, 0.1f);
                 Debug.Log(other.name);
                 // sfx dash kill
+                MusicHandler.PlaySFX(playerSFX.Kill);
             }
         }
     }
