@@ -10,41 +10,34 @@ public class PlayerInputManager : MonoBehaviour
 {
     [SerializeField] private GameObject playerPrefab;
     [SerializeField] private Transform[] spawnPoints;
-
-    private float xSpawn = -4.5f;
+    Vector3[] selectSpawns = new Vector3[4];
     private float ySpawn = -3.45f;
-    private PlayerInputManager _input;
-    public int maxplayers;
+    
     public SerializedDictionary<Gamepad, PlayerInput> playerInputs;
-    public Scene currentScene;
+    private int selectSpawnsNumber = 0;
 
     private void Start()
     {
-        currentScene = SceneManager.GetActiveScene();
-    }
-    private void Awake()
-    {
-        _input = GetComponent<PlayerInputManager>();
-    }
-    
-    private void Update()
-    {
-        if (playerInputs.Count >= maxplayers) return;
+        selectSpawns[0] = new Vector3(-4.5f, ySpawn, 0);
+        selectSpawns[1] = new Vector3(-1.5f, ySpawn, 0);
+        selectSpawns[2] = new Vector3(1.5f, ySpawn, 0);
+        selectSpawns[3] = new Vector3(4.5f, ySpawn, 0);
         
-        foreach (var gamePad in Gamepad.all)
+        for (int i = 0; i < PlayerManager.instance.PlayerPads.Count; i++)
         {
-            if (!playerInputs.ContainsKey(gamePad) && gamePad.buttonSouth.wasPressedThisFrame)
+            var playerPads = PlayerManager.instance.PlayerPads;
+            if (!playerInputs.ContainsKey(playerPads[i]))
             {
-                if (currentScene.name == "odin test scene thingy")
-                { 
-                    playerInputs.TryAdd(gamePad, PlayerInput.Instantiate(playerPrefab, pairWithDevice: gamePad));
-                    playerInputs[gamePad].transform.position = new Vector3(xSpawn, ySpawn, 0);
-                    xSpawn += 3f;
-                }
-                else
-                {
-                    playerInputs.TryAdd(gamePad, PlayerInput.Instantiate(playerPrefab, pairWithDevice: gamePad));
-                }
+                playerInputs.TryAdd(playerPads[i], PlayerInput.Instantiate(playerPrefab, pairWithDevice: playerPads[i]));
+                var player = playerInputs[playerPads[i]].gameObject;
+                player.TryGetComponent(out Animator anim);
+                
+                //rwarTODO: SET PLAYER POSITION
+                
+                anim.runtimeAnimatorController = PlayerManager.instance.playerPrefabs[i];
+                
+                playerInputs[playerPads[i]].transform.position = selectSpawns[selectSpawnsNumber];
+                selectSpawnsNumber++;
             }
         }
     }
