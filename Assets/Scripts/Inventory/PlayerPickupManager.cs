@@ -65,7 +65,6 @@ public class PlayerPickupManager : MonoBehaviour
         {
             if (_heldHazard == null && !_isPickedUp)
             {
-                Debug.Log("pickup");
                 TryPickupHazard();
             }
             else if (_heldHazard != null && _isPickedUp)
@@ -93,6 +92,8 @@ public class PlayerPickupManager : MonoBehaviour
                 { ;
                     if(!_itemPickup._isPickedUp) 
                     {
+                        _isPickedUp = true;
+                        _isThrown = false;
                         _heldHazard = barell;
                     }
                     
@@ -133,18 +134,18 @@ public class PlayerPickupManager : MonoBehaviour
 
     private void ThrowHazard()
     {
-        if (_heldHazard.TryGetComponent(out IShootable shootable))
-        {
-            shootable.OnShoot(_throwForce * _direction);
-            canDash = true;
-        }
-
         if (_heldHazard.gameObject.CompareTag("Hazard/Barell") && _rb.TryGetComponent(out IShootable shootables))
         {
             shootables.OnShoot(_throwForce * _direction);
             canDash = true;
             isDashing = true;
         }
+        if (_heldHazard.TryGetComponent(out IShootable shootable))
+        {
+            shootable.OnShoot(_throwForce * _direction);
+            canDash = true;
+        }
+        
 
         _itemPickup = null;
         _isPickedUp = false;

@@ -15,6 +15,9 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private float _timeAfterThrown = 2f;
     [SerializeField] float _timeAfterThrownTimer;
 
+    private int _playerLayer;
+    private int _hazardLayer;
+
     private PlayerDash _dash;
 
     private void Start()
@@ -24,6 +27,9 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         _collider = GetComponents<Collider2D>();
         _dash = GetComponent<PlayerDash>();
         _timeAfterThrownTimer = Time.time + _timeAfterThrown;
+        
+        _playerLayer = LayerMask.NameToLayer("Player");
+        _hazardLayer = LayerMask.NameToLayer("Hazard");
     }
 
     public void UpdateMovement(Vector2 moveDirection)
@@ -46,10 +52,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         
         if(_timeAfterThrownTimer <= 0f)
         {
-            for(int i = 0; i < _collider.Length; i++)
-            {
-                _collider[i].enabled = true;
-            }
+            Physics2D.IgnoreLayerCollision(_hazardLayer, _playerLayer ,false);
         }
     }
 
@@ -57,20 +60,27 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     {
         isThrown = false;
         _stopped = false;
-        for(int i = 0; i < _collider.Length; i++)
-        {
-            _collider[i].enabled = false;
-        }
+        // for(int i = 0; i < _collider.Length; i++)
+        // {
+        //     _collider[i].enabled = false;
+        // }
         _rigidbody.linearVelocity = Vector2.zero;
+        Physics2D.IgnoreLayerCollision(_hazardLayer, _playerLayer ,true);
         _timeAfterThrownTimer = Time.deltaTime + _timeAfterThrown;
     }
     public void OnShoot(Vector2 throwForce)
     {
         _startPosition = transform.position;
         isThrown = true;
-        
         _rigidbody.bodyType = RigidbodyType2D.Dynamic;
         _rigidbody.linearVelocity = throwForce;
+        // for (int i = 0; i < _collider.Length; i++)
+        // {
+        //     if (_collider[i].isTrigger)
+        //     {
+        //         _collider[i].enabled = true;
+        //     }
+        // }
         _dash.Dashing = true;
     }
     private void FixedUpdate()
@@ -79,6 +89,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         float distanceTraveled =  Vector2.Distance(_startPosition, transform.position);
         if (distanceTraveled >= _maxDistance)
         {
+            Debug.Log("Stop");
             StopHazard();
         }
     }
@@ -87,12 +98,15 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         // if hit something, stop
         if (isThrown)
         {
+            Debug.Log(collision.gameObject.name);
+            Debug.Log("Bonk");
             StopHazard();
         }
     }
 
     private void StopHazard()
     {
+        Debug.Log("Stoppps");
         _rigidbody.linearVelocity = Vector2.zero;
         _dash.Dashing = false;
         isThrown = false;

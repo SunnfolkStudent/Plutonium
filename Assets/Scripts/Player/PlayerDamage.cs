@@ -56,6 +56,7 @@ public class PlayerDamage : MonoBehaviour
     }
     public void OnTriggerEnter2D(Collider2D other)
     {
+        Debug.Log("Trigger");
         if (other.gameObject.CompareTag("Hazard/DamageHazard") && !_movement.isThrown || other.gameObject.CompareTag("Hazard/Firebar") && !_movement.isThrown)
         {
              if(!other.TryGetComponent(out IPickupable pickup))
@@ -72,13 +73,11 @@ public class PlayerDamage : MonoBehaviour
                  if (_itemPickup == null) return;
                  if (_itemPickup._stopped)
                  {
+                     Debug.Log("explosion");
                      isDead = true;
                  }
              }
-            
-            
         }
-
         if (other.gameObject.CompareTag("Hazard/Pit"))
         {
             if (!_dash.Dashing && 
@@ -88,24 +87,4 @@ public class PlayerDamage : MonoBehaviour
             }
         }
     }
-
-    // private void OnCollisionEnter2D(Collision2D collision)
-    // {
-    //     //in here it doesn't kill player nor object (because of _pickup._isThrown is not read as true for other player) 
-    //     // in itemPickup the isDead will not work (because multiple players, multiple playerdamage instances)
-    //     if (collision.gameObject.CompareTag("Hazard/DamageHazard"))
-    //     {
-    //         _itemPickup = collision.gameObject.GetComponent<ItemPickup>();
-    //         if (_itemPickup == null) return;
-    //         if (_itemPickup._isThrown)
-    //         {
-    //             //_pickup._itemPickup._isThrown, makes this work, though unity complains (nullReference Exception on other player)
-    //             // and it's very much NOT clean code :sob:
-    //             Debug.Log("killed player and died");
-    //             isDead = true;
-    //            // Destroy(gameObject, 0.1f);
-    //             Destroy(collision.gameObject, 0.5f);
-    //         }
-    //     }
-    // }
 }

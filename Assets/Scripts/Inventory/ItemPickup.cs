@@ -119,7 +119,6 @@ namespace Inventory
         //stop movement
         private void StopHazard()
         {
-            Debug.Log("Dead");
             _isThrown = false;
             _rb.linearVelocity = Vector2.zero;
             _rb.angularVelocity = 0;
