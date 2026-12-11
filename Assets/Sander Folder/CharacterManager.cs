@@ -12,12 +12,15 @@ public class CharacterManager : MonoBehaviour
 
 
     public TMP_Text nameText;
+    
+    [Header("Sprite Renderers")]
     public SpriteRenderer artworkSprite1; 
     public SpriteRenderer artworkSprite2; 
     public SpriteRenderer artworkSprite3; 
     public SpriteRenderer artworkSprite4; 
     public SpriteRenderer artworkSprite5; 
-    public SpriteRenderer artworkSprite6; 
+    public SpriteRenderer artworkSprite6;
+    public SpriteRenderer singularSprite; 
     
 
 
@@ -41,6 +44,15 @@ public class CharacterManager : MonoBehaviour
         }
         else if (Keyboard.current.qKey.wasPressedThisFrame)
         { 
+            BackOption(); 
+        }
+
+        if (Gamepad.current.leftStick.right.wasPressedThisFrame)
+        {
+            NextCharacter(); 
+        }
+        else if (Gamepad.current.leftStick.left.wasPressedThisFrame)
+        {
             BackOption(); 
         }
         
@@ -85,6 +97,7 @@ public class CharacterManager : MonoBehaviour
         artworkSprite4.sprite = character.characterSprite4; 
         artworkSprite5.sprite = character.characterSprite5; 
         artworkSprite6.sprite = character.characterSprite6; 
+        singularSprite.sprite = character.singularShowcase;
         
         nameText.text = character.characterName; 
     } 
