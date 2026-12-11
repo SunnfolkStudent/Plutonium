@@ -18,6 +18,12 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     private int _playerLayer;
     private int _hazardLayer;
 
+    // private float _xAxis;
+    // private float _yAxis;
+    // private float _rotateSpeed = 200f;
+
+    private Vector2 _direction;
+
     private PlayerDash _dash;
 
     private void Start()
@@ -36,10 +42,23 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     {
         if (isThrown) return;
         _rigidbody.linearVelocity = moveDirection * _moveSpeed;
+        _direction = moveDirection - (Vector2)transform.position;
+        float angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;
+        transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
+        
+        
+        
+        
+        // _xAxis = moveDirection.x;
+        // _yAxis = moveDirection.y;
+        // float targetAngle = Mathf.Atan2(_yAxis, _xAxis) * Mathf.Rad2Deg;
+        // Quaternion targetRotation = Quaternion.Euler(0, 0, -targetAngle);
+        // transform.rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, Time.deltaTime * _rotateSpeed);
+        //Quaternion.Lerp(transform.rotation, Quaternion.LookRotation(moveDirection), Time.DeltaTime * lookSpeed)
 
         if (moveDirection != Vector2.zero)
         {
-            _transform.localScale = new Vector2(Mathf.Sign(moveDirection.x), _transform.localScale.y);
+            //_transform.localScale = new Vector2(Mathf.Sign(moveDirection.x), _transform.localScale.y);
         }
     }
 

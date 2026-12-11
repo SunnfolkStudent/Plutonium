@@ -19,6 +19,7 @@ public class PlayerManager : MonoBehaviour
     public RectTransform[] selectSpawnPoints;
 
     public static PlayerManager instance;
+    private bool _levelLoaded;
 
     public Canvas canvas;
 
@@ -50,7 +51,11 @@ public class PlayerManager : MonoBehaviour
                 TryGetComponent(out PlayerInputManager playerInputManager);
                 Destroy(playerInputManager);
                 
-                SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+                if(!_levelLoaded)
+                {
+                    SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+                    _levelLoaded = true;
+                }
             }
         }
 
