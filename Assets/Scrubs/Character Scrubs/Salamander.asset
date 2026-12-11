@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd65941c3bd53646b6468c3d2894037, type: 3}
+  m_Name: Salamander
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  selectionHighlightSprite: {fileID: 3453388665767604824, guid: b5d542a4e9762d24da09ead0f3602f93, type: 3}
+  selectionSelectedSprite: {fileID: 5886781025274994642, guid: 413bcff88f401114ca22f569e3431018, type: 3}
+  characterAnimator: {fileID: 9100000, guid: 395c12a3174419cca977812ef1b92d9d, type: 2}
+  selected: 0

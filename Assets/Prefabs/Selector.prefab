@@ -13,7 +13,6 @@ GameObject:
   - component: {fileID: 118004009691064135}
   - component: {fileID: 2691152463396384883}
   - component: {fileID: 2410516821386097713}
-  - component: {fileID: 7912734965443862629}
   m_Layer: 5
   m_Name: Selector
   m_TagString: Untagged
@@ -121,30 +120,3 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   currentIndex: 0
-  selectPrefabs:
-  - {fileID: 9100000, guid: 83d438f5be587e7fb96f56a334100b75, type: 2}
-  - {fileID: 9100000, guid: d59c5b5a42f0627f38dd196e5df7a308, type: 2}
-  - {fileID: 9100000, guid: ce822149bdd375a8d9ca43533a0b9d81, type: 2}
-  - {fileID: 9100000, guid: 395c12a3174419cca977812ef1b92d9d, type: 2}
---- !u!95 &7912734965443862629
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1437972185342650805}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 7fc1ed0abc383ea4594c7708c8920e45, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0

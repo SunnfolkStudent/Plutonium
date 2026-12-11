@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd65941c3bd53646b6468c3d2894037, type: 3}
+  m_Name: Axolotl
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  selectionHighlightSprite: {fileID: 8680009666239518362, guid: 833670e671e3fb74d8535fa70364dc3e, type: 3}
+  selectionSelectedSprite: {fileID: 4814115896319003559, guid: 9d4a813d41cf9424a9fa41f2d422b11d, type: 3}
+  characterAnimator: {fileID: 9100000, guid: 83d438f5be587e7fb96f56a334100b75, type: 2}
+  selected: 0
