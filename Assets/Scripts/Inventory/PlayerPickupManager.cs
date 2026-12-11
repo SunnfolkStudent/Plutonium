@@ -42,10 +42,6 @@ public class PlayerPickupManager : MonoBehaviour
     private void Update()
     {
         _direction = _inputManager.LookDirection;
-        if (_playerDamage.isDead)
-        {
-            Destroy(_heldHazard, 0.1f);
-        }
         if (_heldHazard != null)
         {
             _itemPickup = _heldHazard.GetComponent<ItemPickup>();
@@ -54,13 +50,9 @@ public class PlayerPickupManager : MonoBehaviour
             {
                 _rotation = Mathf.Atan2(_rb.transform.position.y - _heldHazard.transform.position.y,
                     _rb.transform.position.x - _heldHazard.transform.position.x) * Mathf.Rad2Deg;
-                //somehow player only get shot if behindoffsetplayer is _direction * _distancefromPlayer
-                // and _distancefromPlayer > 1
                 Vector3 behindOffsettPlayer = _direction * _distanceFromBarrel;
                 _rb.transform.position = _heldHazard.transform.position + behindOffsettPlayer;
                 _heldHazard.transform.localRotation = Quaternion.Euler(0f, 0f, _rotation - 90f);
-                //player in barrel
-                Debug.Log("in barrel");
             }
             else
             {
@@ -71,8 +63,6 @@ public class PlayerPickupManager : MonoBehaviour
         }
         if (_inputManager.InteractPressed)
         {
-            Debug.Log("interact");
-            Debug.Log(_isPickedUp);
             if (_heldHazard == null && !_isPickedUp)
             {
                 Debug.Log("pickup");
@@ -91,25 +81,18 @@ public class PlayerPickupManager : MonoBehaviour
         {
             if (HazardManager.Instance.sceneHazards[i].gameObject.CompareTag("Hazard/Barell"))
             {
-                Debug.Log("barrel");
                 GameObject barell = HazardManager.Instance.sceneHazards[i];
-                Debug.Log("Barrel run 1");
+                
                 _itemPickup = barell.GetComponent<ItemPickup>();
-                Debug.Log("Barrel run 2");
-                if (!_rb.gameObject.TryGetComponent(out IPickupable pickupables))
-                {
-                    Debug.Log("Barrel run 2: if statement triggered");
-                    continue;
-                }
-                Debug.Log("Barrel run 3");
+                
+                if (!_rb.gameObject.TryGetComponent(out IPickupable pickupables)) continue;
+                
                 _distance = Vector3.Distance(_rb.transform.position, barell.transform.position); 
-                Debug.Log("Barrel run 4");
+                
                 if (_distance < _range && _rb.TryGetComponent(out IPickupable pickup))
-                {
-                    Debug.Log("close to barrel");
+                { ;
                     if(!_itemPickup._isPickedUp) 
                     {
-                        Debug.Log("heldhazard barrel");
                         _heldHazard = barell;
                     }
                     
@@ -121,23 +104,21 @@ public class PlayerPickupManager : MonoBehaviour
             }
             else
             {
-                Debug.Log("Else statement");
                 GameObject hazard = HazardManager.Instance.sceneHazards[i];
 
                 if (!hazard.TryGetComponent(out IPickupable pickupable)) continue;
                 
                 _itemPickup = hazard.GetComponent<ItemPickup>();
                 _hazardCollider = HazardManager.Instance.sceneHazards[i].GetComponent<Collider2D>();
-                _distance = Vector3.Distance(_rb.transform.position, hazard.transform.position); 
+                _distance = Vector3.Distance(_rb.transform.position, hazard.transform.position);
+                
                 if (_distance < _range && hazard.TryGetComponent(out IPickupable pickups))
                 {
-                    Debug.Log(_itemPickup.name);
                     if(!_itemPickup._isPickedUp)
                     {
                         _isPickedUp = true;
                         _isThrown = false;
                         _heldHazard = hazard;
-                        Debug.Log("in inventory");
                     }
 
                     pickups.OnPickup();
@@ -155,14 +136,12 @@ public class PlayerPickupManager : MonoBehaviour
         if (_heldHazard.TryGetComponent(out IShootable shootable))
         {
             shootable.OnShoot(_throwForce * _direction);
-            Debug.Log("itemshoot");
             canDash = true;
         }
 
         if (_heldHazard.gameObject.CompareTag("Hazard/Barell") && _rb.TryGetComponent(out IShootable shootables))
         {
             shootables.OnShoot(_throwForce * _direction);
-            Debug.Log("playershoot");
             canDash = true;
             isDashing = true;
         }

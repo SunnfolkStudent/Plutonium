@@ -17,7 +17,6 @@ public class ArrowController : MonoBehaviour
         {
             _playerDamage = collision.gameObject.GetComponent<PlayerDamage>();
             _playerDamage.isDead = true;
-            //Destroy(collision.gameObject);
         }
         Destroy(gameObject);
     }

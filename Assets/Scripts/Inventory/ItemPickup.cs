@@ -29,14 +29,14 @@ namespace Inventory
             playerDamage = null;
         }
 
-        // public void Update()
+        // private void Update()
         // {
+        //     if (playerDamage == null) return;
         //     if (playerDamage.isDead)
         //     {
         //         Destroy(gameObject);
         //     }
         // }
-
 
         //pickup
         public void OnPickup()
@@ -44,9 +44,12 @@ namespace Inventory
             if (!_isPickedUp)
             {
                 _isThrown = false;
-                _rb.linearVelocity = Vector2.zero;
-                _rb.angularVelocity = 0;
-                _rb.bodyType = RigidbodyType2D.Kinematic;
+                if(!gameObject.CompareTag("Hazard/SlowHazard"))
+                {
+                    _rb.linearVelocity = Vector2.zero;
+                    _rb.angularVelocity = 0;
+                    _rb.bodyType = RigidbodyType2D.Kinematic;
+                }
 
                 _collider.enabled = false;
                 _isPickedUp = true;
@@ -92,7 +95,6 @@ namespace Inventory
 
         private void OnCollisionEnter2D(Collision2D collision)
         {
-            //can work here, but dont know how to give correct playerDamage to item
             if (gameObject.CompareTag("Hazard/DamageHazard"))
             {
                 if (_isThrown && collision.gameObject.CompareTag("Player"))
@@ -101,7 +103,6 @@ namespace Inventory
                     _rb.linearVelocity = Vector2.zero;
                     playerDamage = collision.gameObject.GetComponent<PlayerDamage>();
                     playerDamage.isDead = true;
-                    //Destroy(collision.gameObject, 0.1f);
                     Destroy(gameObject, 0.5f);
                 }
                 else if (_isThrown)
@@ -109,10 +110,6 @@ namespace Inventory
                     StopHazard();
                 }
             }
-            // if (_isThrown && !gameObject.CompareTag("Hazard/DamageHazard"))
-            // {
-            //     StopHazard();
-            // }
             else if (_isThrown)
             {
                 StopHazard();
@@ -129,7 +126,7 @@ namespace Inventory
             _stopped = true;
             if(!gameObject.CompareTag("Hazard/DamageHazard"))
             {
-                Destroy(gameObject, 0.5f);
+                Destroy(gameObject, 0.2f);
             }
         }
     }

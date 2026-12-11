@@ -1318,9 +1318,25 @@ PrefabInstance:
       value: Level
       objectReference: {fileID: 0}
     - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
+      propertyPath: hazards.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
+      propertyPath: 'hazards.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1129055012}
+    - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
+      propertyPath: 'hazards.Array.data[1]'
+      value: 
+      objectReference: {fileID: 641212875}
+    - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
+      propertyPath: sceneHazards.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
       propertyPath: 'sceneHazards.Array.data[0]'
       value: 
-      objectReference: {fileID: 572498081}
+      objectReference: {fileID: 1129055012}
     - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
       propertyPath: 'sceneHazards.Array.data[1]'
       value: 
@@ -1328,7 +1344,7 @@ PrefabInstance:
     - target: {fileID: 3233297111364928447, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
       propertyPath: 'sceneHazards.Array.data[2]'
       value: 
-      objectReference: {fileID: 1129055012}
+      objectReference: {fileID: 572498081}
     - target: {fileID: 7535493330537669200, guid: 062110e4391f15a4995891bc37fb8798, type: 3}
       propertyPath: m_LocalPosition.x
       value: -2.68017
