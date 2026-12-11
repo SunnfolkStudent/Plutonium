@@ -214,6 +214,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b58c193038488f4aad4030eb1a14051, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDamage
+  isDead: 1
 --- !u!114 &1401624575591815034
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -261,6 +262,8 @@ MonoBehaviour:
   LookDirection: {x: 0, y: 0}
   InteractPressed: 0
   DashPressed: 0
+  MenuLeft: 0
+  MenuRight: 0
   deactivatePressed: 0
 --- !u!114 &439995256276808011
 MonoBehaviour:
@@ -410,6 +413,14 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: e870abae-7e28-488d-b77f-6e36117603f7
     m_ActionName: 'Player/Deactivate[/Gamepad/buttonEast,/Gamepad1/buttonEast]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 19ad56c3-d083-4221-a4a6-fcb81eae0287
+    m_ActionName: 'Player/Left[/XInputControllerWindows1/dpad/left,/XInputControllerWindows2/dpad/left,/XInputControllerWindows/dpad/left]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: e46a20e6-219a-414c-8c0c-a34c110e0aef
+    m_ActionName: 'Player/Right[/XInputControllerWindows1/dpad/right,/XInputControllerWindows2/dpad/right,/XInputControllerWindows/dpad/right]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player

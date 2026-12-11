@@ -87,7 +87,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 11
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2945205374743889732, guid: 3d0b5f8a11669ed43b6b52c74dff6561, type: 3}
+  m_Sprite: {fileID: -7453634616911694204, guid: f22a1baabb2b38f4ca24126470a2663d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -141,7 +141,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2010733075995097449}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -187,7 +187,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory.ItemPickup
   _isThrown: 0
+  _stopped: 0
   _isPickedUp: 0
+  playerDamage: {fileID: 0}
 --- !u!114 &-8649562724165809909
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -212,7 +214,7 @@ Animator:
   m_GameObject: {fileID: 2010733075995097449}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: -8092125433192004298, guid: 3d0b5f8a11669ed43b6b52c74dff6561, type: 3}
+  m_Controller: {fileID: -3315491497854922093, guid: f22a1baabb2b38f4ca24126470a2663d, type: 3}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

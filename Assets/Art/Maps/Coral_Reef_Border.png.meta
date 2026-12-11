@@ -1,0 +1,650 @@
+fileFormatVersion: 2
+guid: 9fca518cc0e15be40b74613f81771cef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4680477532065025400
+    second: Coral_Reef_Border_0
+  - first:
+      213: -9053830835862929588
+    second: Coral_Reef_Border_1
+  - first:
+      213: 1482233633071864680
+    second: Coral_Reef_Border_2
+  - first:
+      213: 1803497818781079327
+    second: Coral_Reef_Border_3
+  - first:
+      213: -8399111408312184469
+    second: Coral_Reef_Border_4
+  - first:
+      213: -4296268123973585945
+    second: Coral_Reef_Border_5
+  - first:
+      213: 3892205460524947254
+    second: Coral_Reef_Border_6
+  - first:
+      213: 1652765261358036367
+    second: Coral_Reef_Border_7
+  - first:
+      213: -2389354697669951061
+    second: Coral_Reef_Border_8
+  - first:
+      213: 3754166259176251787
+    second: Coral_Reef_Border_9
+  - first:
+      213: 606306750503839367
+    second: Coral_Reef_Border_10
+  - first:
+      213: 9173730621394107351
+    second: Coral_Reef_Border_11
+  - first:
+      213: -3506857767602499366
+    second: Coral_Reef_Border_12
+  - first:
+      213: -48562336133502930
+    second: Coral_Reef_Border_13
+  - first:
+      213: -3975459968091930096
+    second: Coral_Reef_Border_14
+  - first:
+      213: -1602474774406782702
+    second: Coral_Reef_Border_15
+  - first:
+      213: 5337957117430539719
+    second: Coral_Reef_Border_16
+  - first:
+      213: 4114185467734197960
+    second: Coral_Reef_Border_17
+  - first:
+      213: 5066192919503179750
+    second: Coral_Reef_Border_18
+  - first:
+      213: -4695509317430165739
+    second: Coral_Reef_Border_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Coral_Reef_Border_0
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 1951
+        width: 3318
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882311a9b7a9b0fb0800000000000000
+      internalID: -4680477532065025400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_1
+      rect:
+        serializedVersion: 2
+        x: 3733
+        y: 2115
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4f79e3f2d45a5280800000000000000
+      internalID: -9053830835862929588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_2
+      rect:
+        serializedVersion: 2
+        x: 3736
+        y: 2041
+        width: 104
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b9265d2a3f19410800000000000000
+      internalID: 1482233633071864680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_3
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 1921
+        width: 123
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1753a9f5bf470910800000000000000
+      internalID: 1803497818781079327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_4
+      rect:
+        serializedVersion: 2
+        x: 3804
+        y: 2013
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b611f9eacac507b80800000000000000
+      internalID: -8399111408312184469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1918
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e378b267e69064c0800000000000000
+      internalID: -4296268123973585945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_6
+      rect:
+        serializedVersion: 2
+        x: 2121
+        y: 1945
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637dc6b9e34e30630800000000000000
+      internalID: 3892205460524947254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_7
+      rect:
+        serializedVersion: 2
+        x: 2325
+        y: 1937
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85f95c9f3dcfe610800000000000000
+      internalID: 1652765261358036367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_8
+      rect:
+        serializedVersion: 2
+        x: 3655
+        y: 956
+        width: 185
+        height: 1005
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba1c8f2df8e47ded0800000000000000
+      internalID: -2389354697669951061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_9
+      rect:
+        serializedVersion: 2
+        x: 3701
+        y: 1897
+        width: 32
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8125f1825a791430800000000000000
+      internalID: 3754166259176251787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_10
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 1758
+        width: 131
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 786e3b8f6c80a6800800000000000000
+      internalID: 606306750503839367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_11
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1904
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbb1594563af4f70800000000000000
+      internalID: 9173730621394107351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 499
+        width: 435
+        height: 1182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0db34c073255fc0800000000000000
+      internalID: -3506857767602499366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_13
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1654
+        width: 159
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28ac4500d8735ff0800000000000000
+      internalID: -48562336133502930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_14
+      rect:
+        serializedVersion: 2
+        x: 2731
+        y: 1260
+        width: 102
+        height: 321
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012481fc83454d8c0800000000000000
+      internalID: -3975459968091930096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_15
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 0
+        width: 3100
+        height: 579
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211a5f5deadd2c9e0800000000000000
+      internalID: -1602474774406782702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_16
+      rect:
+        serializedVersion: 2
+        x: 3707
+        y: 302
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c527b277bb341a40800000000000000
+      internalID: 5337957117430539719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_17
+      rect:
+        serializedVersion: 2
+        x: 3718
+        y: 310
+        width: 93
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c60f5092e5881930800000000000000
+      internalID: 4114185467734197960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_18
+      rect:
+        serializedVersion: 2
+        x: 3682
+        y: 282
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef06925e9bbe4640800000000000000
+      internalID: 5066192919503179750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Coral_Reef_Border_19
+      rect:
+        serializedVersion: 2
+        x: 3689
+        y: 207
+        width: 89
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fb907572336deb0800000000000000
+      internalID: -4695509317430165739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Coral_Reef_Border_0: -4680477532065025400
+      Coral_Reef_Border_1: -9053830835862929588
+      Coral_Reef_Border_10: 606306750503839367
+      Coral_Reef_Border_11: 9173730621394107351
+      Coral_Reef_Border_12: -3506857767602499366
+      Coral_Reef_Border_13: -48562336133502930
+      Coral_Reef_Border_14: -3975459968091930096
+      Coral_Reef_Border_15: -1602474774406782702
+      Coral_Reef_Border_16: 5337957117430539719
+      Coral_Reef_Border_17: 4114185467734197960
+      Coral_Reef_Border_18: 5066192919503179750
+      Coral_Reef_Border_19: -4695509317430165739
+      Coral_Reef_Border_2: 1482233633071864680
+      Coral_Reef_Border_3: 1803497818781079327
+      Coral_Reef_Border_4: -8399111408312184469
+      Coral_Reef_Border_5: -4296268123973585945
+      Coral_Reef_Border_6: 3892205460524947254
+      Coral_Reef_Border_7: 1652765261358036367
+      Coral_Reef_Border_8: -2389354697669951061
+      Coral_Reef_Border_9: 3754166259176251787
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

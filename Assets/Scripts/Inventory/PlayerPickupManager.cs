@@ -36,6 +36,7 @@ public class PlayerPickupManager : MonoBehaviour
         
         _isThrown = false;
         _heldHazard = null;
+        _itemPickup = null;
     }
 
     private void Update()
@@ -86,8 +87,6 @@ public class PlayerPickupManager : MonoBehaviour
 
     private void TryPickupHazard()
     {
-        _isPickedUp = true;
-        _isThrown = false;
         for (int i = 0; i < HazardManager.Instance.sceneHazards.Count; i++)
         {
             if (HazardManager.Instance.sceneHazards[i].gameObject.CompareTag("Hazard/Barell"))
@@ -132,9 +131,13 @@ public class PlayerPickupManager : MonoBehaviour
                 _distance = Vector3.Distance(_rb.transform.position, hazard.transform.position); 
                 if (_distance < _range && hazard.TryGetComponent(out IPickupable pickups))
                 {
+                    Debug.Log(_itemPickup.name);
                     if(!_itemPickup._isPickedUp)
                     {
+                        _isPickedUp = true;
+                        _isThrown = false;
                         _heldHazard = hazard;
+                        Debug.Log("in inventory");
                     }
 
                     pickups.OnPickup();
@@ -164,6 +167,7 @@ public class PlayerPickupManager : MonoBehaviour
             isDashing = true;
         }
 
+        _itemPickup = null;
         _isPickedUp = false;
         _isThrown = true;
 

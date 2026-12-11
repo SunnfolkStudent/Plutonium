@@ -26,6 +26,7 @@ namespace Inventory
             _rb = GetComponent<Rigidbody2D>();
             _collider = GetComponent<Collider2D>();
             _stopped = false;
+            playerDamage = null;
         }
 
         // public void Update()
@@ -98,8 +99,9 @@ namespace Inventory
                 {
                     Debug.Log("killed player and died");
                     _rb.linearVelocity = Vector2.zero;
+                    playerDamage = collision.gameObject.GetComponent<PlayerDamage>();
                     playerDamage.isDead = true;
-                    Destroy(collision.gameObject, 0.1f);
+                    //Destroy(collision.gameObject, 0.1f);
                     Destroy(gameObject, 0.5f);
                 }
                 else if (_isThrown)
