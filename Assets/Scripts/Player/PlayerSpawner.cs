@@ -6,7 +6,7 @@ using UnityEngine.InputSystem.Composites;
 using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
 
-public class PlayerInputManager : MonoBehaviour
+public class PlayerSpawner : MonoBehaviour
 {
     [SerializeField] private GameObject playerPrefab;
     [SerializeField] private Transform[] spawnPoints;
@@ -23,9 +23,9 @@ public class PlayerInputManager : MonoBehaviour
         selectSpawns[2] = new Vector3(1.5f, ySpawn, 0);
         selectSpawns[3] = new Vector3(4.5f, ySpawn, 0);
         
-        for (int i = 0; i < PlayerManager.instance.PlayerPads.Count; i++)
+        for (int i = 0; i < PlayerSelectManager.instance.PlayerGamepads.Count; i++)
         {
-            var playerPads = PlayerManager.instance.PlayerPads;
+            var playerPads = PlayerSelectManager.instance.PlayerGamepads;
             if (!playerInputs.ContainsKey(playerPads[i]))
             {
                 playerInputs.TryAdd(playerPads[i], PlayerInput.Instantiate(playerPrefab, pairWithDevice: playerPads[i]));
@@ -34,7 +34,7 @@ public class PlayerInputManager : MonoBehaviour
                 
                 //rwarTODO: SET PLAYER POSITION
                 
-                anim.runtimeAnimatorController = PlayerManager.instance.playerPrefabs[i];
+                anim.runtimeAnimatorController = PlayerSelectManager.instance.selectedCharacters[i].characterAnimator;
                 
                 playerInputs[playerPads[i]].transform.position = selectSpawns[selectSpawnsNumber];
                 selectSpawnsNumber++;

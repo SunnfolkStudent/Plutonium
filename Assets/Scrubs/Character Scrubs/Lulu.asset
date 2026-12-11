@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd65941c3bd53646b6468c3d2894037, type: 3}
+  m_Name: Lulu
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  selectionHighlightSprite: {fileID: 6824870547596628583, guid: 084f977e6423f764181c7ca52da506d5, type: 3}
+  selectionSelectedSprite: {fileID: -1740416763244319270, guid: f3ae4aaa62f9aa74c908cf77446d28a5, type: 3}
+  characterAnimator: {fileID: 9100000, guid: ce822149bdd375a8d9ca43533a0b9d81, type: 2}
+  selected: 0

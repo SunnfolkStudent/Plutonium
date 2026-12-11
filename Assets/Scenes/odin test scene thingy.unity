@@ -163,6 +163,38 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 51072517}
   m_CullTransparentMesh: 1
+--- !u!1 &113182546
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 113182547}
+  m_Layer: 0
+  m_Name: ODIN I WILL PERSONALLY EXECUTE YOU WITH MY BARE HANDS- ARTUR
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &113182547
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113182546}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.58121, y: 0.53396994, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 499899799}
+  m_Father: {fileID: 255035380}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &255035378
 GameObject:
   m_ObjectHideFlags: 0
@@ -207,7 +239,8 @@ Transform:
   m_LocalPosition: {x: -3.46715, y: -1.26936, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 113182547}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &255035381
@@ -354,11 +387,50 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: e46a20e6-219a-414c-8c0c-a34c110e0aef
     m_ActionName: 'Player/Right[/Gamepad/dpad/right]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: fce7086d-2e78-4be3-b111-157c4ad46e06
+    m_ActionName: 'UI/Select[/XInputControllerWindows/buttonSouth,/XInputControllerWindows1/buttonSouth]'
+  - m_PersistentCalls:
+      m_Calls: []
+    m_ActionId: 7f8c55d7-f9df-48d8-a9a9-e85aa3b6acbd
+    m_ActionName: 'UI/Start[/XInputControllerWindows/start,/XInputControllerWindows1/start]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: Gamepad
   m_DefaultActionMap: Player
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
+--- !u!1 &499899798
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 499899799}
+  m_Layer: 0
+  m_Name: this is in reference to your naming conventions btw :)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &499899799
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 499899798}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 113182547}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &508936111
 GameObject:
   m_ObjectHideFlags: 0
@@ -985,6 +1057,26 @@ PrefabInstance:
       propertyPath: canvas
       value: 
       objectReference: {fileID: 559147556}
+    - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
+      propertyPath: characterList.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
+      propertyPath: 'characterList.Array.data[0]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 42a66e9ac94a4f744aad5be1e8cec149, type: 2}
+    - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
+      propertyPath: 'characterList.Array.data[1]'
+      value: 
+      objectReference: {fileID: 11400000, guid: 2a3e206513ee1d441910eb30a838de27, type: 2}
+    - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
+      propertyPath: 'characterList.Array.data[2]'
+      value: 
+      objectReference: {fileID: 11400000, guid: fa2dfa4e9a643bd4383dc5fe79158415, type: 2}
+    - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
+      propertyPath: 'characterList.Array.data[3]'
+      value: 
+      objectReference: {fileID: 11400000, guid: f7bb6c7d522e78949aa5851dc910ace4, type: 2}
     - target: {fileID: 3807388990646467867, guid: c2526af9f3880dd77bae3c65632308fd, type: 3}
       propertyPath: 'selectSpawnPoints.Array.data[0]'
       value: 
