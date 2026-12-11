@@ -530,7 +530,7 @@ GameObject:
   - component: {fileID: 1492916484}
   - component: {fileID: 1492916483}
   m_Layer: 0
-  m_Name: Player Input Manager
+  m_Name: Player Spawner
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

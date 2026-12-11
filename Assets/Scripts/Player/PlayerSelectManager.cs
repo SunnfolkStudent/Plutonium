@@ -23,8 +23,7 @@ public class PlayerSelectManager : MonoBehaviour
     private bool _levelLoaded;
 
     public Canvas canvas;
-
-    public string CharacterSelect;
+    
     private string currentScene;
 
     
@@ -60,7 +59,7 @@ public class PlayerSelectManager : MonoBehaviour
             }
         }
 
-        if (SceneManager.GetActiveScene().name != CharacterSelect) return;
+        if (SceneManager.GetActiveScene().name != SceneManager.GetSceneByBuildIndex(0).name) return;
         
         if (PlayerGamepads != null)print("PlayerCount " + PlayerGamepads.Count);
         if (playerCount >= 4) return;
