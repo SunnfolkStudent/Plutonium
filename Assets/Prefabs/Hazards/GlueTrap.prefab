@@ -83,7 +83,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 3
+  m_SortingOrder: 9
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1339261008347286589, guid: 79deade730abb6e4793cfda7cfbfb8d3, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -151,6 +151,7 @@ MonoBehaviour:
   _isThrown: 0
   _stopped: 0
   _isPickedUp: 0
+  playerDamage: {fileID: 0}
 --- !u!61 &3170227584861715762
 BoxCollider2D:
   m_ObjectHideFlags: 0

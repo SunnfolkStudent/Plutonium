@@ -27,14 +27,20 @@ public class CharacterSelectInstantiater : MonoBehaviour
     {
         if (_input.InteractPressed)
         {
+            //check if the selected character is avalible
+                // prefered behavious on unavalible, Greyed out
+            //if avalible switch sprite to selected sprite and set character as unselectable
+            
             if (oneIsAvailable)
             {
                 Instantiate(_spawnerPrefab, new Vector3(onePosition, allY, 0),  Quaternion.identity);
+                Debug.Log($"player 1 prefab: {_spawnerPrefab}");
                 oneIsAvailable = false;
             }
             else if (twoIsAvailable)
             {
                 Instantiate(_spawnerPrefab, new Vector3(twoPosition, allY, 0),  Quaternion.identity);
+                Debug.Log($"player 2 prefab: {_spawnerPrefab}");
                 twoIsAvailable = false;
             }
             else if (threeIsAvailable)

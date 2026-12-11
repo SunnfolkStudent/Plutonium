@@ -98,11 +98,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca9d6b5b8b2129ebeafb75497c0c0203, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerManager
-  playerPrefabs:
+  characterAnimators:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+  characters:
+  - {fileID: 11400000, guid: 42a66e9ac94a4f744aad5be1e8cec149, type: 2}
+  - {fileID: 11400000, guid: 2a3e206513ee1d441910eb30a838de27, type: 2}
+  - {fileID: 11400000, guid: fa2dfa4e9a643bd4383dc5fe79158415, type: 2}
+  - {fileID: 11400000, guid: f7bb6c7d522e78949aa5851dc910ace4, type: 2}
   playerCount: 0
   selectorPrefab: {fileID: 1437972185342650805, guid: a366ce41f4e9c32abbc8a54eca925bb8, type: 3}
   selectSpawnPoints:
