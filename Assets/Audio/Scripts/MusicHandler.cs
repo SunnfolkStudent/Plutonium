@@ -1,7 +1,7 @@
 using UnityEngine;
 using FMODUnity;
 using FMOD.Studio;
-using System;
+using UnityEngine.UIElements;
 
 public class MusicHandler : MonoBehaviour
 {
@@ -18,6 +18,7 @@ public class MusicHandler : MonoBehaviour
     static private EventInstance currentSongInstance = default;
     public SongName songName = SongName.None;
     public bool initializeMusic = false;
+    public SongName[] randomizedTracks = default;
     private EventReference allSongs;
 
 
@@ -29,6 +30,11 @@ public class MusicHandler : MonoBehaviour
         if (initializeMusic)
         {
             PlaySongFMOD(allSongs);
+        }
+
+        if (!(randomizedTracks == default) && randomizedTracks.Length != 0)
+        {
+            assignRandomSong();
         }
 
         PlaySongByName(songName);
@@ -62,5 +68,10 @@ public class MusicHandler : MonoBehaviour
     static public void PlaySFX(EventReference eventReference)
     {
         RuntimeManager.PlayOneShot(eventReference);
+    }
+
+    public void assignRandomSong()
+    {
+        songName = randomizedTracks[Random.Range(0, randomizedTracks.Length)];
     }
 }
