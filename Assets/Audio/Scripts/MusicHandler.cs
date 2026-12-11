@@ -10,7 +10,8 @@ public class MusicHandler : MonoBehaviour
         None,
         Swamp,
         Axolotl,
-        Frog
+        Frog,
+        Menu
     }
 
     static private EventInstance currentSongInstance = default;

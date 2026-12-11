@@ -1776,21 +1776,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   eventSystem: {fileID: 1483699667}
-  menuSFX:
-    Focus:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
-    Confirm:
-      Guid:
-        Data1: 0
-        Data2: 0
-        Data3: 0
-        Data4: 0
-      Path: 
 --- !u!4 &2098165662
 Transform:
   m_ObjectHideFlags: 0
@@ -1818,7 +1803,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: adbb3efa35682c449af341f9ac1279ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicHandler
-  songName: 0
+  songName: 4
   initializeMusic: 1
 --- !u!114 &2098165664
 MonoBehaviour:
