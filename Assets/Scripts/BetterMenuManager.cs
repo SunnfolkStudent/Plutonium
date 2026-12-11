@@ -38,7 +38,7 @@ public class BetterMenuManager : MonoBehaviour
     {
         // Initialize (load) all FMOD banks
         FMODUnity.RuntimeManager.LoadBank("Master", true);
-        // sfx start game
+        // sfx press button
         MusicHandler.PlaySFX(menuSFX.Confirm);
     }
 
