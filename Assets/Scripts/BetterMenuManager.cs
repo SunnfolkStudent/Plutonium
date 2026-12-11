@@ -1,4 +1,5 @@
 using System.Collections;
+using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
@@ -7,7 +8,7 @@ using UnityEngine.UI;
 
 public class BetterMenuManager : MonoBehaviour
 {
-    
+    private InputManager inputManager;
     
     // private float timer = 0f; 
     // public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
@@ -17,9 +18,11 @@ public class BetterMenuManager : MonoBehaviour
     // If the Timer is less than... *the* variable... create a number that counts up every frame 
     // and works the same no matter the framerate VVV 
 
+    private EventReferenceDatabase.Menu menuSFX = EventReferenceDatabase.Instance.menu;
+
     void Update()
     {
-        
+        // if (Gamepad.current.buttonEast.wasPressedThisFrame || )
     }
     
     //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
@@ -33,7 +36,10 @@ public class BetterMenuManager : MonoBehaviour
     
     public void StartGame()
     {
-
+        // Initialize (load) all FMOD banks
+        FMODUnity.RuntimeManager.LoadBank("Master", true);
+        // sfx press button
+        MusicHandler.PlaySFX(menuSFX.Confirm);
     }
 
     public void QuitGame()
@@ -86,4 +92,3 @@ public class BetterMenuManager : MonoBehaviour
 //         timer = 0f;
 //     }   
 // }
-

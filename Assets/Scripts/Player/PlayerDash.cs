@@ -2,6 +2,7 @@ using System;
 using UnityEngine;
 using System.Collections;
 using Unity.VisualScripting;
+using FMODUnity;
 
 public class PlayerDash : MonoBehaviour
 {
@@ -15,7 +16,11 @@ public class PlayerDash : MonoBehaviour
     public bool canMove = true;
     public bool Dashing;
 
+    private StudioEventEmitter emitter;
+
     private PlayerDamage _playerDamage;
+
+    private EventReferenceDatabase.Player playerSFX = EventReferenceDatabase.Instance.player;
 
 
     private void Start()
@@ -23,6 +28,8 @@ public class PlayerDash : MonoBehaviour
         _rigidbody = GetComponent<Rigidbody2D>();
         _inputManager = GetComponent<InputManager>();
         _collider2D = GetComponent<CircleCollider2D>();
+
+        emitter = GetComponent<StudioEventEmitter>();
     }
 
     public void Dash(Vector2 dashDirection, bool isDashing)
@@ -33,8 +40,10 @@ public class PlayerDash : MonoBehaviour
             Dashing = true;
             _collider2D.radius = 0.1f;
             _rigidbody.linearVelocity = Vector2.zero;
-           StartCoroutine(DashCoroutine(dashDirection));
-           canDash = false;
+            StartCoroutine(DashCoroutine(dashDirection));
+            canDash = false;
+            // sfx dash
+            MusicHandler.PlaySFX(playerSFX.Dash);
         }
     }
 
@@ -64,6 +73,8 @@ public class PlayerDash : MonoBehaviour
                 _rigidbody.AddForce(-_inputManager.LookDirection * 12f, ForceMode2D.Impulse);
                 otherRigidbody.linearVelocity = Vector2.zero;
                 otherRigidbody.AddForce(-otherInput.LookDirection * 12f, ForceMode2D.Impulse);
+                // sfx dash parry
+                MusicHandler.PlaySFX(playerSFX.DashParry);
             }
             
             
@@ -74,6 +85,8 @@ public class PlayerDash : MonoBehaviour
                 _playerDamage.isDead = true;
                 Destroy(other.gameObject, 0.1f);
                 Debug.Log(other.name);
+                // sfx dash kill
+                MusicHandler.PlaySFX(playerSFX.Kill);
             }
         }
     }

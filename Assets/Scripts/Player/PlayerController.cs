@@ -2,6 +2,7 @@ using System;
 using Inventory;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using FMODUnity;
 using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
@@ -23,6 +24,7 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
         _pickup = GetComponent<PlayerPickupManager>();
+
         
         Scene currentScene = SceneManager.GetActiveScene();
         if (currentScene.name == "odin test scene thingy")
@@ -36,8 +38,12 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    // playerType corresponds to which character is being used (frog, salamander, toad, or axolotl)
+    public int playerType = 0;
+
     private void Update()
     {
+
         if(_pickup.canDash)
         {
             _dash.Dash(_input.LookDirection, _input.DashPressed); //adding ||_pickup.isDashing breaks it

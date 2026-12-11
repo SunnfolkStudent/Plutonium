@@ -245,6 +245,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7d11430b41dcee199a16a4c4481e2370, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  playerType: 0
 --- !u!114 &2716302606351178035
 MonoBehaviour:
   m_ObjectHideFlags: 0
