@@ -6,6 +6,7 @@ using UnityEngine.InputSystem;
 public class CharacterSelectorController : MonoBehaviour
 {
     private static readonly int SelectIndex = Animator.StringToHash("SelectIndex");
+    private static readonly int Selected = Animator.StringToHash("Selected");
     private Animator _animator;
     public int currentIndex;
     
@@ -30,18 +31,23 @@ public class CharacterSelectorController : MonoBehaviour
         _animator.SetFloat(SelectIndex, currentIndex);
         SetUIInput();
 
+        print("previosDIr" + previousDirection);
+        print("currentDIr" + navigationDirection);
+      
+        
         if ((int)previousDirection == 0 && navigationDirection.x > 0.2f)
         {
             currentIndex = (currentIndex + 1) % playerLength;
         }
         else if ((int)previousDirection == 0 && navigationDirection.x < -0.2f)
         {
-            currentIndex = (currentIndex - 1) % playerLength;
+            currentIndex = (currentIndex - 1 + playerLength) % playerLength;
         }
        
         if (selecting)
         {
             PlayerManager.instance.SetPrefab(selectPrefabs[currentIndex], _playerInput.GetDevice<Gamepad>());
+            _animator.SetBool(Selected, true);
         }
 
         previousDirection = navigationDirection.x;
@@ -51,5 +57,7 @@ public class CharacterSelectorController : MonoBehaviour
     {
         selecting = _playerInput.actions["Select"].WasPressedThisFrame();
         navigationDirection = _playerInput.actions["Navigate"].ReadValue<Vector2>();
+        navigationDirection.y = 0;
+        navigationDirection.x = Mathf.Round(navigationDirection.x);
     }
 }

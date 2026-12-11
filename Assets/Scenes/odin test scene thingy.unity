@@ -415,7 +415,6 @@ GameObject:
   - component: {fileID: 559147556}
   - component: {fileID: 559147555}
   - component: {fileID: 559147554}
-  - component: {fileID: 559147553}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -423,23 +422,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &559147553
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 559147552}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b2648864bf5cff791851e1dfc03a531b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerSelect
-  playersSelectable:
-    m_Keys: []
-    m_Values: []
-  playersImages: []
-  playerAnimators: []
 --- !u!114 &559147554
 MonoBehaviour:
   m_ObjectHideFlags: 0

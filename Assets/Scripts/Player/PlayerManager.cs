@@ -11,6 +11,8 @@ public class PlayerManager : MonoBehaviour
 {
     [SerializeField] public List<Gamepad> PlayerPads = new List<Gamepad>();
     public AnimatorController[] playerPrefabs = {null, null, null, null};
+
+    private List<GameObject> selectors;
     public int playerCount;
 
     public GameObject selectorPrefab;
@@ -41,7 +43,7 @@ public class PlayerManager : MonoBehaviour
             currentScene = SceneManager.GetActiveScene().name;
         }
         
-        if (PlayerPads != null && PlayerPads.Count == Gamepad.all.Count)
+        if (PlayerPads != null && playerCount >= 2 && ( PlayerPads.Count == if2Players()))
         {
             if (PlayerPads[0].startButton.wasPressedThisFrame)
             {
@@ -52,9 +54,22 @@ public class PlayerManager : MonoBehaviour
             }
         }
 
+        int if2Players()
+        {
+            var amount = 0;
+            foreach (var anim in playerPrefabs)
+            {
+                if (anim)
+                {
+                    amount++;
+                }
+            }
+            return amount;
+        }
+
         if (currentScene != CharacterSelect) return;
         
-        if (PlayerPads != null)print(PlayerPads.Count);
+        if (PlayerPads != null)print("PlayerCOunt " + PlayerPads.Count);
         if (playerCount >= 4) return;
         
         
