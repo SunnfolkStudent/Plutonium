@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class FlyExplosion : MonoBehaviour
 {
-    private float _explosionRange;
     private Collider2D _collider;
     
     //when explosion, if player.distance < _explosionrange
@@ -23,7 +22,6 @@ public class FlyExplosion : MonoBehaviour
     private void Explosion()
     {
         //if player.distance < _explosionRange (player dies)
-        _explosionRange = 1f;
         _collider.enabled = true;
 
     }
