@@ -20,7 +20,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
 
     // private float _xAxis;
     // private float _yAxis;
-    // private float _rotateSpeed = 200f;
+     private float _rotationSpeed = 720f;
 
     private Vector2 _direction;
 
@@ -42,9 +42,16 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     {
         if (isThrown) return;
         _rigidbody.linearVelocity = moveDirection * _moveSpeed;
-        _direction = moveDirection - (Vector2)transform.position;
-        float angle = Mathf.Atan2(_direction.y, _direction.x) * Mathf.Rad2Deg;
-        transform.rotation = Quaternion.AngleAxis(angle, Vector3.forward);
+
+
+        if (moveDirection.sqrMagnitude > 0.1f)
+        {
+            float targetAngle = Mathf.Atan2(moveDirection.x, moveDirection.y) * Mathf.Rad2Deg;
+            
+            Quaternion targetRotation = Quaternion.Euler(0, 0, -targetAngle);
+            
+            transform.rotation = Quaternion.RotateTowards(transform.rotation, targetRotation, _rotationSpeed * Time.deltaTime);
+        }
         
         
         
