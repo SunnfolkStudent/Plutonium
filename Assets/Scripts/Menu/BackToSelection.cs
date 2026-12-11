@@ -16,12 +16,13 @@ public class BackToSelection : MonoBehaviour
         }
 
         Instance = this;
+        DontDestroyOnLoad(this);
     }
     private void Update()
     {
         if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            Debug.Log("Charac3");
+            Destroy(GameObject.Find("CharacterSelectManager"));
             SceneManager.LoadScene(0);
         }
     }
