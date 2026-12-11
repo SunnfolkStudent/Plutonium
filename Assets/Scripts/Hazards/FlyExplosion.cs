@@ -1,11 +1,17 @@
+using Inventory;
 using UnityEngine;
 
 public class FlyExplosion : MonoBehaviour
 {
     private Collider2D _collider;
+    private ItemPickup _itemPickup;
+    private Animator _animator;
     
-    //when explosion, if player.distance < _explosionrange
-    //player dies
+    private void Awake()
+    {
+        _itemPickup = GetComponent<ItemPickup>();
+        _animator = GetComponent<Animator>();
+    }
     private void Start()
     {
         Collider2D[] colliders = GetComponents<Collider2D>();
@@ -18,10 +24,19 @@ public class FlyExplosion : MonoBehaviour
             }
         }
     }
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.layer != LayerMask.NameToLayer("Hazard"))
+        {
+            if(_itemPickup._stopped || _itemPickup._isThrown)
+            {
+                _animator.SetTrigger("boom");
+            }
+        }
+    }
 
     private void Explosion()
     {
-        //if player.distance < _explosionRange (player dies)
         _collider.enabled = true;
 
     }

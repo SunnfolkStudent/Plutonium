@@ -32,10 +32,8 @@ public class HapticsManager : MonoBehaviour
         {
             Gamepad gamepad = Gamepad.current;
             Gamepad.current.SetMotorSpeeds(0.25f, 0.75f);
-            Debug.Log("vrrrrrrr");
             yield return new WaitForSecondsRealtime(hapticsTime);
             Gamepad.current.SetMotorSpeeds(0f, 0f);
-            Debug.Log("stoooooop");
         }
     }
 }

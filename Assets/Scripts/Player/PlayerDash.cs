@@ -9,7 +9,7 @@ public class PlayerDash : MonoBehaviour
     public float dashSpeed = 15f;
     private Rigidbody2D _rigidbody;
     private InputManager _inputManager;
-    private CircleCollider2D _collider2D;
+    private Collider2D _collider2D;
     public float dashDuration = 0.3f;
     private float _dashDelay = 1f;
     private bool canDash = true;
@@ -38,7 +38,7 @@ public class PlayerDash : MonoBehaviour
         {
             canMove = false;
             Dashing = true;
-            _collider2D.radius = 0.1f;
+            //_collider2D.radius = 0.1f;
             _rigidbody.linearVelocity = Vector2.zero;
             StartCoroutine(DashCoroutine(dashDirection));
             canDash = false;
@@ -55,7 +55,7 @@ public class PlayerDash : MonoBehaviour
         _rigidbody.linearVelocity = Vector2.zero;
         canMove = true;
         Dashing = false;
-        _collider2D.radius = 0.5291827f;
+        //_collider2D.radius = 0.5291827f;
         yield return new WaitForSeconds(_dashDelay);
         canDash = true;
     }

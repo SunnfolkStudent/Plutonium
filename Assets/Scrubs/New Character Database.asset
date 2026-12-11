@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: New Character Database
   m_EditorClassIdentifier: Assembly-CSharp::CharacterDatabase
   character:
-  - characterName: 'Salamander '
+  - characterName: 'Sally '
     characterSprite1: {fileID: 0}
     characterSprite2: {fileID: 0}
     characterSprite3: {fileID: 0}
@@ -21,7 +21,7 @@ MonoBehaviour:
     characterSprite5: {fileID: 0}
     characterSprite6: {fileID: 0}
     singularShowcase: {fileID: 2511472874445094332, guid: c647333c004282c4380efbe260119127, type: 3}
-  - characterName: 'Toad '
+  - characterName: 'Chef Crapoud '
     characterSprite1: {fileID: -3825863588969617541, guid: c0dc671075157c44491b7f513b5bcf38, type: 3}
     characterSprite2: {fileID: 0}
     characterSprite3: {fileID: 0}
@@ -29,7 +29,7 @@ MonoBehaviour:
     characterSprite5: {fileID: 0}
     characterSprite6: {fileID: 0}
     singularShowcase: {fileID: 0}
-  - characterName: 'Axolotl '
+  - characterName: 'Axolana '
     characterSprite1: {fileID: 0}
     characterSprite2: {fileID: 0}
     characterSprite3: {fileID: 0}
@@ -37,7 +37,7 @@ MonoBehaviour:
     characterSprite5: {fileID: 0}
     characterSprite6: {fileID: 0}
     singularShowcase: {fileID: 8138492945026829254, guid: 34830c4483fe7bd43b271fa2d0b40128, type: 3}
-  - characterName: 'Frog '
+  - characterName: 'Lulu '
     characterSprite1: {fileID: 0}
     characterSprite2: {fileID: -5334685488386965892, guid: 3ab3579f6301ce345ac5cd5b66199a7a, type: 3}
     characterSprite3: {fileID: 3041468195160010957, guid: 346f735bf5fddea469af4cac5ee3bedb, type: 3}
