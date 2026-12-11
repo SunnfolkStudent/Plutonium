@@ -22,6 +22,8 @@ public class TransitionManager : MonoBehaviour
     {
         if (Keyboard.current.spaceKey.wasPressedThisFrame)
         {
+            animator.Play("Fade In"); 
+            
             StartCoroutine(Transition()); 
             
             Debug.Log("SpaceKeyPressed"); 
@@ -31,8 +33,6 @@ public class TransitionManager : MonoBehaviour
     private IEnumerator Transition() 
     {
         yield return new WaitForSeconds(0.5f); 
-        
-        animator.Play("Fade In"); 
         
         SceneManager.LoadScene("Main Menu"); 
     }
