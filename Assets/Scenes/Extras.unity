@@ -1263,7 +1263,6 @@ MonoBehaviour:
   artworkSprite4: {fileID: 1392683737}
   artworkSprite5: {fileID: 780323362}
   artworkSprite6: {fileID: 1330996214}
-  singularSprite: {fileID: 857998959}
 --- !u!4 &553914085
 Transform:
   m_ObjectHideFlags: 0
@@ -3048,7 +3047,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Ha Harmony '
+  m_text: Marie
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
   m_sharedMaterial: {fileID: 2013898836587903217, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
