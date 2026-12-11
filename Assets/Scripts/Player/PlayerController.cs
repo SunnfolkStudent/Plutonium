@@ -25,7 +25,7 @@ public class PlayerController : MonoBehaviour
         _pickup = GetComponent<PlayerPickupManager>();
         
         Scene currentScene = SceneManager.GetActiveScene();
-        if (currentScene.name == "odin test scene thingy") //bro
+        if (currentScene.name == SceneManager.GetSceneByBuildIndex(0).name) //bro
         {
             _dash.enabled = false;
             _pickup.enabled = false;
