@@ -8,32 +8,43 @@ public class TransitionManager : MonoBehaviour
 { 
     private Animator animator;
 
+    public static TransitionManager Instance;
+    private bool _levelLoaded;
+
     private void Awake()
     {
-        animator = GetComponent<Animator>(); 
+        animator = GetComponent<Animator>();
+
+        if (Instance != null && Instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        Instance = this;
     }
 
     void Start()
     {
         animator.Play("Fade Out");
+        _levelLoaded = false;
     }
-    
-    void Update()
+
+    public void FadeIn()
     {
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
-        {
-            animator.Play("Fade In"); 
-            
-            StartCoroutine(Transition()); 
-            
-            Debug.Log("SpaceKeyPressed"); 
-        }
+        StartCoroutine(Transition());
     }
 
     private IEnumerator Transition() 
     {
-        yield return new WaitForSeconds(0.5f); 
+        animator.Play("Fade In"); 
+        yield return new WaitForSeconds(1.8f); 
         
-        SceneManager.LoadScene("Main Menu"); 
+        if(!_levelLoaded)
+        {
+            _levelLoaded = true;
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        }
+        //if loaded stop
     }
 }
