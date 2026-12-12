@@ -35,6 +35,16 @@ public class TransitionManager : MonoBehaviour
         StartCoroutine(Transition());
     }
 
+    // I cant test scene transitions without access to at least 2 controllers lol
+    // void Update()
+    // {
+    //     if (Keyboard.current.spaceKey.wasPressedThisFrame)
+    //     {
+    //         Debug.Log("transition test that doesn't work");
+    //         Transition();
+    //     }
+    // }
+
     private IEnumerator Transition() 
     {
         animator.Play("Fade In"); 
