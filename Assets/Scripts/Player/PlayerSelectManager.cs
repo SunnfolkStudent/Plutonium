@@ -36,20 +36,17 @@ public class PlayerSelectManager : MonoBehaviour
         else
         { Destroy(this.gameObject); }
     }
-
+    
     private void Update()
     {
-        
         //game start script
         //check if selected characters count matches active players
         if (PlayerGamepads != null && playerCount >= 2 && ( PlayerGamepads.Count == SelectedCharacterCount()))
         {
             if (PlayerGamepads[0].startButton.wasPressedThisFrame)
             {
-                //gets playerinput manager in its own script and destroys it
-                //guessing so that player 0 gets its inputs enabled?
-                TryGetComponent(out PlayerSpawner playerInputManager);
-                Destroy(playerInputManager);
+                TryGetComponent(out PlayerSpawner playerSpawner);
+                Destroy(playerSpawner);
                 
                 if(!_levelLoaded)
                 {
@@ -66,6 +63,10 @@ public class PlayerSelectManager : MonoBehaviour
         
         
         //spawns the player selector object and binds it to the players controller
+        /*TODO: fix the controller join order bug, idk what the exact problem is but the errors starts in the
+        script below, its probably because of the fact that its just the names of the controller inclusivly,
+        gtg ask artur for elaboration
+        */
         foreach (var gamepad in Gamepad.all)
         {
             if (PlayerGamepads.Contains(gamepad)) return;
@@ -75,10 +76,13 @@ public class PlayerSelectManager : MonoBehaviour
             clone.transform.SetParent(canvas.transform);
             clone.transform.localScale = new Vector3(0.3f, 0.3f, 1);
             clone.gameObject.transform.position = selectSpawnPoints[playerCount].position;
+            clone.gameObject.name = gamepad.name;
             
             playerCount++;
             PlayerGamepads.Add(gamepad);
         }
+        
+        
 
         
     }
