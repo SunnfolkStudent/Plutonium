@@ -60,15 +60,3 @@ public class EventReferenceDatabase : MonoBehaviour
         Instance = this;
     }
 }
-
-// public class EventReferenceDatabase : MonoBehaviour
-// {
-//     public class Player
-//     {
-//         static public EventReference Dash;
-//         static public EventReference DashParry;
-//         static public EventReference Throw;
-//         static public EventReference Kill;
-        
-//     }
-// }
