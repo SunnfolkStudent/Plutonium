@@ -43,6 +43,16 @@ public class BetterMenuManager : MonoBehaviour
         FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_confirm"));
     }
 
+    public void MainMenu()
+    {
+        //back to main menu (while still in game)
+        SceneManager.LoadScene(0);
+        Destroy(GameObject.FindGameObjectWithTag("CharacterCanvas"));
+        
+        // sfx press button
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_focus"));
+    }
+
     public void QuitGame()
     {
         Application.Quit();
