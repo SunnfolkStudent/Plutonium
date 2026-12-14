@@ -781,7 +781,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76c392e42b5098c458856cdf6ecaaaa1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.EventSystems.EventSystem
-  m_FirstSelected: {fileID: 1830286695}
+  m_FirstSelected: {fileID: 0}
   m_sendNavigationEvents: 1
   m_DragThreshold: 10
 --- !u!4 &1268916800
@@ -1007,11 +1007,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1509529799}
   m_CullTransparentMesh: 1
---- !u!1 &1830286695 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 7169443254876297517, guid: 01201b6097df0c84c86f184283433792, type: 3}
-  m_PrefabInstance: {fileID: 5458454839134294507}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1212920685679645147
 PrefabInstance:
   m_ObjectHideFlags: 0

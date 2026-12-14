@@ -57,10 +57,10 @@ public class PlayerSelectManager : MonoBehaviour
 
         if (SceneManager.GetActiveScene().name != SceneManager.GetSceneByBuildIndex(1).name) return;
       
-        if (PlayerGamepads != null) print("PlayerCount " + PlayerGamepads.Count);
+        // if (PlayerGamepads != null) print("PlayerCount " + PlayerGamepads.Count);
         if (playerCount >= 4) return;
         
-        print("pads:"+ PlayerGamepads.Count);
+        // print("pads:"+ PlayerGamepads.Count);
         
         foreach (var gamepad in Gamepad.all)
         {
