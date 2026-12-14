@@ -3,6 +3,7 @@ using FMODUnity;
 using FMOD.Studio;
 using UnityEngine.UIElements;
 using System;
+using System.Security.Cryptography;
 
 public class MusicHandler : MonoBehaviour
 {
