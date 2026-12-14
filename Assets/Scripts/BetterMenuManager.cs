@@ -8,7 +8,10 @@ using UnityEngine.UI;
 
 public class BetterMenuManager : MonoBehaviour
 {
-    private Animator animator; 
+    private Animator animator;
+
+    public GameObject brokenSettingsButton;
+    public GameObject frownyFace; 
 
     public EventSystem eventSystem; 
 
@@ -51,13 +54,19 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator SettingsPressed()
     {
-        animator.Play("Fade In"); 
+        Instantiate(frownyFace, new Vector3(2.0f, 0, 0), Quaternion.identity);  
         
-        yield return new WaitForSeconds(1.8f); 
+        // SETTINGS CURRENTLY UNDER CONSTRUCTION 
         
-        Debug.Log("Seconds Waited (Settings)");
+        // animator.Play("Fade In"); 
+        //
+        // yield return new WaitForSeconds(1.8f); 
+        //
+        // Debug.Log("Seconds Waited (Settings)");
+        //
+        // SceneManager.LoadScene("Settings"); 
         
-        SceneManager.LoadScene("Settings"); 
+        yield break; 
     }
 
     private IEnumerator ExtrasPressed()

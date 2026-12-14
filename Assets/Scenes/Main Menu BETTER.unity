@@ -1947,6 +1947,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ea7f0e1dc1c9a634ab08f6a7c555365f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  brokenSettingsButton: {fileID: 1179185316}
+  frownyFace: {fileID: 7447117854593720350, guid: 03aaf031b431362468c614bfd12524d3, type: 3}
   eventSystem: {fileID: 1483699667}
 --- !u!4 &2098165662
 Transform:
