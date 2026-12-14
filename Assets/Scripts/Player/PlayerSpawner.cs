@@ -35,9 +35,7 @@ public class PlayerSpawner : MonoBehaviour
                 var player = playerInputs[playerPads[i]].gameObject;
                 player.TryGetComponent(out Animator anim);
                 
-                //rwarTODO: SET PLAYER POSITION
-                
-                anim = PlayerSelectManager.instance.selectedCharacters[i].characterAnimator;
+                anim.runtimeAnimatorController = PlayerSelectManager.instance.selectedCharacters[i].characterAnimator;
                 
                 playerInputs[playerPads[i]].transform.position = selectSpawns[selectSpawnsNumber];
                 selectSpawnsNumber++;

@@ -20,10 +20,10 @@ public class BackToSelection : MonoBehaviour
     }
     private void Update()
     {
-        Debug.Log("Working");
+        //Debug.Log("Working");
         if (Keyboard.current.yKey.wasPressedThisFrame)
         {
-            Debug.Log("WORRRK");
+            //Debug.Log("WORRRK");
             Destroy(GameObject.Find("CharacterSelectManager"));
             SceneManager.LoadScene(0);
         }
