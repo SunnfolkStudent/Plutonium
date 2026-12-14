@@ -68,7 +68,7 @@ public class TransitionManager : MonoBehaviour
         }
 
         // In case a player clicks off the buttons, set the default button to Start. (This is for controller support) 
-        if (EventSystem.current.currentSelectedGameObject == null)
+        if (EventSystem.current.currentSelectedGameObject == null && SceneManager.GetActiveScene().name == "Main Menu BETTER")
         {
             EventSystem.current.SetSelectedGameObject(StartButton); 
         }
