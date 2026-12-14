@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -7,21 +8,15 @@ using UnityEngine.UI;
 
 public class BetterMenuManager : MonoBehaviour
 {
-    
-    
-    // private float timer = 0f; 
-    // public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
+    private Animator animator; 
 
-    public EventSystem eventSystem;
+    public EventSystem eventSystem; 
 
-    // If the Timer is less than... *the* variable... create a number that counts up every frame 
-    // and works the same no matter the framerate VVV 
-
-    void Update()
+    private void Start()
     {
-        
+        animator = GetComponent<Animator>(); 
     }
-    
+
     //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
     //     // {
     //     //     
@@ -56,6 +51,8 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator SettingsPressed()
     {
+        animator.Play("Fade In"); 
+        
         yield return new WaitForSeconds(1.8f); 
         
         Debug.Log("Seconds Waited (Settings)");
@@ -65,7 +62,9 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator ExtrasPressed()
     {
-        yield return new WaitForSeconds(1.8f); 
+        animator.Play("Fade In"); 
+        
+        yield return new WaitForSeconds(0.8f); 
         
         Debug.Log("Seconds Waited (Extras)"); 
         
@@ -74,6 +73,8 @@ public class BetterMenuManager : MonoBehaviour
     
     private IEnumerator StartPressed() 
     { 
+        animator.Play("Fade In"); 
+        
         yield return new WaitForSeconds(1.8f); 
         
         Debug.Log("Seconds Waited (Extras)"); 
@@ -82,6 +83,9 @@ public class BetterMenuManager : MonoBehaviour
     } 
 } 
 
+// private float timer = 0f; 
+// public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
+// 
 // {
 //     if (timer < secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster)
 //     {
