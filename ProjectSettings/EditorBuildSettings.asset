@@ -42,6 +42,126 @@ EditorBuildSettings:
     path: Assets/Scenes/Stord Levels/Level 10.unity
     guid: da24a6ba156af3f4a86332da9db0aa4e
   - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 11.unity
+    guid: 88ddb63405cf449459176bfe198090c1
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 12.unity
+    guid: 03f2259f06ea8f34b8693c6a4b2fa4b5
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 13.unity
+    guid: 54f208bb0a4e4604d89904a91363832a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 14.unity
+    guid: 3cfff82433f0b764389b193a7e761676
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 15.unity
+    guid: c0e83a3ee02ded340b510084e73d2776
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 16.unity
+    guid: 0898c6a7861381647a5387ed80ae0428
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 17.unity
+    guid: 0d15a1cbbe1abbc4aa5cdcc66b37fd47
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 18.unity
+    guid: 3d23a6de631c76e4fb4e50844ecc9941
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 19.unity
+    guid: 6f98785ce1f78bb419bfd2e25694d669
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 20.unity
+    guid: 7ac49022598571145bd66b60a6ca389a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 21.unity
+    guid: bcfc16d2c429a234484bea5e61c87b37
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 22.unity
+    guid: 2616ab85d9c148247909d32e9c3fcae6
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 23.unity
+    guid: 31e402e467a74954cade4d478ae4767d
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 24.unity
+    guid: bd8aad175ac1e8c46b46f1f7b54f965e
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 25.unity
+    guid: b54eadec28d021b439eb277feaf1c4f0
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 26.unity
+    guid: 0865f049aa28eec4dab672eed307513a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 27.unity
+    guid: cd2a93001b666154182d3610420e6a46
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 28.unity
+    guid: c859aa01ecb1d5042940fc6641a4f03a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 29.unity
+    guid: 22ea15049049f114b860fb309fb0a022
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 30.unity
+    guid: 072df17aa9d60a44fa4baf79e38dc2ab
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 31.unity
+    guid: 6834a7d34adc05647a6478d2586390ef
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 32.unity
+    guid: b317f22be222795449d427174262dd34
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 33.unity
+    guid: 92d4e5d9fa274914d9f1e3c7c2d6eda8
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 34.unity
+    guid: 3cf1df664f817e245bdae1886e65486f
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 35.unity
+    guid: fe820a43f4cf82846a5aa4f2a6712ac2
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 36.unity
+    guid: a2dbe1e671e47d14c9f6ba1ebb1cabcb
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 37.unity
+    guid: 835a9703f0f97cf4ab40ea63a64ab136
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 38.unity
+    guid: abc52da8b55a5e0429ad0e13e005624b
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 39.unity
+    guid: a0b1305a4d2239d4e9c312cd4b7d6970
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 40.unity
+    guid: 3b0f3781849699f4989ee81255695b8a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 41.unity
+    guid: 18d0f10bddb030e4ea8b0d01b54d436e
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 42.unity
+    guid: e23e42409a84a7f4488ae148ab72e5db
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 43.unity
+    guid: f97980655bc7eb549b86d08d69861174
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 44.unity
+    guid: f2d96cfeff960eb4d97d64e4b8f20e84
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 45.unity
+    guid: 56dd38a5f1db3754baab8d716eb6b0d8
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 46.unity
+    guid: b153eb97dbf6dc34b8cd9d4c1459f4d2
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 47.unity
+    guid: 266c55f7bb08470438c4b1fec0433cc4
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 48.unity
+    guid: 92d3fb45412ce734599821e24fbcf44a
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 49.unity
+    guid: 56f2c100877e48d41b808d09db5f3430
+  - enabled: 1
+    path: Assets/Scenes/Stord Levels/Level 50.unity
+    guid: ebcf9078eed565f4ca08b35ad908dc5a
+  - enabled: 1
     path: Assets/Scenes/Stord Levels/Extras.unity
     guid: 51c76b63671177c429d794682c3711c0
   m_configObjects:
