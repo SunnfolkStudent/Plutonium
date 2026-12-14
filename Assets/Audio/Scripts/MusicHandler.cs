@@ -19,11 +19,19 @@ public class MusicHandler : MonoBehaviour
 
     static public String[] menuLayers =
     {
-        "menu_frog",
-        "menu_toad",
         "menu_axolotl",
+        "menu_toad",
+        "menu_frog",
         "menu_salamander",
         "menu_perc",
+    };
+
+    static public String[] selectJingles =
+    {
+        "event:/sfx/character/character_selected/axolotl_selected",
+        "event:/sfx/character/character_selected/toad_selected",
+        "event:/sfx/character/character_selected/frog_selected",
+        "event:/sfx/character/character_selected/sally_selected",
     };
 
     static private EventInstance currentSongInstance = default;

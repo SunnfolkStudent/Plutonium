@@ -47,11 +47,11 @@ public class CharacterManager : MonoBehaviour
             BackOption(); 
         }
 
-        if (Gamepad.current.leftStick.right.wasPressedThisFrame)
+        if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.right.wasPressedThisFrame)
         {
             NextCharacter(); 
         }
-        else if (Gamepad.current.leftStick.left.wasPressedThisFrame)
+        else if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.left.wasPressedThisFrame)
         {
             BackOption(); 
         }

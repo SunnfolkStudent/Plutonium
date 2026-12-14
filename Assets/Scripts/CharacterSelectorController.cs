@@ -83,6 +83,8 @@ public class characterListelectorController : MonoBehaviour
                 
                 // update dynamic menu music: activate the selected character's layer
                 MusicHandler.SetMenuBGMLayer(currentIndex, 1f);
+                // play the selected character's jingle
+                MusicHandler.PlaySFXFromPath(MusicHandler.selectJingles[currentIndex]);
             }
         }
         
