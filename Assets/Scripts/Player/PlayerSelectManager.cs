@@ -17,15 +17,14 @@ public class PlayerSelectManager : MonoBehaviour
 
     public static PlayerSelectManager instance;
     private bool _levelLoaded;
-
+    
     public Canvas canvas;
     
     private string currentScene;
 
     
     private void Start()
-    {
-        DontDestroyOnLoad(this.gameObject);
+    { DontDestroyOnLoad(this.gameObject);
         
         if (instance == null)
         { instance = this; }

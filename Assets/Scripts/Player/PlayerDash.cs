@@ -22,7 +22,7 @@ public class PlayerDash : MonoBehaviour
     {
         _rigidbody = GetComponent<Rigidbody2D>();
         _inputManager = GetComponent<InputManager>();
-        _collider2D = GetComponent<CircleCollider2D>();
+        _collider2D = GetComponent<Collider2D>();
     }
 
     public void Dash(Vector2 dashDirection, bool isDashing)
@@ -69,7 +69,7 @@ public class PlayerDash : MonoBehaviour
             
             else if (other.gameObject.CompareTag("Player") && Dashing)
             {
-                other.GetComponent<CircleCollider2D>().enabled = false;
+                other.GetComponent<Collider2D>().enabled = false;
                 _playerDamage = other.GetComponent<PlayerDamage>();
                 _playerDamage.isDead = true;
                 Destroy(other.gameObject, 0.1f);

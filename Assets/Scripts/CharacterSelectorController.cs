@@ -15,6 +15,7 @@ public class characterListelectorController : MonoBehaviour
     private Image _image;
     
     [SerializeField] private bool _selectTriggered;
+    [SerializeField] private bool _deselectTriggered;
     [SerializeField] private bool _characterListelected;
     private Vector2 _navigationDirection;
     private float _previousDirection;
@@ -30,6 +31,19 @@ public class characterListelectorController : MonoBehaviour
         _image = GetComponent<Image>();
         _selectManager = PlayerSelectManager.instance;
         UpdatecharacterListelection();
+    }
+
+    private void LateUpdate()
+    {
+        UpdateUIInput();
+        if (_deselectTriggered)
+        {
+            print("lvl 1");
+            _selectTriggered = false;
+            _image.sprite = _selectManager.characterList[currentIndex].selectionHighlightSprite;
+            _selectManager.characterList[currentIndex].selected = false;
+            _characterListelected = false;
+        }
     }
 
     private void Update()
@@ -66,6 +80,7 @@ public class characterListelectorController : MonoBehaviour
                 
             }
         }
+        
 
         _previousDirection = _navigationDirection.x;
     }
@@ -73,6 +88,7 @@ public class characterListelectorController : MonoBehaviour
     private void UpdateUIInput()
     {
         _selectTriggered = _playerInput.actions["Select"].WasPressedThisFrame();
+        _deselectTriggered =  _playerInput.actions["Deselect"].WasPressedThisFrame();
         _navigationDirection = _playerInput.actions["Navigate"].ReadValue<Vector2>();
         _navigationDirection.y = 0;
         _navigationDirection.x = Mathf.Round(_navigationDirection.x);
@@ -85,5 +101,14 @@ public class characterListelectorController : MonoBehaviour
     {
         _image.sprite = _selectManager.characterList[currentIndex].selectionHighlightSprite;
         _image.color = _selectManager.characterList[currentIndex].selected ? Color.gray3 : Color.white;
+    }
+
+    public void Deselected()
+    {
+        print("lvl 1");
+        _selectTriggered = false;
+        _image.sprite = _selectManager.characterList[currentIndex].selectionHighlightSprite;
+        _selectManager.characterList[currentIndex].selected = false; 
+        _characterListelected = false;
     }
 }
