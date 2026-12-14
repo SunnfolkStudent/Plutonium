@@ -75,6 +75,7 @@ GameObject:
   - component: {fileID: 8066531746415802883}
   - component: {fileID: 5669137565559289371}
   - component: {fileID: 1768250353782218532}
+  - component: {fileID: 6770138558710218897}
   m_Layer: 7
   m_Name: Arrow dispenser
   m_TagString: Untagged
@@ -439,6 +440,29 @@ PolygonCollider2D:
       - {x: -1.3249999, y: -5.08}
       - {x: -1.3149999, y: -5.0699997}
   m_UseDelaunayMesh: 1
+--- !u!114 &6770138558710218897
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4055798006663338183}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29a074d529cf945029ef7cf40540c9df, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.Splines::UnityEngine.Splines.SplineAnimate
+  m_Target: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_LoopMode: 1
+  m_Method: 1
+  m_Duration: 1
+  m_MaxSpeed: 1
+  m_EasingMode: 0
+  m_AlignmentMode: 0
+  m_ObjectForwardAxis: 2
+  m_ObjectUpAxis: 1
+  m_StartOffset: 0
 --- !u!1 &5745911919901603510
 GameObject:
   m_ObjectHideFlags: 0
