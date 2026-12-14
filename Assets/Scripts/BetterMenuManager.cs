@@ -33,7 +33,7 @@ public class BetterMenuManager : MonoBehaviour
     
     public void StartGame()
     {
-
+        StartCoroutine(StartPressed()); 
     }
 
     public void QuitGame()
@@ -44,9 +44,7 @@ public class BetterMenuManager : MonoBehaviour
     }
 
     public void Settings()
-    {
-        Debug.Log("Settings Pressed"); 
-        
+    { 
         // Starts the Enumerator code / 'SettingsPressed' function- 
         StartCoroutine(SettingsPressed()); 
     }
@@ -58,7 +56,7 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator SettingsPressed()
     {
-        yield return new WaitForSeconds(1f); 
+        yield return new WaitForSeconds(1.8f); 
         
         Debug.Log("Seconds Waited (Settings)");
         
@@ -67,13 +65,22 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator ExtrasPressed()
     {
-        yield return new WaitForSeconds(1f); 
+        yield return new WaitForSeconds(1.8f); 
         
         Debug.Log("Seconds Waited (Extras)"); 
         
         SceneManager.LoadScene("Extras"); 
     }
-}
+    
+    private IEnumerator StartPressed() 
+    { 
+        yield return new WaitForSeconds(1.8f); 
+        
+        Debug.Log("Seconds Waited (Extras)"); 
+        
+        SceneManager.LoadScene("Character Selection"); 
+    } 
+} 
 
 // {
 //     if (timer < secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster)
