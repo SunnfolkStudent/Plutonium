@@ -1980,6 +1980,7 @@ GameObject:
   - component: {fileID: 2098165661}
   - component: {fileID: 2098165663}
   - component: {fileID: 2098165664}
+  - component: {fileID: 2098165665}
   m_Layer: 0
   m_Name: BETTER MENU MANAGER
   m_TagString: Untagged
@@ -2098,6 +2099,21 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
+--- !u!114 &2098165665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2098165660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adbb3efa35682c449af341f9ac1279ec, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicHandler
+  songName: 4
+  initializeMusic: 1
+  randomizedTracks: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

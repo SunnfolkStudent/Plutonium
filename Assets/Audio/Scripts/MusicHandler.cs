@@ -13,8 +13,17 @@ public class MusicHandler : MonoBehaviour
         Axolotl,
         Frog,
         Menu,
-        Toad
+        Toad,
+        Salamander,
     }
+
+    static public String[] menuLayers =
+    {
+        "menu_frog",
+        "menu_toad",
+        "menu_axolotl",
+        "menu_salamander",
+    };
 
     static private EventInstance currentSongInstance = default;
     public SongName songName = SongName.None;
@@ -47,6 +56,12 @@ public class MusicHandler : MonoBehaviour
         {
             currentSongInstance.setParameterByName("song", (float)songName);
         }
+    }
+
+    static public void SetMenuBGMLayer(int i, float value)
+    {
+        String parameterName = menuLayers[i];
+        currentSongInstance.setParameterByName(parameterName, value);
     }
 
     // Starts playing a song which will persist until it is stopped,

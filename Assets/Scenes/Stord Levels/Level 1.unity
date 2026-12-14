@@ -268,7 +268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: randomizedTracks.Array.size
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: 'randomizedTracks.Array.data[0]'
@@ -285,6 +285,10 @@ PrefabInstance:
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: 'randomizedTracks.Array.data[3]'
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
+      propertyPath: 'randomizedTracks.Array.data[4]'
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 6671958815066366015, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: m_LocalPosition.x
@@ -513,6 +517,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b53d148fc633ec49bfd78ef454fd77a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  eventSystem: {fileID: 0}
+  StartButton: {fileID: 0}
+  QuitButton: {fileID: 0}
+  ExtrasButton: {fileID: 0}
+  Settings: {fileID: 0}
+  currentScene: 
 --- !u!4 &1074687754
 Transform:
   m_ObjectHideFlags: 0
@@ -588,6 +598,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 436e968a4d81ef243b4dc1b04ff4f7c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinSystem
+  _scoreText: {fileID: 0}
 --- !u!4 &1299996754
 Transform:
   m_ObjectHideFlags: 0
