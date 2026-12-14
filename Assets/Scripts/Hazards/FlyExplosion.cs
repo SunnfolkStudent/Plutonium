@@ -31,6 +31,9 @@ public class FlyExplosion : MonoBehaviour
             if(_itemPickup._stopped || _itemPickup._isThrown)
             {
                 _animator.SetTrigger("boom");
+
+                // sfx fly explosion
+                MusicHandler.PlaySFXFromPath("event:/sfx/hazards/fire_fly");
             }
         }
     }

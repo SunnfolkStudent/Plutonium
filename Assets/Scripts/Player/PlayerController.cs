@@ -94,6 +94,8 @@ public class PlayerController : MonoBehaviour
             _dash.dashDuration *= 0.5f;
             _slowed = true;
 
+            // play sfx bubble enter
+            MusicHandler.PlaySFXFromPath("event:/sfx/hazards/bubble_enter");
         }
 
         if (other.gameObject.CompareTag("Hazard/StunHazard") && !_slowed)
@@ -119,6 +121,9 @@ public class PlayerController : MonoBehaviour
             _dash.dashSpeed /= 0.5f;
             _dash.dashDuration /= 0.5f;
             _slowed = false;
+
+            // play sfx bubble enter
+            MusicHandler.PlaySFXFromPath("event:/sfx/hazards/bubble_exit");
         }
     }
 
