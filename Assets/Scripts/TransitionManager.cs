@@ -65,6 +65,7 @@ public class TransitionManager : MonoBehaviour
         // PLEASE check if there's a gamepad connected before trying to access it... i got 999+ errors ._.
         if (Gamepad.all.Count > 0 && Gamepad.current.buttonEast.wasPressedThisFrame && SceneManager.GetActiveScene().name == "Extras") 
         {
+            Destroy(GameObject.FindGameObjectWithTag("CharacterCanvas"));
             StartCoroutine(Transition()); 
         }
 

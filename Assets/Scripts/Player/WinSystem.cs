@@ -40,7 +40,7 @@ public class WinSystem : MonoBehaviour
         
         Debug.Log(_won);
         
-        if (activePlayers.Length == 1)
+        if (activePlayers.Length <= 1)
         {
             _won = true;
             Debug.Log("You win");
