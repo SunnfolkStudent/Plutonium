@@ -34,7 +34,7 @@ public class PlayerSpawner : MonoBehaviour
                 
                 //rwarTODO: SET PLAYER POSITION
                 
-                anim.runtimeAnimatorController = PlayerSelectManager.instance.selectedCharacters[i].characterAnimator;
+                anim = PlayerSelectManager.instance.selectedCharacters[i].characterAnimator;
                 
                 playerInputs[playerPads[i]].transform.position = selectSpawns[selectSpawnsNumber];
                 selectSpawnsNumber++;

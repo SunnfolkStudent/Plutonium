@@ -382,9 +382,6 @@ RectTransform:
   - {fileID: 1076488122}
   - {fileID: 681189389}
   - {fileID: 620196290}
-  - {fileID: 1922810290}
-  - {fileID: 1009683879}
-  - {fileID: 1022731566}
   - {fileID: 736083112}
   - {fileID: 192140120}
   m_Father: {fileID: 0}
@@ -1486,12 +1483,15 @@ RectTransform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1922810290}
+  - {fileID: 1009683879}
+  - {fileID: 1022731566}
   m_Father: {fileID: 77227176}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 238.00002, y: 40.4}
+  m_AnchoredPosition: {x: 238.00002, y: 44}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &620196291
@@ -1797,7 +1797,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 238, y: 175}
+  m_AnchoredPosition: {x: 238, y: 174}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &681189390
@@ -2486,7 +2486,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000030517578, y: -100}
+  m_AnchoredPosition: {x: -0.000030517578, y: -96}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &893019329
@@ -2619,12 +2619,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 77227176}
+  m_Father: {fileID: 620196290}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 237.99997, y: -16}
-  m_SizeDelta: {x: 250, y: 25}
+  m_AnchoredPosition: {x: 10.33, y: -51.4}
+  m_SizeDelta: {x: 270.67, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1009683880
 MonoBehaviour:
@@ -2646,7 +2646,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Jeanine \n"
+  m_text: 'Jeanine N. Fredriksen
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
   m_sharedMaterial: {fileID: 2013898836587903217, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
@@ -2712,7 +2714,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: -7.233757}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -2756,11 +2758,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 77227176}
+  m_Father: {fileID: 620196290}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 237.99997, y: -46.000008}
+  m_AnchoredPosition: {x: -0.000076293945, y: -82}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1022731567
@@ -3692,7 +3694,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000030517578, y: -40}
+  m_AnchoredPosition: {x: -0.000030517578, y: -34}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1360584158
@@ -3715,7 +3717,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Eii
+  m_text: 'LimezAy
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
   m_sharedMaterial: {fileID: 2013898836587903217, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
@@ -4118,11 +4122,11 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 77227176}
+  m_Father: {fileID: 620196290}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 237.99997, y: 14}
+  m_AnchoredPosition: {x: -0.000076293945, y: -26.399998}
   m_SizeDelta: {x: 250, y: 25}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1922810291
@@ -4259,8 +4263,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -0.000030517578, y: -70}
-  m_SizeDelta: {x: 250, y: 25}
+  m_AnchoredPosition: {x: -19, y: -75}
+  m_SizeDelta: {x: 250, y: 55}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2100403205
 MonoBehaviour:
@@ -4282,7 +4286,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Odin '
+  m_text: Odin H. Sliden (Odelode)
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
   m_sharedMaterial: {fileID: 2013898836587903217, guid: 3dc8315a09d866442a394ffc55e6a277, type: 2}
@@ -4348,7 +4352,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -37.202194, w: 18.601118}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

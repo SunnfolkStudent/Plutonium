@@ -23,17 +23,17 @@ public class HapticsManager : MonoBehaviour
 
     public void StartHaptics()
     {
-        StartCoroutine(Haptics());
+        //StartCoroutine(Haptics());
     }
 
-    private IEnumerator Haptics()
-    {
-        if(Gamepad.current != null)
-        {
-            Gamepad gamepad = Gamepad.current;
-            Gamepad.current.SetMotorSpeeds(0.25f, 0.75f);
-            yield return new WaitForSecondsRealtime(hapticsTime);
-            Gamepad.current.SetMotorSpeeds(0f, 0f);
-        }
-    }
+    // private IEnumerator Haptics()
+    // {
+    //     if(Gamepad.current != null)
+    //     {
+    //         Gamepad gamepad = Gamepad.current;
+    //         Gamepad.current.SetMotorSpeeds(0.25f, 0.75f);
+    //         yield return new WaitForSecondsRealtime(hapticsTime);
+    //         Gamepad.current.SetMotorSpeeds(0f, 0f);
+    //     }
+    // }
 }

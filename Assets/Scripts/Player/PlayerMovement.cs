@@ -36,6 +36,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
         
         _playerLayer = LayerMask.NameToLayer("Player");
         _hazardLayer = LayerMask.NameToLayer("Hazard");
+        Physics2D.IgnoreLayerCollision(_hazardLayer, _playerLayer ,false);
     }
 
     public void UpdateMovement(Vector2 moveDirection)
