@@ -25,6 +25,9 @@ public class ArrowShot : MonoBehaviour
             Instantiate(arrow, spawnPoint[i].position,  spawnPoint[i].rotation);
         }
         _shotTimer = Time.deltaTime + timeBetweenShots;
+
+        // play sfx arrow shoot
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/hazards/arrow_shot"));
     }
     
     

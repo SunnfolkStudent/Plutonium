@@ -18,8 +18,6 @@ public class BetterMenuManager : MonoBehaviour
     // If the Timer is less than... *the* variable... create a number that counts up every frame 
     // and works the same no matter the framerate VVV 
 
-    private EventReferenceDatabase.Menu menuSFX = EventReferenceDatabase.Instance.menu;
-
     void Update()
     {
         // if (Gamepad.current.buttonEast.wasPressedThisFrame || )
@@ -38,8 +36,8 @@ public class BetterMenuManager : MonoBehaviour
     {
         // Initialize (load) all FMOD banks
         FMODUnity.RuntimeManager.LoadBank("Master", true);
-        // sfx press button
-        MusicHandler.PlaySFX(menuSFX.Confirm);
+        // sfx press button start
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_confirm"));
     }
 
     public void QuitGame()
@@ -47,11 +45,17 @@ public class BetterMenuManager : MonoBehaviour
         Application.Quit();
 
         Debug.Log("Quit Pressed");
+
+        // sfx press button
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_focus"));
     }
 
     public void Settings()
     {
         Debug.Log("Settings Pressed"); 
+
+        // sfx press button
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_focus"));
         
         // Starts the Enumerator code / 'SettingsPressed' function- 
         StartCoroutine(SettingsPressed()); 
@@ -59,6 +63,9 @@ public class BetterMenuManager : MonoBehaviour
 
     public void Extras() 
     {
+        // sfx press button
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_focus"));
+
         StartCoroutine(ExtrasPressed()); 
     }
 

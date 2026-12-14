@@ -19,5 +19,8 @@ public class ArrowController : MonoBehaviour
             _playerDamage.isDead = true;
         }
         Destroy(gameObject);
+
+        // play sfx arrow hit
+        FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/hazards/arrow_hit"));
     }
 }

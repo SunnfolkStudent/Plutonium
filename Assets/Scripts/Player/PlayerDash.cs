@@ -20,8 +20,6 @@ public class PlayerDash : MonoBehaviour
 
     private PlayerDamage _playerDamage;
 
-    private EventReferenceDatabase.Player playerSFX = EventReferenceDatabase.Instance.player;
-
 
     private void Start()
     {
@@ -43,7 +41,7 @@ public class PlayerDash : MonoBehaviour
             StartCoroutine(DashCoroutine(dashDirection));
             canDash = false;
             // sfx dash
-            MusicHandler.PlaySFX(playerSFX.Dash);
+            MusicHandler.PlaySFXFromPath("event:/sfx/character/frog_dash");
         }
     }
 
@@ -74,7 +72,7 @@ public class PlayerDash : MonoBehaviour
                 otherRigidbody.linearVelocity = Vector2.zero;
                 otherRigidbody.AddForce(-otherInput.LookDirection * 12f, ForceMode2D.Impulse);
                 // sfx dash parry
-                MusicHandler.PlaySFX(playerSFX.DashParry);
+                MusicHandler.PlaySFXFromPath("event:/sfx/character/frog_parry");
             }
             
             
@@ -86,7 +84,7 @@ public class PlayerDash : MonoBehaviour
                 Destroy(other.gameObject, 0.1f);
                 Debug.Log(other.name);
                 // sfx dash kill
-                MusicHandler.PlaySFX(playerSFX.Kill);
+                MusicHandler.PlaySFXFromPath("event:/sfx/character/frog_kill");
             }
         }
     }
