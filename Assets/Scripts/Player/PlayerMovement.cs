@@ -10,7 +10,7 @@ public class PlayerMovement : MonoBehaviour,IPickupable, IShootable
     
     private Collider2D[] _collider;
     private Transform _transform;
-    private Rigidbody2D _rigidbody;
+    [SerializeField] private Rigidbody2D _rigidbody;
 
     private float _timeAfterThrown = 2f;
     [SerializeField] float _timeAfterThrownTimer;
