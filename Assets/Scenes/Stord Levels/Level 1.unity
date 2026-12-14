@@ -229,6 +229,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6205408947286453959, guid: d411525ba4a95c74cab25b93908c7eb0, type: 3}
+      propertyPath: m_Name
+      value: Swamp Level Variant
+      objectReference: {fileID: 0}
     - target: {fileID: 8474780560373355108, guid: d411525ba4a95c74cab25b93908c7eb0, type: 3}
       propertyPath: sceneHazards.Array.size
       value: 2
@@ -241,10 +245,6 @@ PrefabInstance:
       propertyPath: 'sceneHazards.Array.data[1]'
       value: 
       objectReference: {fileID: 949516303}
-    - target: {fileID: 6205408947286453959, guid: d411525ba4a95c74cab25b93908c7eb0, type: 3}
-      propertyPath: m_Name
-      value: Swamp Level Variant
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -260,15 +260,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: songName
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
-      propertyPath: initializeMusic
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
+      propertyPath: initializeMusic
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: randomizedTracks.Array.size
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: 'randomizedTracks.Array.data[0]'
