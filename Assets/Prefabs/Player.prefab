@@ -40,7 +40,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.12, y: 0.12, z: 0.12}
+  m_LocalScale: {x: 0.06, y: 0.06, z: 0.06}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -94,12 +94,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 8
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7194437525283311833, guid: 7c5f7b698209b604dbc8a9f0225c834d, type: 3}
+  m_Sprite: {fileID: -3770086253859278000, guid: 7c5f7b698209b604dbc8a9f0225c834d, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 15.63, y: 17.14}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -205,8 +205,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8d6914508ed01de4687e200acf693d81, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDash
-  dashSpeed: 25
-  dashDuration: 0.18
+  dashSpeed: 14
+  dashDuration: 0.2
   canMove: 1
   Dashing: 0
 --- !u!114 &958347694324867773
@@ -221,7 +221,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 23481d68fd786494f8b87e9c3bccda96, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
-  _moveSpeed: 6
+  _moveSpeed: 4.5
   isThrown: 0
   _rigidbody: {fileID: 4537738173886000026}
   _timeAfterThrownTimer: 0
@@ -485,4 +485,3 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ca1b291d49897298a498913f596e9ae, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionFreeze
-  startTime: 2
