@@ -1,11 +1,8 @@
-using System;
 using System.Collections.Generic;
-using System.Linq;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Rendering;
 using UnityEngine.SceneManagement;
-using UnityEngine.Serialization;
+
 
 public class PlayerSelectManager : MonoBehaviour
 {
@@ -47,6 +44,7 @@ public class PlayerSelectManager : MonoBehaviour
                 TryGetComponent(out PlayerSpawner playerSpawner);
                 Destroy(playerSpawner);
                 
+                
                 if(!_levelLoaded)
                 {
                     SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
@@ -56,21 +54,17 @@ public class PlayerSelectManager : MonoBehaviour
         }
 
         if (SceneManager.GetActiveScene().name != SceneManager.GetSceneByBuildIndex(0).name) return;
-        
-        if (PlayerGamepads != null)print("PlayerCount " + PlayerGamepads.Count);
+      
+        if (PlayerGamepads != null) print("PlayerCount " + PlayerGamepads.Count);
         if (playerCount >= 4) return;
         
+        print("pads:"+ PlayerGamepads.Count);
         
-        //spawns the player selector object and binds it to the players controller
-        /*TODO: fix the controller join order bug, idk what the exact problem is but the errors starts in the
-        script below, its probably because of the fact that its just the names of the controller inclusivly,
-        gtg ask artur for elaboration
-        */
         foreach (var gamepad in Gamepad.all)
         {
-            if (PlayerGamepads.Contains(gamepad)) return;
+            if (PlayerGamepads.Contains(gamepad)) continue;
             if (!gamepad.buttonSouth.wasPressedThisFrame) continue;
-            
+       
             var clone = PlayerInput.Instantiate(selectorPrefab, pairWithDevice: gamepad);
             clone.transform.SetParent(canvas.transform);
             clone.transform.localScale = new Vector3(0.3f, 0.3f, 1);
@@ -80,10 +74,6 @@ public class PlayerSelectManager : MonoBehaviour
             playerCount++;
             PlayerGamepads.Add(gamepad);
         }
-        
-        
-
-        
     }
     
     
