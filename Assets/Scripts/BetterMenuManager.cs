@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -8,21 +9,18 @@ using UnityEngine.UI;
 
 public class BetterMenuManager : MonoBehaviour
 {
-    private InputManager inputManager;
-    
-    // private float timer = 0f; 
-    // public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
+    private Animator animator;
 
-    public EventSystem eventSystem;
+    public GameObject brokenSettingsButton;
+    public GameObject frownyFace; 
 
-    // If the Timer is less than... *the* variable... create a number that counts up every frame 
-    // and works the same no matter the framerate VVV 
+    public EventSystem eventSystem; 
 
-    void Update()
+    private void Start()
     {
-        // if (Gamepad.current.buttonEast.wasPressedThisFrame || )
+        animator = GetComponent<Animator>(); 
     }
-    
+
     //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
     //     // {
     //     //     
@@ -34,6 +32,8 @@ public class BetterMenuManager : MonoBehaviour
     
     public void StartGame()
     {
+        StartCoroutine(StartPressed()); 
+
         // Initialize (load) all FMOD banks
         FMODUnity.RuntimeManager.LoadBank("Master", true);
         // sfx press button start
@@ -52,8 +52,6 @@ public class BetterMenuManager : MonoBehaviour
 
     public void Settings()
     {
-        Debug.Log("Settings Pressed"); 
-
         // sfx press button
         FMODUnity.RuntimeManager.PlayOneShot(FMODUnity.RuntimeManager.PathToEventReference("event:/sfx/menu/menu_button_focus"));
         
@@ -71,23 +69,47 @@ public class BetterMenuManager : MonoBehaviour
 
     private IEnumerator SettingsPressed()
     {
-        yield return new WaitForSeconds(1f); 
+        Instantiate(frownyFace, new Vector3(2.0f, 0, 0), Quaternion.identity);  
         
-        Debug.Log("Seconds Waited (Settings)");
+        // SETTINGS CURRENTLY UNDER CONSTRUCTION 
         
-        SceneManager.LoadScene("Settings"); 
+        // animator.Play("Fade In"); 
+        //
+        // yield return new WaitForSeconds(1.8f); 
+        //
+        // Debug.Log("Seconds Waited (Settings)");
+        //
+        // SceneManager.LoadScene("Settings"); 
+        
+        yield break; 
     }
 
     private IEnumerator ExtrasPressed()
     {
-        yield return new WaitForSeconds(1f); 
+        animator.Play("Fade In"); 
+        
+        yield return new WaitForSeconds(0.8f); 
         
         Debug.Log("Seconds Waited (Extras)"); 
         
         SceneManager.LoadScene("Extras"); 
     }
-}
+    
+    private IEnumerator StartPressed() 
+    { 
+        animator.Play("Fade In"); 
+        
+        yield return new WaitForSeconds(1.8f); 
+        
+        Debug.Log("Seconds Waited (Extras)"); 
+        
+        SceneManager.LoadScene("Character Selection"); 
+    } 
+} 
 
+// private float timer = 0f; 
+// public float secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster = 2f; 
+// 
 // {
 //     if (timer < secondsBeforeTransitionIsFinishedThisNameIsTooLongGreenGaster)
 //     {

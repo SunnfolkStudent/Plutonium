@@ -39,8 +39,8 @@ public class PlayerDamage : MonoBehaviour
                     }
                 }
             }
-            gameObject.SetActive(false);
-            Destroy(gameObject, 0.5f);
+            // gameObject.SetActive(false);
+            // Destroy(gameObject, 0.5f);
             
         }
     }

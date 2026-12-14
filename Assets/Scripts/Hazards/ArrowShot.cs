@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class ArrowShot : MonoBehaviour
 {
@@ -6,7 +7,28 @@ public class ArrowShot : MonoBehaviour
     [SerializeField] private float timeBetweenShots = 2f;
     private float _shotTimer;
     [SerializeField] private GameObject arrow;
+
+    private float startTime = 1.3f;
+    private ArrowShot _arrowShot;
+    private bool hasStarted = false;
+
+    private void Awake()
+    {
+        _arrowShot = GetComponent<ArrowShot>();
+        
+        _arrowShot.enabled = false;
+        if (!hasStarted)
+        { 
+            StartCoroutine(Timer(startTime));
+            hasStarted = true;
+        }
+    }
     
+    private IEnumerator Timer(float duration)
+    {
+        yield return new WaitForSeconds(duration);
+        _arrowShot.enabled = true;
+    }
 
     private void Update()
     {

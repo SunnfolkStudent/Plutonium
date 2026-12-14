@@ -13,6 +13,9 @@ public class PlayerController : MonoBehaviour
     private PlayerDamage _damage;
     private PlayerPickupManager _pickup;
     private ItemPickup _pickupItem;
+    private PlayerAnimationController _animation;
+    
+    private Animator _animator;
 
     private bool _slowed;
     
@@ -24,7 +27,8 @@ public class PlayerController : MonoBehaviour
         _input = GetComponent<InputManager>();
         _damage = GetComponent<PlayerDamage>();
         _pickup = GetComponent<PlayerPickupManager>();
-
+        _animation = GetComponent<PlayerAnimationController>();
+        _animator = GetComponent<Animator>();
         
         Scene currentScene = SceneManager.GetActiveScene();
         if (currentScene.name == SceneManager.GetSceneByBuildIndex(0).name) //bro
@@ -43,10 +47,32 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
-
+        UpdateAnimation();
+        //_animation.UpdateAnimation(_input.DashPressed, _input.MoveDirection, _damage.isDead);
         if(_pickup.canDash)
         {
             _dash.Dash(_input.LookDirection, _input.DashPressed); //adding ||_pickup.isDashing breaks it
+        }
+    }
+    public void UpdateAnimation()
+    {
+        if (_damage.isDead)
+        {
+            _dash.canMove = false;
+            _animator.Play("Death");
+            Destroy(gameObject, 0.5f);
+        }
+        
+        if (_damage.isDead) return;
+        
+        if (_input.DashPressed)
+        {
+            _animator.Play("Dash");
+        }
+        else
+        {
+            if (_dash.Dashing) return;
+            _animator.Play(_input.MoveDirection != Vector2.zero ? "Walk" :  "Idle");   
         }
     }
 

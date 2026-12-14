@@ -17,16 +17,6 @@
                     "priority": 0
                 },
                 {
-                    "name": "Deactivate",
-                    "type": "Button",
-                    "id": "e870abae-7e28-488d-b77f-6e36117603f7",
-                    "expectedControlType": "",
-                    "processors": "",
-                    "interactions": "",
-                    "initialStateCheck": false,
-                    "priority": 0
-                },
-                {
                     "name": "Interact",
                     "type": "Button",
                     "id": "852140f2-7766-474d-8707-702459ba45f3",
@@ -98,17 +88,6 @@
                     "processors": "",
                     "groups": "Joystick",
                     "action": "Move",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "28c7da85-e364-461b-9593-5adb3396d584",
-                    "path": "<Gamepad>/buttonEast",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Gamepad",
-                    "action": "Deactivate",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -219,7 +198,7 @@
                     "name": "Cancel",
                     "type": "Button",
                     "id": "15cef263-9014-4fd5-94d9-4e4a6234a6ef",
-                    "expectedControlType": "Button",
+                    "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
                     "initialStateCheck": false,
@@ -309,6 +288,16 @@
                     "name": "Start",
                     "type": "Button",
                     "id": "7f8c55d7-f9df-48d8-a9a9-e85aa3b6acbd",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Deselect",
+                    "type": "Button",
+                    "id": "d730833a-1319-457e-84cc-325f21751246",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -754,6 +743,17 @@
                     "processors": "",
                     "groups": ";Gamepad",
                     "action": "Start",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "1958c9e7-1780-460b-8fa0-29d03d7ee6f6",
+                    "path": "<Gamepad>/buttonEast",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Deselect",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

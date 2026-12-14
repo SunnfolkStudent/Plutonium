@@ -15,4 +15,5 @@ MonoBehaviour:
   selectionHighlightSprite: {fileID: 5635752414280777780, guid: b8ede03a752c59844881c6ff61ca0389, type: 3}
   selectionSelectedSprite: {fileID: -7121092039094724926, guid: 07b530401d22b094096dfa45e13e2785, type: 3}
   characterAnimator: {fileID: 9100000, guid: d59c5b5a42f0627f38dd196e5df7a308, type: 2}
+  animatorController: {fileID: 9100000, guid: d59c5b5a42f0627f38dd196e5df7a308, type: 2}
   selected: 0
