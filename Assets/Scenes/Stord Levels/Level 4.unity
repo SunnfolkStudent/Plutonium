@@ -520,10 +520,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputManager
   playerPrefab: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
   spawnPoints:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1538697153}
+  - {fileID: 1951227554}
+  - {fileID: 1909262557}
+  - {fileID: 246808388}
   playerInputs:
     m_Values: []
 --- !u!114 &1492916484
