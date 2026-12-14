@@ -62,7 +62,8 @@ public class TransitionManager : MonoBehaviour
     void Update()
     {
         // When pressing B, return to Main Menu VVV 
-        if (Gamepad.current.buttonEast.wasPressedThisFrame && SceneManager.GetActiveScene().name == "Extras") 
+        // PLEASE check if there's a gamepad connected before trying to access it... i got 999+ errors ._.
+        if (Gamepad.all.Count > 0 && Gamepad.current.buttonEast.wasPressedThisFrame && SceneManager.GetActiveScene().name == "Extras") 
         {
             StartCoroutine(Transition()); 
         }
