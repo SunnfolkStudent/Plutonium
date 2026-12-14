@@ -23,6 +23,7 @@ public class MusicHandler : MonoBehaviour
         "menu_toad",
         "menu_axolotl",
         "menu_salamander",
+        "menu_perc",
     };
 
     static private EventInstance currentSongInstance = default;

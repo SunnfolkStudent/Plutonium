@@ -30,6 +30,9 @@ public class PlayerSelectManager : MonoBehaviour
         { instance = this; }
         else
         { Destroy(this.gameObject); }
+
+        // update dynamic menu music: activate character select layer
+        MusicHandler.SetMenuBGMLayer(4, 1f);
     }
     
     private void Update()

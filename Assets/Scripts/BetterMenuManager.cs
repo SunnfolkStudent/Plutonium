@@ -19,6 +19,9 @@ public class BetterMenuManager : MonoBehaviour
     private void Start()
     {
         animator = GetComponent<Animator>(); 
+
+        // update dynamic menu music: deactivate character select layer
+        MusicHandler.SetMenuBGMLayer(4, 0f);
     }
 
     //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 
@@ -103,7 +106,7 @@ public class BetterMenuManager : MonoBehaviour
         
         Debug.Log("Seconds Waited (Extras)"); 
         
-        SceneManager.LoadScene("Character Selection"); 
+        SceneManager.LoadScene("CharacterSelection"); 
     } 
 } 
 
