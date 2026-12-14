@@ -402,7 +402,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 20
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -448,6 +448,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b53d148fc633ec49bfd78ef454fd77a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  eventSystem: {fileID: 0}
+  StartButton: {fileID: 0}
+  QuitButton: {fileID: 0}
+  ExtrasButton: {fileID: 0}
+  Settings: {fileID: 0}
+  currentScene: 
 --- !u!4 &395633353
 Transform:
   m_ObjectHideFlags: 0
@@ -523,6 +529,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 436e968a4d81ef243b4dc1b04ff4f7c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinSystem
+  _scoreText: {fileID: 0}
 --- !u!4 &1299996754
 Transform:
   m_ObjectHideFlags: 0
@@ -570,10 +577,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInputManager
   playerPrefab: {fileID: 3874184783126530065, guid: 83c23f70038cfaa739e53ff87ddf985f, type: 3}
   spawnPoints:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 2067536850}
+  - {fileID: 2067536849}
+  - {fileID: 2067536848}
+  - {fileID: 2067536847}
   playerInputs:
     m_Values: []
 --- !u!114 &1492916484
@@ -1069,6 +1076,26 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2e031fca096bd0345a2bc65a7a053ad5, type: 3}
+--- !u!4 &2067536847 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3553718098962047904, guid: 2e031fca096bd0345a2bc65a7a053ad5, type: 3}
+  m_PrefabInstance: {fileID: 2067536846}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2067536848 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3781090861854943360, guid: 2e031fca096bd0345a2bc65a7a053ad5, type: 3}
+  m_PrefabInstance: {fileID: 2067536846}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2067536849 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4769604944451554205, guid: 2e031fca096bd0345a2bc65a7a053ad5, type: 3}
+  m_PrefabInstance: {fileID: 2067536846}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &2067536850 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7248401290267257245, guid: 2e031fca096bd0345a2bc65a7a053ad5, type: 3}
+  m_PrefabInstance: {fileID: 2067536846}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2073584682
 GameObject:
   m_ObjectHideFlags: 0

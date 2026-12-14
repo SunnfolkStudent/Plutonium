@@ -55,7 +55,7 @@ public class PlayerSelectManager : MonoBehaviour
             }
         }
 
-        if (SceneManager.GetActiveScene().name != SceneManager.GetSceneByBuildIndex(0).name) return;
+        if (SceneManager.GetActiveScene().name != SceneManager.GetSceneByBuildIndex(1).name) return;
       
         if (PlayerGamepads != null) print("PlayerCount " + PlayerGamepads.Count);
         if (playerCount >= 4) return;

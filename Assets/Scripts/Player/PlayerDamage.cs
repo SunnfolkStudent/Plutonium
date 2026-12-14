@@ -51,6 +51,8 @@ public class PlayerDamage : MonoBehaviour
         {
             yield return new WaitForSeconds(_stunDelay);
             slowed = false;
+            _dash.canMove = true;
+            _pickup.canDash = true;
         }
 
     }

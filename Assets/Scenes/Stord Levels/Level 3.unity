@@ -340,7 +340,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 20
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -386,6 +386,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b53d148fc633ec49bfd78ef454fd77a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  eventSystem: {fileID: 0}
+  StartButton: {fileID: 0}
+  QuitButton: {fileID: 0}
+  ExtrasButton: {fileID: 0}
+  Settings: {fileID: 0}
+  currentScene: 
 --- !u!4 &395633353
 Transform:
   m_ObjectHideFlags: 0
@@ -608,6 +614,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 436e968a4d81ef243b4dc1b04ff4f7c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WinSystem
+  _scoreText: {fileID: 0}
 --- !u!4 &1299996754
 Transform:
   m_ObjectHideFlags: 0
