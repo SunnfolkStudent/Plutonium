@@ -1,13 +1,26 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class TransitionManager : MonoBehaviour
 { 
     private Animator animator;
-
+    
+    public EventSystem eventSystem; 
+    
+    [Header("First Selected Buttons")]
+    public GameObject StartButton; 
+    public GameObject QuitButton; 
+    public GameObject ExtrasButton; 
+    public GameObject Settings; 
+    
+    public string currentScene; 
+    
+    private PlayerPickupManager _pickup;
+    
     public static TransitionManager Instance;
     private bool _levelLoaded;
 
@@ -22,13 +35,44 @@ public class TransitionManager : MonoBehaviour
         }
 
         Instance = this;
+        
+        // if (SceneManager.GetActiveScene().name == "Main Menu BETTER")
+        // {
+        //     eventSystem.firstSelectedGameObject = QuitButton; 
+        // }
+
+        switch (currentScene)
+        {
+            case "Extras": eventSystem.firstSelectedGameObject = ExtrasButton; 
+                break;
+            
+                
+        }
     }
 
     void Start()
     {
         animator.Play("Fade Out");
         _levelLoaded = false;
+        currentScene = SceneManager.GetActiveScene().name;
+        
+        print (currentScene); 
     }
+    
+    void Update()
+    {
+        // When pressing B, return to Main Menu VVV 
+        if (Gamepad.current.buttonEast.wasPressedThisFrame && SceneManager.GetActiveScene().name == "Extras") 
+        {
+            StartCoroutine(Transition()); 
+        }
+
+        // In case a player clicks off the buttons, set the default button to Start. (This is for controller support) 
+        if (EventSystem.current.currentSelectedGameObject == null && SceneManager.GetActiveScene().name == "Main Menu BETTER")
+        {
+            EventSystem.current.SetSelectedGameObject(StartButton); 
+        }
+    } 
 
     public void FadeIn()
     {
@@ -38,7 +82,7 @@ public class TransitionManager : MonoBehaviour
     private IEnumerator Transition() 
     {
         animator.Play("Fade In"); 
-        yield return new WaitForSeconds(1.8f); 
+        yield return new WaitForSeconds(0.8f); 
         
         if(!_levelLoaded)
         {
@@ -51,15 +95,7 @@ public class TransitionManager : MonoBehaviour
         Scene currentScene = SceneManager.GetActiveScene(); 
         if (currentScene.name == "Extras") 
         {
-            Debug.Log("B Pressed"); 
             SceneManager.LoadScene("Main Menu BETTER"); 
         }
     }
-        void Update() 
-        {
-            if (Gamepad.current.buttonEast.wasPressedThisFrame || Keyboard.current.bKey.wasPressedThisFrame) 
-            {
-                StartCoroutine(Transition()); 
-            }
-        } 
 } 
