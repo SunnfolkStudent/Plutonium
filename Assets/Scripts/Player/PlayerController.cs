@@ -31,7 +31,7 @@ public class PlayerController : MonoBehaviour
         _animator = GetComponent<Animator>();
         
         Scene currentScene = SceneManager.GetActiveScene();
-        if (currentScene.name == SceneManager.GetSceneByBuildIndex(0).name) //bro
+        if (currentScene.name == SceneManager.GetSceneByBuildIndex(1).name) //bro
         {
             _dash.enabled = false;
             _pickup.enabled = false;
@@ -98,7 +98,7 @@ public class PlayerController : MonoBehaviour
 
         if (other.gameObject.CompareTag("Hazard/StunHazard") && !_slowed)
         {
-            _pickupItem =  other.gameObject.GetComponent<ItemPickup>();
+            _pickupItem = other.gameObject.GetComponent<ItemPickup>();
             if (_pickupItem._isThrown)
             {
                 _dash.canMove = false;
@@ -106,7 +106,7 @@ public class PlayerController : MonoBehaviour
                 _slowed = true;
                 StartCoroutine(_damage.StunPlayer(_slowed));
                 Debug.Log(_slowed);
-                Destroy(other.gameObject); 
+                Destroy(other.gameObject);
             }
         }
     }

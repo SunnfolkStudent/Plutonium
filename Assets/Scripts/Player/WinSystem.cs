@@ -7,7 +7,7 @@ using UnityEngine.SceneManagement;
 
 public class WinSystem : MonoBehaviour
 {
-    public static WinSystem Instance;
+    //public static WinSystem Instance;
     GameObject[] activePlayers;
     private TransitionManager _transitionManager;
     private bool _won;
@@ -18,13 +18,14 @@ public class WinSystem : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-        }
-
-        Instance = this;
-        DontDestroyOnLoad(this);
+        // if (Instance != null && Instance != this)
+        // {
+        //     Destroy(gameObject);
+        // }
+        //
+        // Instance = this;
+        // DontDestroyOnLoad(this);
+        _won = false;
         
     }
     private void Start()
@@ -37,13 +38,14 @@ public class WinSystem : MonoBehaviour
     {
         activePlayers = GameObject.FindGameObjectsWithTag("Player");
         
+        Debug.Log(_won);
         
-        if (activePlayers.Length == 1 && !_won)
+        if (activePlayers.Length == 1)
         {
             _won = true;
             Debug.Log("You win");
-            _score++;
-            _scoreText.text = "Score: " + _score;
+            //_score++;
+           // _scoreText.text = "Score: " + _score;
             
             
            
@@ -54,6 +56,7 @@ public class WinSystem : MonoBehaviour
         }
         if(_won && Gamepad.current.buttonNorth.isPressed)
         {
+            _won = false;
             TransitionManager.Instance.FadeIn();
         }
     }

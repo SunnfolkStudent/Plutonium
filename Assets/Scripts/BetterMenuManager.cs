@@ -103,7 +103,7 @@ public class BetterMenuManager : MonoBehaviour
         
         Debug.Log("Seconds Waited (Extras)"); 
         
-        SceneManager.LoadScene("Character Selection"); 
+        SceneManager.LoadScene(1); 
     } 
 } 
 

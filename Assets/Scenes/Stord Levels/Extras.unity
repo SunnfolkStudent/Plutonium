@@ -1401,6 +1401,7 @@ MonoBehaviour:
   artworkSprite4: {fileID: 1392683737}
   artworkSprite5: {fileID: 780323362}
   artworkSprite6: {fileID: 1330996214}
+  singularSprite: {fileID: 857998959}
 --- !u!4 &553914085
 Transform:
   m_ObjectHideFlags: 0
@@ -3996,6 +3997,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8b53d148fc633ec49bfd78ef454fd77a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  eventSystem: {fileID: 0}
+  StartButton: {fileID: 0}
+  QuitButton: {fileID: 0}
+  ExtrasButton: {fileID: 0}
+  Settings: {fileID: 0}
+  currentScene: 
 --- !u!4 &1420785559
 Transform:
   m_ObjectHideFlags: 0
@@ -4080,7 +4087,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 20
+  m_SortingOrder: 100
   m_MaskInteraction: 0
   m_Sprite: {fileID: 10911, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

@@ -7,7 +7,7 @@ public class PlayerPickupManager : MonoBehaviour
     private float _distance; //distance between player and object
     private float _throwForce = 35f; 
     private Vector2 _direction;
-    private float _distancefromPlayer = 0.5f; //cant be too short or it collides with player on shoot
+    private float _distancefromPlayer = 1f; //cant be too short or it collides with player on shoot
     private float _distanceFromBarrel = 0.5f;
     private float _rotation;
     public bool canDash;

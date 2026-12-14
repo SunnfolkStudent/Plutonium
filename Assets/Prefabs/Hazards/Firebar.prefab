@@ -18,7 +18,7 @@ GameObject:
   - component: {fileID: 5390071594348097944}
   m_Layer: 7
   m_Name: Spins
-  m_TagString: Firebar
+  m_TagString: Hazard/Firebar
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -259,7 +259,7 @@ GameObject:
   - component: {fileID: 52614106269606356}
   m_Layer: 7
   m_Name: Firebar
-  m_TagString: Hazard/Firebar
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
