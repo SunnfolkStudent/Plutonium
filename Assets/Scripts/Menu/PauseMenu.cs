@@ -13,7 +13,7 @@ public class PauseMenu : MonoBehaviour
     }
     private void Update()
     {
-        if(Gamepad.current.selectButton.wasPressedThisFrame)
+        if(Gamepad.all.Count > 0 && Gamepad.current.selectButton.wasPressedThisFrame)
         {
             if (!_isPaused)
             {

@@ -16,9 +16,15 @@ public class BetterMenuManager : MonoBehaviour
 
     public EventSystem eventSystem; 
 
+    private void Awake()
+    {
+        // update dynamic menu music: deactivate character select layer
+        MusicHandler.SetMenuBGMLayer(4, 0f);
+    }
+
     private void Start()
     {
-        animator = GetComponent<Animator>(); 
+        animator = GetComponent<Animator>();
     }
 
     //     // if (EventSystem.current.currentSelectedGameObject == *Make Public Game Object*) 

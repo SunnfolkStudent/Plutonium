@@ -836,15 +836,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: songName
-      value: 0
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: initializeMusic
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: randomizedTracks.Array.size
-      value: 4
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1306967594859532569, guid: ceacedee242a66348b79a54f0b8329a5, type: 3}
       propertyPath: 'randomizedTracks.Array.data[0]'

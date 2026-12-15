@@ -43,6 +43,9 @@ public class characterListelectorController : MonoBehaviour
             _image.sprite = _selectManager.characterList[currentIndex].selectionHighlightSprite;
             _selectManager.characterList[currentIndex].selected = false;
             _characterListelected = false;
+
+            // update dynamic menu music: deactivate the deselected character's layer
+            MusicHandler.SetMenuBGMLayer(currentIndex, 0f);
         }
     }
 
@@ -78,6 +81,10 @@ public class characterListelectorController : MonoBehaviour
                 _selectManager.characterList[currentIndex].selected = true;
                 _characterListelected = true;
                 
+                // update dynamic menu music: activate the selected character's layer
+                MusicHandler.SetMenuBGMLayer(currentIndex, 1f);
+                // play the selected character's jingle
+                MusicHandler.PlaySFXFromPath(MusicHandler.selectJingles[currentIndex]);
             }
         }
         

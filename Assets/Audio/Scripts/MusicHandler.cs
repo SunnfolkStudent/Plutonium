@@ -3,6 +3,7 @@ using FMODUnity;
 using FMOD.Studio;
 using UnityEngine.UIElements;
 using System;
+using System.Security.Cryptography;
 
 public class MusicHandler : MonoBehaviour
 {
@@ -13,8 +14,26 @@ public class MusicHandler : MonoBehaviour
         Axolotl,
         Frog,
         Menu,
-        Toad
+        Toad,
+        Salamander,
     }
+
+    static public String[] menuLayers =
+    {
+        "menu_axolotl",
+        "menu_toad",
+        "menu_frog",
+        "menu_salamander",
+        "menu_perc",
+    };
+
+    static public String[] selectJingles =
+    {
+        "event:/sfx/character/character_selected/axolotl_selected",
+        "event:/sfx/character/character_selected/toad_selected",
+        "event:/sfx/character/character_selected/frog_selected",
+        "event:/sfx/character/character_selected/sally_selected",
+    };
 
     static private EventInstance currentSongInstance = default;
     public SongName songName = SongName.None;
@@ -47,6 +66,12 @@ public class MusicHandler : MonoBehaviour
         {
             currentSongInstance.setParameterByName("song", (float)songName);
         }
+    }
+
+    static public void SetMenuBGMLayer(int i, float value)
+    {
+        String parameterName = menuLayers[i];
+        currentSongInstance.setParameterByName(parameterName, value);
     }
 
     // Starts playing a song which will persist until it is stopped,
