@@ -1347,9 +1347,9 @@ MonoBehaviour:
   m_Target: {fileID: 205181850}
   m_PlayOnAwake: 1
   m_LoopMode: 1
-  m_Method: 0
-  m_Duration: 1
-  m_MaxSpeed: 33.33506
+  m_Method: 1
+  m_Duration: 1.666753
+  m_MaxSpeed: 20
   m_EasingMode: 0
   m_AlignmentMode: 0
   m_ObjectForwardAxis: 2

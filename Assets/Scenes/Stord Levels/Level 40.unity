@@ -1213,7 +1213,7 @@ PrefabInstance:
       objectReference: {fileID: 2381108291834606486, guid: c85499284bab8724ebc208aee5a6d52c, type: 3}
     - target: {fileID: 5292211570157900329, guid: f3e95bda8f359e247be8b4e82ef54b49, type: 3}
       propertyPath: timeBetweenShots
-      value: 0.2
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 6496787503555257507, guid: f3e95bda8f359e247be8b4e82ef54b49, type: 3}
       propertyPath: m_Enabled

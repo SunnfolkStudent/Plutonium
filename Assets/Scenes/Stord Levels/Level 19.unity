@@ -621,6 +621,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &480294659 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 480294658}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &541044035
 GameObject:
   m_ObjectHideFlags: 0
@@ -809,6 +814,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &595679691 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 595679690}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &751727828
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -819,16 +829,24 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: sceneHazards.Array.size
-      value: 2
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: 'sceneHazards.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 480294659}
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: 'sceneHazards.Array.data[1]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 1084077509}
+    - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
+      propertyPath: 'sceneHazards.Array.data[2]'
+      value: 
+      objectReference: {fileID: 595679691}
+    - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
+      propertyPath: 'sceneHazards.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1388899614}
     - target: {fileID: 4505125677746255712, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: m_Name
       value: Sandbox Variant
@@ -1161,6 +1179,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &1084077509 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 1084077508}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1260429907
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,6 +1390,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &1388899614 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 1388899613}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1492916482
 GameObject:
   m_ObjectHideFlags: 0

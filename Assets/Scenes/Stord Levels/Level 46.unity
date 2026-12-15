@@ -454,7 +454,7 @@ PrefabInstance:
       objectReference: {fileID: 797105325}
     - target: {fileID: 6722149391691714318, guid: c0af645457505694ea9eb79ea68365af, type: 3}
       propertyPath: sceneHazards.Array.size
-      value: 4
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 6722149391691714318, guid: c0af645457505694ea9eb79ea68365af, type: 3}
       propertyPath: 'sceneHazards.Array.data[0]'
@@ -472,6 +472,10 @@ PrefabInstance:
       propertyPath: 'sceneHazards.Array.data[3]'
       value: 
       objectReference: {fileID: 797105325}
+    - target: {fileID: 6722149391691714318, guid: c0af645457505694ea9eb79ea68365af, type: 3}
+      propertyPath: 'sceneHazards.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1259840943}
     - target: {fileID: 9136587354253702061, guid: c0af645457505694ea9eb79ea68365af, type: 3}
       propertyPath: m_Name
       value: Toad'sInferno Variant
@@ -923,6 +927,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &1259840943 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 1259840942}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1260429907
 GameObject:
   m_ObjectHideFlags: 0

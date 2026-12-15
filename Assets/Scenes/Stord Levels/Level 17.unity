@@ -215,6 +215,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+--- !u!1 &241847356 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2010733075995097449, guid: a25123c6e77ccc846aaff66d8f10a15e, type: 3}
+  m_PrefabInstance: {fileID: 241847355}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &327881098
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -473,12 +478,12 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: sceneHazards.Array.size
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: 'sceneHazards.Array.data[0]'
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 241847356}
     - target: {fileID: 2091668472142810051, guid: cb390c003fe7f01439f6d26e50f63763, type: 3}
       propertyPath: 'sceneHazards.Array.data[1]'
       value: 

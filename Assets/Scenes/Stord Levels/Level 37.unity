@@ -770,12 +770,16 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 864507352711188899, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: timeBetweenShots
-      value: 3
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_Target
       value: 
       objectReference: {fileID: 359944804}
+    - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_Duration
       value: 36.221706
@@ -927,15 +931,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 864507352711188899, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: timeBetweenShots
-      value: 3
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -11.1
+      value: -9.5
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.88
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1116,23 +1120,27 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 864507352711188899, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: timeBetweenShots
-      value: 3
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_Target
       value: 
       objectReference: {fileID: 1510817947}
     - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_Duration
       value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -9
+      value: -9.5
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -5.5
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 2512666510593530950, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1577,7 +1585,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 864507352711188899, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: timeBetweenShots
-      value: 3
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 1776625426038433577, guid: 27e31c5984ab61345aeb8135d4c6ab9d, type: 3}
       propertyPath: m_Target
