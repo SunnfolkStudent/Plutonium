@@ -68,7 +68,7 @@ public class TransitionManager : MonoBehaviour
             Destroy(GameObject.FindGameObjectWithTag("CharacterCanvas"));
             StartCoroutine(Transition()); 
         }
-
+        
         // In case a player clicks off the buttons, set the default button to Start. (This is for controller support) 
         // if (EventSystem.current.currentSelectedGameObject == null && SceneManager.GetActiveScene().name == "Main Menu BETTER")
         // {
@@ -78,7 +78,9 @@ public class TransitionManager : MonoBehaviour
 
     public void FadeIn()
     {
-        StartCoroutine(Transition());
+        StartCoroutine(Transition()); 
+        
+        Debug.Log("Fade In"); 
     }
 
     // I cant test scene transitions without access to at least 2 controllers lol
@@ -91,6 +93,7 @@ public class TransitionManager : MonoBehaviour
     //     }
     // }
 
+    // Enumerator needs to be public to be accessed from 'ExtrasManager'- 
     private IEnumerator Transition() 
     {
         animator.Play("Fade In"); 
@@ -109,5 +112,7 @@ public class TransitionManager : MonoBehaviour
         {
             SceneManager.LoadScene("Main Menu BETTER"); 
         }
+        
+        Debug.Log("Transition"); 
     }
 } 

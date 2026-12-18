@@ -38,25 +38,23 @@ public class CharacterManager : MonoBehaviour
     void Update()
     
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame)
-        {
-            NextCharacter(); 
-        }
-        else if (Keyboard.current.qKey.wasPressedThisFrame)
-        { 
-            BackOption(); 
-        }
-
-        if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.right.wasPressedThisFrame)
-        {
-            NextCharacter(); 
-        }
-        else if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.left.wasPressedThisFrame)
-        {
-            BackOption(); 
-        }
-        
-        
+        // if (Keyboard.current.eKey.wasPressedThisFrame)
+        // {
+        //     NextCharacter(); 
+        // }
+        // else if (Keyboard.current.qKey.wasPressedThisFrame)
+        // { 
+        //     BackOption(); 
+        // }
+        //
+        // if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.right.wasPressedThisFrame)
+        // {
+        //     NextCharacter(); 
+        // }
+        // else if (Gamepad.all.Count > 0 && Gamepad.current.leftStick.left.wasPressedThisFrame)
+        // {
+        //     BackOption(); 
+        // }
     }
     
     #endregion TEST AREA 

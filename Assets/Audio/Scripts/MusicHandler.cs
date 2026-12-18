@@ -82,7 +82,7 @@ public class MusicHandler : MonoBehaviour
         // Stop current song if one is playing
         if (currentSongInstance.isValid())
         {
-            Debug.Log("A song is already playing, stopping that song");
+            Debug.Log("A song is already playing, stopping that song Green Gaster heeheehaahaa AHHHHHH HEEEELP AAHHHH");
             currentSongInstance.stop(FMOD.Studio.STOP_MODE.IMMEDIATE);
         }
 
